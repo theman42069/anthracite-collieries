@@ -4,13 +4,13 @@
    Map background images are left to the browser: their providers don't allow storing them. */
 'use strict';
 
-var VERSION = 'v2';
+var VERSION = 'v3';
 var SHELL = 'collieries-shell-' + VERSION;
 var PHOTOS = 'collieries-photos';   // kept across versions; photo files don't change
 
 var FILES = [
   './', 'index.html', 'memorial.html', 'stats.html', 'quiz.html', 'sources.html', 'about.html',
-  'settings.html', 'contribute.html', 'print.html', 'secret.html',
+  'settings.html', 'contribute.html', 'print.html', 'secret.html', 'games/coal-empire.html',
   'css/style.css', 'css/print-sheet.css',
   'js/settings-store.js', 'js/util.js', 'js/menu.js', 'js/app.js', 'js/secrets.js', 'js/memorial.js',
   'js/stats.js', 'js/quiz.js', 'js/sources.js', 'js/settings-page.js', 'js/contribute.js', 'js/print.js',

@@ -1417,6 +1417,7 @@
       var dm = /_(\d{2})(\d{2})(\d{2})_/.exec(best.name);
       var base = 'https://www.pasda.psu.edu/pennpilot/px/' + best.era + '/';
       return {
+        name: best.name,
         full: base + best.name + '.jpg',
         thumb: base + 'JPEG/' + best.name + '.jpg',
         year: dm ? 1900 + +dm[3] : null,
@@ -1436,7 +1437,9 @@
     })));
     pending.then(function (photos) {
       if (panelId !== id) return;   // another site was opened meanwhile
-      photos = photos.filter(Boolean).sort(function (a, b) { return (a.year || 0) - (b.year || 0); });
+      // Skip a frame that is already among the site's photos (its credit names the frame).
+      var credits = photosFor(item.props).map(function (ph) { return ph.credit || ''; }).join(' ');
+      photos = photos.filter(function (ph) { return ph && credits.indexOf(ph.name) === -1; }).sort(function (a, b) { return (a.year || 0) - (b.year || 0); });
       wrap.hidden = !photos.length;
       list.innerHTML = photos.map(function (ph) {
         return '<li><a href="' + escapeHtml(ph.full) + '" target="_blank" rel="noopener">' +
@@ -1638,7 +1641,7 @@
   }
 
   function handleRoute() {
-    var slug = decodeURIComponent(location.hash.replace(/^#/, ''));
+    var slug = U.hashId();
     if (!slug) { closePanel(); return; }
     var item = bySlug[slug] || bySlug[slugify(slug)];
     if (!item) {

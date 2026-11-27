@@ -85,7 +85,7 @@
   }
 
   function fromHash() {
-    var id = decodeURIComponent(location.hash.slice(1));
+    var id = U.hashId();
     pick.value = names[id] ? id : '';
     render();
   }

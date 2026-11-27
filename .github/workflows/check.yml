@@ -1,0 +1,9 @@
+# Runs check-data.ps1 on every push, so a missing photo or broken link shows up as a red X on GitHub.
+name: Check data
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: powershell -ExecutionPolicy Bypass -File check-data.ps1

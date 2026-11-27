@@ -75,7 +75,9 @@ try {
         $path = [Uri]::UnescapeDataString(($parts[1] -split '[?#]')[0]).TrimStart('/')
         if ($path -eq '' -or $path.EndsWith('/')) { $path += 'index.html' }
         $file = [IO.Path]::GetFullPath((Join-Path $root $path))
-        if ($file.StartsWith($root + '\') -and (Test-Path -LiteralPath $file -PathType Leaf)) {
+        # Only the website: no dot-folders (.git, .claude) or private research folders.
+        $private = $path -split '[\\/]' | Where-Object { $_ -like '.*' -or $_ -in 'notes', 'mine-maps', 'photos-on-hold', 'anthracite-collieries-upload' }
+        if (-not $private -and $file.StartsWith($root + '\') -and (Test-Path -LiteralPath $file -PathType Leaf)) {
           $body = [IO.File]::ReadAllBytes($file)
           $ext = [IO.Path]::GetExtension($file).ToLower()
           if ($types[$ext]) { $type = $types[$ext] } else { $type = 'application/octet-stream' }

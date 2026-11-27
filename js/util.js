@@ -20,6 +20,13 @@
     return /^https?:\/\//i.test(String(value || '').trim());
   }
 
+  // The colliery id after "#". A broken code like "#100%" would make decodeURIComponent throw,
+  // so fall back to the text as it is.
+  function hashId() {
+    var raw = location.hash.replace(/^#/, '');
+    try { return decodeURIComponent(raw); } catch (e) { return raw; }
+  }
+
   // Company names: the "operators" list if given,
   // otherwise the "operator" text split at semicolons with (dates) removed.
   function operatorsOf(props) {
@@ -106,7 +113,7 @@
   }
 
   window.CollieryUtil = {
-    escapeHtml: escapeHtml, slugify: slugify, isHttpUrl: isHttpUrl,
+    escapeHtml: escapeHtml, slugify: slugify, isHttpUrl: isHttpUrl, hashId: hashId,
     operatorsOf: operatorsOf, FIELD_COLORS: FIELD_COLORS,
     plain: plain, typoDistance: typoDistance, typosAllowed: typosAllowed, nameMatch: nameMatch
   };

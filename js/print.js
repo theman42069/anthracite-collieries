@@ -82,7 +82,7 @@
       '<footer>Printed from theman42069.github.io/anthracite-collieries/#' + esc(p.id) + ' on ' + new Date().toLocaleDateString() + '.</footer>';
   }
 
-  var id = decodeURIComponent(location.hash.slice(1));
+  var id = U.hashId();
   Promise.all([
     fetch('data/collieries.geojson').then(function (r) { return r.json(); }),
     fetch('data/memorial.json').then(function (r) { return r.json(); })

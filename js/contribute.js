@@ -70,7 +70,7 @@
         o.textContent = p.name;
         pick.appendChild(o);
       });
-    var id = decodeURIComponent(location.hash.slice(1));
+    var id = window.CollieryUtil.hashId();
     if (id) pick.value = id;
   });
 
