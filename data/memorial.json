@@ -52,7 +52,11 @@
                     "PNA":  {
                                 "title":  "Pennsylvania Newspaper Archive, Penn State (Miners\u0027 Journal, Sunbury American, Freeland Tribune, Evening Herald and other papers)",
                                 "url":  "https://panewsarchive.psu.edu/"
-                            }
+                            },
+                    "IOCR":  {
+                                 "title":  "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania (1874-1891) and Report of the Bureau of Mines (1899): fatal accident lists, read from the archive.org scans",
+                                 "url":  "https://archive.org/search?query=%22Reports+of+the+Inspectors+of+Mines%22+anthracite"
+                             }
                 },
     "years_searched":  "Every year from 1899 to 1918 and 1924 to 1972 is covered by the state accident registers. 1919 to 1923 comes from local newspaper reports and is not complete. For 1869 to 1898 the names come from the inspectors\u0027 yearly reports and genealogy transcriptions, which are complete for most Northumberland County years but have gaps elsewhere.",
     "people":  [
@@ -1117,6 +1121,36 @@
                        "Widow"
                    ],
                    [
+                       "1874-04-13",
+                       "John Nevins",
+                       "",
+                       "",
+                       "big-mine-run-west-colliery",
+                       "Killed by an explosion of fire-damp",
+                       "IOCR",
+                       "Read from the scanned report on archive.org (reportsofinspect1874penn, scan n126); machine-read (OCR) text."
+                   ],
+                   [
+                       "1874-04-23",
+                       "Edward Hockly",
+                       "",
+                       "",
+                       "big-mine-run-west-colliery",
+                       "Died of injuries from a fall of coal",
+                       "IOCR",
+                       "The scan reads \"Ilockly\". Read from the scanned report on archive.org (reportsofinspect1874penn, scan n126); machine-read (OCR) text."
+                   ],
+                   [
+                       "1874-04-25",
+                       "Thomas Stack",
+                       "",
+                       "",
+                       "plank-ridge-colliery",
+                       "Killed by a fall of coal",
+                       "IOCR",
+                       "Read from the scanned report on archive.org (reportsofinspect1874penn, scan n126); machine-read (OCR) text."
+                   ],
+                   [
                        "1874-05-23",
                        "Edward Hackey",
                        "",
@@ -1137,6 +1171,26 @@
                        "Listed at \"Hickory Swamps\" (1875 report)"
                    ],
                    [
+                       "1874-07",
+                       "Michael Barrett",
+                       "",
+                       "",
+                       "girard-mammoth-colliery",
+                       "Killed by a fall of coal",
+                       "IOCR",
+                       "Day not readable in the scan. Read from the scanned report on archive.org (reportsofinspect1874penn, scan n126); machine-read (OCR) text."
+                   ],
+                   [
+                       "1874-07-02",
+                       "Edward Chambers",
+                       "",
+                       "",
+                       "shenandoah-city-colliery",
+                       "Killed by an explosion of fire-damp",
+                       "IOCR",
+                       "Read from the scanned report on archive.org (reportsofinspect1874penn, scan n126); machine-read (OCR) text."
+                   ],
+                   [
                        "1874-07-15",
                        "William Heiser",
                        "",
@@ -1145,6 +1199,26 @@
                        "Fall of a plank",
                        "N",
                        "Widow and 6 children; listed at the St. Nicholas Colliery"
+                   ],
+                   [
+                       "1874-07-15",
+                       "Wm. Heiser",
+                       "",
+                       "",
+                       "st-nicholas-breaker",
+                       "Killed by the fall of a plank in the slope",
+                       "IOCR",
+                       "The scan reads \"Ileiser\"; listed at St. Nicholas. Read from the scanned report on archive.org (reportsofinspect1874penn, scan n126); machine-read (OCR) text."
+                   ],
+                   [
+                       "1874-07-28",
+                       "John Malono",
+                       "",
+                       "",
+                       "bear-run-colliery",
+                       "Died; injured by an explosion of powder",
+                       "IOCR",
+                       "Read from the scanned report on archive.org (reportsofinspect1874penn, scan n126); machine-read (OCR) text."
                    ],
                    [
                        "1874-08-12",
@@ -1337,6 +1411,16 @@
                        "Listed at the Cameron Colliery"
                    ],
                    [
+                       "1875-03-19",
+                       "Joseph Gantley",
+                       "",
+                       "",
+                       "glen-burn-colliery",
+                       "Killed by a fall of rocks",
+                       "IOCR",
+                       "Listed at the Cameron colliery (later Glen Burn). Read from the scanned report on archive.org (reportsofinspect1875penn, scan n119); machine-read (OCR) text."
+                   ],
+                   [
                        "1875-04-12",
                        "James O\u0027Brien",
                        "",
@@ -1395,6 +1479,16 @@
                        "",
                        "L",
                        ""
+                   ],
+                   [
+                       "1875-07",
+                       "George Kurlinski",
+                       "",
+                       "",
+                       "buck-ridge-colliery",
+                       "Killed by being run over by wagons",
+                       "IOCR",
+                       "Day not readable in the scan. Read from the scanned report on archive.org (reportsofinspect1875penn, scan n119); machine-read (OCR) text."
                    ],
                    [
                        "1875-07-14",
@@ -1725,6 +1819,26 @@
                        "Burned by an explosion of firedamp as he entered his breast",
                        "I",
                        "Did not seem badly burned at first, but died"
+                   ],
+                   [
+                       "1876",
+                       "John Walsh",
+                       "",
+                       "door-tender",
+                       "indian-ridge-colliery",
+                       "Killed at Indian Ridge shaft",
+                       "IOCR",
+                       "Accident No. 11 in the report. Read from the scanned report on archive.org (reportsofinspect1876penn, scan n45); machine-read (OCR) text."
+                   ],
+                   [
+                       "1876",
+                       "Henry Foulk",
+                       "",
+                       "laborer",
+                       "lawrence-colliery",
+                       "Killed in Lawrence \u0026 Merkle\u0027s colliery",
+                       "IOCR",
+                       "Accident No. 17; the scan reads \"Ilenry\". Read from the scanned report on archive.org (reportsofinspect1876penn, scan n47); machine-read (OCR) text."
                    ],
                    [
                        "1876-03-11",
@@ -2165,6 +2279,16 @@
                        "",
                        "L",
                        "Listed at \"Locust Gap\", Locust Gap (1877 inspectors\u0027 report, Shamokin district)"
+                   ],
+                   [
+                       "1877-10-30",
+                       "Pat McNanaman",
+                       "45",
+                       "",
+                       "preston-no-2-colliery",
+                       "Killed at Preston No. 2",
+                       "IOCR",
+                       "Read from the scanned report on archive.org (reportsofinspect1877penn, scan n65); machine-read (OCR) text."
                    ],
                    [
                        "1877-11-16",
@@ -4417,6 +4541,16 @@
                        ""
                    ],
                    [
+                       "1884-06-23",
+                       "Robert Hay",
+                       "18",
+                       "laborer",
+                       "new-boston-colliery",
+                       "Killed by the fall of a trestle",
+                       "IOCR",
+                       "Listed at Middle Lehigh (the New Boston colliery); single. Read from the scanned report on archive.org (reportsofinspect1884penn, scan n25); machine-read (OCR) text."
+                   ],
+                   [
                        "1884-07-23",
                        "Henry Haupt",
                        "",
@@ -4937,6 +5071,16 @@
                        ""
                    ],
                    [
+                       "1886-01-26",
+                       "James Curran",
+                       "19",
+                       "driver",
+                       "bear-valley-colliery",
+                       "Died from injuries",
+                       "IOCR",
+                       "Bear Valley, Northumberland County. Read from the scanned report on archive.org (reportsofinspect1886penn, scan n207); machine-read (OCR) text."
+                   ],
+                   [
                        "1886-02-06",
                        "Patrick Murphy",
                        "25",
@@ -4995,6 +5139,16 @@
                        "Fell down the third lift of the No. 2 slope",
                        "N",
                        "Widow and 1 child"
+                   ],
+                   [
+                       "1886-05-11",
+                       "Owen Monaghen",
+                       "30",
+                       "repairman",
+                       "centralia-colliery",
+                       "Killed by falling down the third lift",
+                       "IOCR",
+                       "Read from the scanned report on archive.org (reportsofinspect1886penn, scan n207); machine-read (OCR) text."
                    ],
                    [
                        "1886-06-10",
@@ -5937,6 +6091,16 @@
                        ""
                    ],
                    [
+                       "1890-07",
+                       "John Covoc",
+                       "16",
+                       "driver",
+                       "bear-valley-colliery",
+                       "Killed at Bear Valley colliery",
+                       "IOCR",
+                       "Read from the scanned report on archive.org (reportsofinspect1890penn, scan n267); machine-read (OCR) text."
+                   ],
+                   [
                        "1890-07-02",
                        "Evan Harris",
                        "31",
@@ -6015,6 +6179,26 @@
                        "Crushed by a lump of coal that fell from the top while firing a hole; the coroner\u0027s jury blamed the miner in charge",
                        "LOC",
                        "Hungarian. Evening Herald (Shenandoah), Sept. 5, 1891"
+                   ],
+                   [
+                       "1891",
+                       "Frank Scheoler",
+                       "40",
+                       "",
+                       "lawrence-colliery",
+                       "Killed at Lawrence colliery",
+                       "IOCR",
+                       "Accident No. 33. Read from the scanned report on archive.org (reportsofinspect1891penn, scan n250); machine-read (OCR) text."
+                   ],
+                   [
+                       "1891",
+                       "John Hershock",
+                       "35",
+                       "laborer",
+                       "burnside-colliery",
+                       "Killed at Burnside colliery",
+                       "IOCR",
+                       "Read from the scanned report on archive.org (reportsofinspect1891penn, scan n302); machine-read (OCR) text."
                    ],
                    [
                        "1891-01-03",
@@ -9055,6 +9239,16 @@
                        "Fatally injured by falling coal",
                        "LOC",
                        "Evening Herald (Shenandoah), Dec. 9, 1898"
+                   ],
+                   [
+                       "1899",
+                       "Simon Mafiia",
+                       "",
+                       "miner",
+                       "lawrence-colliery",
+                       "Killed while working at Lawrence",
+                       "IOCR",
+                       "Name as the scan reads it. Read from the scanned report on archive.org (reportofbureauof1899penn, scan n465); machine-read (OCR) text."
                    ],
                    [
                        "1899-01-11",

@@ -45,22 +45,52 @@
                                                            {
                                                                "url":  "photos/alaska-colliery-center.webp",
                                                                "caption":  "\"Reading Anthracite Colliery Center. A colliery operation near Mt. Carmel, Pa., electrically equipped, and with high speed automatic machinery for dumping coal cars into the cleaner plant at the left.\" (caption printed with the photo)",
-                                                               "credit":  "Page from a Reading Anthracite Co. publication (title and caption printed with the photo). Found on Facebook; original source unknown."
+                                                               "credit":  "Page from a Reading Anthracite Co. publication (title and caption printed with the photo). Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/alaska-aerial-sepia.webp",
                                                                "caption":  "Aerial view of the colliery.",
-                                                               "credit":  "Aerial photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Aerial photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/alaska-shaft-and-cleaner.webp",
                                                                "caption":  "Headframe and plant building in winter.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/alaska-aerial-overhead.webp",
                                                                "caption":  "Overhead aerial view of the site.",
-                                                               "credit":  "Vertical aerial survey photograph. Found on Facebook; original source unknown."
+                                                               "credit":  "Vertical aerial survey photograph. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/alaska-breaker-wittemann.webp",
+                                                               "caption":  "\"Alaska Colliery, Mt. Carmel, Pa.\" The wooden breaker, with a line of workers in front, before the 1926 fire. Date not recorded.",
+                                                               "credit":  "Wittemann Collection, Library of Congress Prints and Photographs Division, LC-USZ62-66303 (https://www.loc.gov/item/2003688435/). The Library has not evaluated its rights status; published before 1931, so likely public domain in the United States."
+                                                           },
+                                                           {
+                                                               "url":  "photos/alaska-hoist-house-1918.webp",
+                                                               "caption":  "The hoist house at the No. 10 Plane in the Mammoth vein, with the mouth of the plane at its left corner. The electric hoist inside was installed in 1917.",
+                                                               "credit":  "Coal Age, Vol. 13, No. 15 (April 13, 1918), p. 672, \"Electric Hoist at Alaska Colliery\"; photographer not named. Via Internet Archive (https://archive.org/details/sim_coal-age_1918-04-13_13_15). Public domain in the United States (published before 1931)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/alaska-hoist-room-1918-a.webp",
+                                                               "caption":  "Inside the No. 10 Plane hoist house: the two-speed electric hoist built by the S. Flory Manufacturing Co. of Bangor, Pa., with its operator.",
+                                                               "credit":  "Coal Age, Vol. 13, No. 15 (April 13, 1918), p. 672, Fig. 1; photographer not named. Via Internet Archive (https://archive.org/details/sim_coal-age_1918-04-13_13_15). Public domain in the United States (published before 1931)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/alaska-hoist-room-1918-b.webp",
+                                                               "caption":  "The other side of the No. 10 Plane electric hoist, showing its gearing and drum.",
+                                                               "credit":  "Coal Age, Vol. 13, No. 15 (April 13, 1918), p. 672, Fig. 2; photographer not named. Via Internet Archive (https://archive.org/details/sim_coal-age_1918-04-13_13_15). Public domain in the United States (published before 1931)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/alaska-breaker-fire-1926.webp",
+                                                               "caption":  "\"Alaska Breaker Passes Away in Clouds of Smoke.\" The ruins still smoking and being hosed down, with a crowd watching from the tracks. Coal Age gave the date as April 17, 1926, and said the breaker burned almost level with the ground within two hours.",
+                                                               "credit":  "Coal Age, Vol. 29, No. 17 (April 29, 1926), p. 613; photographer not named. Via Internet Archive (https://archive.org/details/sim_coal-age_1926-04-29_29_17). Public domain in the United States (published before 1931)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/alaska-anglin-1930.webp",
+                                                               "caption":  "Richard Anglin, superintendent of the Alaska Colliery, wearing a World War I trench helmet converted into a miner's safety hat, 1930.",
+                                                               "credit":  "Edmonton Bulletin, December 8, 1930, news-photo page; photographer and agency not named. Via Internet Archive (https://archive.org/details/EDJ_1930120801). Public domain in the United States (published before 1931)."
                                                            }
                                                        ],
                                             "sources":  [
@@ -157,12 +187,12 @@
                                                            {
                                                                "url":  "photos/scott-breaker.jpg",
                                                                "caption":  "Scott Colliery breaker (photo labeled \"Scott – Kulpmont\").",
-                                                               "credit":  "Photograph print, hand-labeled \"Scott – Kulpmont\". Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print, hand-labeled \"Scott – Kulpmont\". Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/scott-panorama.jpg",
                                                                "caption":  "Panoramic view of the colliery with the town beyond.",
-                                                               "credit":  "Newspaper halftone; the newspaper is not identified. Found on Facebook; original source unknown."
+                                                               "credit":  "Newspaper halftone; the newspaper is not identified. Original source unknown."
                                                            }
                                                        ],
                                             "operator":  "Susquehanna Coal Company (1894–1917); Susquehanna Collieries Company (1917–1922); Susquehanna Collieries Co., M.A. Hanna subsidiary (1922–1928)",
@@ -235,6 +265,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Mount Carmel (Mount Carmel Township)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/sayre-sayre-colliery-36.webp",
+                                                               "caption":  "Sayre Colliery, 1926",
+                                                               "credit":  "Photograph, 1926. Original source unknown. Via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sayre_colliery.jpg). Marked public domain."
+                                                           }
+                                                       ],
                                             "operator":  "Lehigh Valley Coal Company",
                                             "years_active":  "c. 1905–c. 1930 (deep mining)",
                                             "year_opened":  1905,
@@ -295,6 +332,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Mount Carmel (Mount Carmel Township, on Locust Mountain south of the borough)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/reliance-reliance-breaker-35.webp",
+                                                               "caption":  "Reliance breaker, Mount Carmel",
+                                                               "credit":  "Photograph dated 1900 on Wikimedia Commons. Original source unknown (https://commons.wikimedia.org/wiki/File:Reliance_Breaker.jpg). Marked public domain."
+                                                           }
+                                                       ],
                                             "operator":  "Thos. Baumgardner \u0026 Co. (1867–c. 1890s); Philadelphia and Reading Coal and Iron Company (by 1902–1956); Reading Anthracite Company (Reliance Pit strip mining, 1956–1960s)",
                                             "years_active":  "1867–1955 (deep mining)",
                                             "year_opened":  1867,
@@ -369,6 +413,10 @@
                                                             {
                                                                 "id":  "maysville-colliery",
                                                                 "note":  "The Maysville slopes sent their coal to the Glen Burn breaker."
+                                                            },
+                                                            {
+                                                                "id":  "glen-burn-no-1-slope",
+                                                                "note":  "The No. 1 Slope beside the breaker is the most likely entry used by the 1968–1977 public mine tour."
                                                             }
                                                         ],
                                             "field":  "Western Middle",
@@ -378,62 +426,72 @@
                                                            {
                                                                "url":  "photos/glen-burn-cameron-postcard.jpg",
                                                                "caption":  "\"S-26 Cameron Colliery, Shamokin, Pa.\" (postcard from when the colliery was named Cameron).",
-                                                               "credit":  "Linen postcard S-26, printer\u0027s code 3A-H1430 (Curt Teich \u0026 Co., 1933). Found on Facebook; original source unknown."
+                                                               "credit":  "Linen postcard S-26, printer\u0027s code 3A-H1430 (Curt Teich \u0026 Co., 1933). Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-gap-engraving.jpg",
                                                                "caption":  "\"Gap Colliery \u0026 Breaker\" (engraving). The Gap was the site\u0027s earliest name.",
-                                                               "credit":  "19th-century engraving; the book or atlas it came from is not identified. Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "19th-century engraving; the book or atlas it came from is not identified. Original source unknown. Public domain in the U.S. by age."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-breaker-culm-bank.jpg",
                                                                "caption":  "\"View of Breaker and Culm Bank, Shamokin\" (caption printed with the photo).",
-                                                               "credit":  "Plate from an early-1900s book of Shamokin views (photographed page; same book as the Luke Fidler breaker plate). The book is not identified. Found on Facebook; original source unknown."
+                                                               "credit":  "Plate from an early-1900s book of Shamokin views (photographed page; same book as the Luke Fidler breaker plate). The book is not identified. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-breaker-plane.jpg",
                                                                "caption":  "The breaker, with an inclined plane running up the mountainside behind it.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-breaker-close.jpg",
                                                                "caption":  "Close view of the breaker buildings and conveyors.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-breaker-town.jpg",
                                                                "caption":  "The breaker below the refuse bank, with the town beyond.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-miners-walking.jpg",
                                                                "caption":  "Three miners walking past the breaker.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-mine-car.jpg",
                                                                "caption":  "Miners in a mine car at the mouth of the slope.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-locomotive.jpg",
                                                                "caption":  "Miners on an underground mine locomotive.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-coal-face.jpg",
                                                                "caption":  "Two miners at work at the coal face.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-underground.jpg",
                                                                "caption":  "Two miners working underground.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-mine-tour.jpg",
                                                                "caption":  "Visitors in hard hats on the public mine tour car, under a sign reading \"Glen Burn Mine: World\u0027s 1st Tour of a Working Anthracite Mine.\"",
-                                                               "credit":  "Press-style photograph print, 1960s. Found on Facebook; original source unknown."
+                                                               "credit":  "Press-style photograph print, 1960s. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/glen-burn-0126a-20.webp",
+                                                               "caption":  "Cameron Colliery, Shamokin (postcard, State Archives no. 0126A)",
+                                                               "credit":  "Postcard, 1908-10-23. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185681). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
+                                                           },
+                                                           {
+                                                               "url":  "photos/glen-burn-0127a-22.webp",
+                                                               "caption":  "Cameron Colliery, Shamokin (postcard, State Archives no. 0127A)",
+                                                               "credit":  "Postcard, early 1900s. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185701). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
                                                            }
                                                        ],
                                             "operator":  "Mineral Railroad \u0026 Mining Co. (Pennsylvania Railroad / Northern Central), to 1917; Susquehanna Coal Co., to 1917; Susquehanna Collieries Co., 1917–1930s; Stevens Coal Co. (lessee), 1930s–1940; Susquehanna, 1940–1966; Kerris \u0026 Helfrick Inc., 1966–c.1970; independent operator (unconfirmed), late 1980s–c.1995",
@@ -483,6 +541,80 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
+                                                              -76.56348,
+                                                              40.79382
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "glen-burn-no-1-slope",
+                                            "name":  "Glen Burn No. 1 Slope (Mine Tour)",
+                                            "other_names":  [
+                                                                "Cameron No. 1 Slope",
+                                                                "Glen Burn Mine Tour"
+                                                            ],
+                                            "type":  "shaft",
+                                            "operators":  [
+                                                              "Susquehanna Collieries Company",
+                                                              "Stevens Coal Company",
+                                                              "Kerris & Helfrick Inc.",
+                                                              "LAREDO (tour operator)"
+                                                          ],
+                                            "status_tags":  [
+                                                                "nothing remains"
+                                                            ],
+                                            "related":  [
+                                                            {
+                                                                "id":  "glen-burn-colliery",
+                                                                "note":  "The No. 1 Slope opened beside the Glen Burn (Cameron) breaker, and is the most likely entry used by the 1968–1977 Glen Burn Mine Tour."
+                                                            }
+                                                        ],
+                                            "field":  "Western Middle",
+                                            "county":  "Northumberland County",
+                                            "nearest_town":  "Shamokin / Coal Township, along Route 61",
+                                            "operator":  "Susquehanna Collieries Co. and Stevens Coal Co. (1930s); Susquehanna, 1940–1966; Kerris & Helfrick Inc., 1966–c.1970; public tour run by LAREDO under lease, 1968–1977",
+                                            "years_active":  "Opening year not found – 1970 (deep mining); public mine tour 1968–1977",
+                                            "year_opened":  null,
+                                            "year_closed":  1970,
+                                            "status":  "Surface plant demolished; no visible opening. The restored tour mantrip is on display at the Anthracite Outdoor Adventure Area (AOAA) in Coal Township.",
+                                            "confidence":  "Low to medium. The pin is the No. 1 Slope shown on the 1932 and 1938 surface maps. No source says in words which opening the tour used; it is matched from 1968 tour photos, which show the mantrip entering a timbered portal right beside the breaker. The Rock Slope, about 50 m farther east (engine house at 40.79372, -76.56296), is the other candidate.",
+                                            "history":  "The No. 1 Slope sat in the colliery yard just east of the Cameron (later Glen Burn) breaker, with its own engine house and a tipple that fed the breaker by conveyor; it appears on the Susquehanna Collieries fire-insurance map of 1932 and the Stevens Coal Company surface map of 1938. On June 22, 1968, LAREDO, a nonprofit set up in 1967, opened public tours of the still-working Glen Burn mine under a lease from Kerris & Helfrick, billing it as the \"World's 1st Tour of a Working Anthracite Mine.\" Visitors in hard hats rode a mantrip about 12 minutes into the mine, guided by former miners; 15,499 people came in the first season and 18,643 in 1969. Photos from July 1968 show the mantrip entering a timbered portal right beside the breaker. LAREDO could no longer afford the tour, and in May 1977 it was announced that it would not reopen. One of the tour mantrips was restored by welding students at the Northumberland County Career and Technology Center and has been on display at the AOAA since May 2024.",
+                                            "photo_url":  "",
+                                            "photo_caption":  "",
+                                            "photo_credit":  "",
+                                            "sources":  [
+                                                            {
+                                                                "title":  "PA Mine Map Atlas, BMSA_8106: Stevens Coal Co., Cameron Colliery Surface Improvements (1938)",
+                                                                "url":  "https://www.pasda.psu.edu/minemaps/Map_Repository/DEP_Pottsville/PDF_Images/BMSA_8106.pdf"
+                                                            },
+                                                            {
+                                                                "title":  "PA Mine Map Atlas, BMSA_8247: Susquehanna Collieries Co., Cameron Colliery Insurance map (1932)",
+                                                                "url":  "https://www.pasda.psu.edu/minemaps/Map_Repository/DEP_Pottsville/PDF_Images/BMSA_8247.pdf"
+                                                            },
+                                                            {
+                                                                "title":  "Dalado Photography, Glen Burn Colliery (Glen Burn Mine Tour photos, 1968–1971)",
+                                                                "url":  "https://www.daladophotography.com/OldPhotographs/Old-Coal-Mining/GlenBurnColliery/i-4Vrx8CX"
+                                                            },
+                                                            {
+                                                                "title":  "Railway Preservation News forum, \"Others Have Our Problems\" (quotes 1968–1977 tour history)",
+                                                                "url":  "https://www.rypn.org/forums/viewtopic.php?f=1&t=42070&p=277428"
+                                                            },
+                                                            {
+                                                                "title":  "The Daily Item, \"Refurbished mining shuttle on display at AOAA\" (May 2024)",
+                                                                "url":  "https://uk.news.yahoo.com/refurbished-mining-shuttle-display-aoaa-171700886.html"
+                                                            },
+                                                            {
+                                                                "title":  "Lykens Valley History, \"Shamokin – Tour of the Glen Burn Mine\" (postcard)",
+                                                                "url":  "https://www.lykensvalley.org/shamokin-tour-of-the-glen-burn-mine/"
+                                                            }
+                                                        ],
+                                            "location_note":  "Pin is at the foot of the \"No. 1 Slope Tipple\" on the 1938 surface map BMSA_8106, converted to coordinates with that map's PA Mine Map Atlas world file. The breaker on the same map converts to within 6 m of the Glen Burn breaker pin, so the two pins agree. Accuracy about 30–50 m; not field-verified."
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
                                                               -76.53839,
                                                               40.77281
                                                           ]
@@ -515,7 +647,7 @@
                                                            {
                                                                "url":  "photos/big-mountain-colliery.webp",
                                                                "caption":  "The colliery\u0027s wooden breaker and headframe, with an inclined plane running up the refuse bank.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            }
                                                        ],
                                             "operator":  "Jacob Mowry (1837–1840); Sheff \u0026 Black (1845–1856); Bird, Douty \u0026 John (1856–1867); J. Langdon \u0026 Co. (1867–1873); Edward Patterson, Llewellyn \u0026 Co. (1873–1886); Philadelphia \u0026 Reading Coal and Iron Co. (1886–1934, operated as part of the Henry Clay Colliery)",
@@ -630,27 +762,27 @@
                                                            {
                                                                "url":  "photos/burnside-breaker-yard.jpg",
                                                                "caption":  "The breaker and yard, with loaded railroad cars, a headframe at right and automobiles on the road.",
-                                                               "credit":  "Photograph print, about 1920s. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print, about 1920s. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/burnside-breaker.jpg",
                                                                "caption":  "The breaker and surrounding buildings below the refuse bank.",
-                                                               "credit":  "Photograph print, about 1920s. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print, about 1920s. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/burnside-lawn-sign.jpg",
                                                                "caption":  "\"Burnside Colliery\" spelled out on the hillside lawn, with railroad boxcars and mules in the foreground.",
-                                                               "credit":  "Photograph print, about 1910s–20s (one of a set of three Burnside views). Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print, about 1910s–20s (one of a set of three Burnside views). Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/burnside-headframe.jpg",
                                                                "caption":  "Headframe with mine cars, railroad boxcars and steam pipes in the foreground.",
-                                                               "credit":  "Photograph print, about 1910s–20s (one of a set of three Burnside views). Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print, about 1910s–20s (one of a set of three Burnside views). Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/burnside-buildings.jpg",
                                                                "caption":  "Colliery buildings and steam pipes along the wooded hillside.",
-                                                               "credit":  "Photograph print, about 1910s–20s (one of a set of three Burnside views). Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print, about 1910s–20s (one of a set of three Burnside views). Original source unknown."
                                                            }
                                                        ],
                                             "operator":  "Stephen Bittenbender Son \u0026 Co. (1863–1871); Isaac May \u0026 Co. (1871–1878); Philadelphia \u0026 Reading Coal and Iron Co. (1878–1933)",
@@ -710,17 +842,17 @@
                                                            {
                                                                "url":  "photos/bear-valley-colliery-view.jpg",
                                                                "caption":  "The colliery\u0027s breaker and yard beside the railroad tracks.",
-                                                               "credit":  "Hand-colored photograph. Found on Facebook; original source unknown."
+                                                               "credit":  "Hand-colored photograph. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/bear-valley-breaker-boys.webp",
                                                                "caption":  "Workers posed with a sign reading \"Bear Valley Breaker Boys, 100% Goggles.\"",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/bear-valley-lumber-yard.jpg",
                                                                "caption":  "Mine timber stacked in the yard below the breaker, with a Pennsylvania Railroad car in the foreground.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            }
                                                        ],
                                             "operator":  "Shamokin and Bear Valley Coal Co. (1863–1870, lessees Booth, Loeb \u0026 Foltz then Heim/Goodwill \u0026 Co.); Philadelphia \u0026 Reading Coal and Iron Co. (1873/1878–1938); Bear Valley Coal Co. (1938–1939)",
@@ -784,12 +916,27 @@
                                                            {
                                                                "url":  "photos/buck-ridge-breaker.webp",
                                                                "caption":  "The breaker, with a mine locomotive on the trestle and a Pennsylvania Railroad hopper car in the foreground.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/buck-ridge-yard.webp",
                                                                "caption":  "Colliery yard with buildings, rail cars and equipment below the hillside.",
-                                                               "credit":  "Panoramic photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Panoramic photograph print. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/buck-ridge-front-stereoview.webp",
+                                                               "caption":  "\"1210. Front of Buck Ridge.\" The breaker and its head-house, with coal cars on the tracks below. Stereoview from the series \"Coal Fields of Penn'a, Shamokin and Vicinity\" (title printed on the card).",
+                                                               "credit":  "C. W. Woodward, photographer and publisher, Rochester, N.Y. (printed on the card). Robert N. Dennis collection of stereoscopic views, New York Public Library, digital ID G91F316_060F (https://digitalcollections.nypl.org). Public domain."
+                                                           },
+                                                           {
+                                                               "url":  "photos/buck-ridge-plane-stereoview.webp",
+                                                               "caption":  "\"1220. Plain Buck Ridge Breaker\" (probably \"Plane\"). A wide view down the wooded valley toward the colliery buildings. Stereoview from the series \"Coal Fields of Penn'a, Shamokin and Vicinity\" (title printed on the card).",
+                                                               "credit":  "C. W. Woodward, photographer and publisher, Rochester, N.Y. (printed on the card). Robert N. Dennis collection of stereoscopic views, New York Public Library, digital ID G91F316_064F (https://digitalcollections.nypl.org). Public domain."
+                                                           },
+                                                           {
+                                                               "url":  "photos/buck-ridge-drift-mouth-stereoview.webp",
+                                                               "caption":  "\"1221. Drift Mouth, Buck Ridge Breaker.\" Mules hauling loaded coal cars out of the drift entrance, with men riding the cars. Stereoview on an \"American Scenery\" mount (title printed on the card).",
+                                                               "credit":  "Stereoview, publisher not printed on the card. Robert N. Dennis collection of stereoscopic views, New York Public Library, digital ID G91F316_012F (https://digitalcollections.nypl.org). Public domain."
                                                            }
                                                        ],
                                             "operator":  "Operator before 1884 not established; Philadelphia \u0026 Reading Coal and Iron Co. owned it through at least 1884, abandoned it either c. 1889 (per one source) or c. 1900 (per another, conflicting source); Buck Ridge Coal Mining Co. (1903–mid-1920s, incorporated 1911, bought the property 1923); later Puritan Coal Mining Co.; Junior Coal Co. (1931–32)",
@@ -871,22 +1018,32 @@
                                                            {
                                                                "url":  "photos/luke-fidler-breaker-shamokin.jpg",
                                                                "caption":  "\"Luke Fidler Breaker, Shamokin\" (caption printed with the photo).",
-                                                               "credit":  "Plate from an early-1900s book of Shamokin views (photographed page; same book as the Glen Burn \"View of Breaker and Culm Bank\" plate). The book is not identified. Found on Facebook; original source unknown."
+                                                               "credit":  "Plate from an early-1900s book of Shamokin views (photographed page; same book as the Glen Burn \"View of Breaker and Culm Bank\" plate). The book is not identified. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/luke-fidler-postcard.jpg",
                                                                "caption":  "\"Luke Fidler Colliery, Shamokin, Pa.\" (hand-colored postcard).",
-                                                               "credit":  "Hand-colored postcard; publisher not shown. Found on Facebook; original source unknown."
+                                                               "credit":  "Hand-colored postcard; publisher not shown. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/luke-fidler-overview.jpg",
                                                                "caption":  "The colliery from across the railroad tracks, with the breaker at right.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/luke-fidler-trestle.jpg",
                                                                "caption":  "Trestles, a water tank and colliery buildings beside the tracks.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/luke-fidler-0123a-27.webp",
+                                                               "caption":  "Luke Fidler Colliery, Shamokin (postcard, State Archives no. 0123A)",
+                                                               "credit":  "Postcard, 1913-09-02. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185693). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
+                                                           },
+                                                           {
+                                                               "url":  "photos/luke-fidler-silt-bank-at-susquehanna-collieries-company-29.webp",
+                                                               "caption":  "Silt bank at Luke Fidler Colliery, Susquehanna Collieries Company",
+                                                               "credit":  "Photograph, Summer 1926. Pennsylvania Geological Survey, via POWER Library PA Photos and Documents (https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aspgsl-photo_1820). Rights not stated; check with the Pennsylvania Geological Survey before reuse."
                                                            }
                                                        ],
                                             "operator":  "Susquehanna Coal Company (one of seven mines it ran in the county, through 1917); Susquehanna Collieries Company (1917–December 1928)",
@@ -966,17 +1123,22 @@
                                                            {
                                                                "url":  "photos/henry-clay-postcard.jpg",
                                                                "caption":  "\"Henry Clay Colliery, Shamokin, Pa.\" The breaker, with a headframe on the hill at left (hand-colored postcard).",
-                                                               "credit":  "Hand-colored postcard; publisher not shown. Found on Facebook; original source unknown."
+                                                               "credit":  "Hand-colored postcard; publisher not shown. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/henry-clay-breaker-tracks-color.jpg",
                                                                "caption":  "The breaker beside the railroad curve, with two men sitting by the tracks (colorized).",
-                                                               "credit":  "Old photograph, colorized by an unknown person. Found on Facebook; original source unknown."
+                                                               "credit":  "Old photograph, colorized by an unknown person. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/henry-clay-snow-town.jpg",
                                                                "caption":  "Colliery buildings in winter, with the town spread across the valley behind (colorized).",
-                                                               "credit":  "Old photograph, colorized by an unknown person. Found on Facebook; original source unknown."
+                                                               "credit":  "Old photograph, colorized by an unknown person. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/henry-clay-general-view-1905.webp",
+                                                               "caption":  "\"General view of the Henry Clay Colliery, Shamokin, Pa.\" The colliery in its valley, seen from the hillside (postcard no. 5791).",
+                                                               "credit":  "The Rotograph Co., copyright 1905. Library of Congress Prints and Photographs Division, LC-DIG-pcrd-1a13074 (https://www.loc.gov/item/2025675025/). No known restrictions on publication."
                                                            }
                                                        ],
                                             "operator":  "John Douty \u0026 Son (1849–1852); Bird Douty \u0026 Company (1852–1855, failed); Douty \u0026 Baumgartner (leased 1856, breaker built 1859); Fulton Coal Company / Hass \u0026 Bower (1860–1862); Robert Ammerman \u0026 Company (1862–1868, J.B. Douty as agent); Robertson, Gutterman \u0026 Company (1868–1873); J. Langdon, Fulton \u0026 Company (1873–1885); Philadelphia \u0026 Reading Coal and Iron Company (1885–1933)",
@@ -1055,17 +1217,17 @@
                                                            {
                                                                "url":  "photos/sterling-engraving-fulton-kendricks.jpg",
                                                                "caption":  "\"Stirling Colliery, Fulton \u0026 Kendricks, Proprietors. Coal Tp., North\u0027d Co., Pa.\" (19th-century engraving)",
-                                                               "credit":  "1870s lithograph with the owners\u0027 Philadelphia and New York office addresses, of the kind printed in county atlases; the publication is not identified. Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "1870s lithograph with the owners\u0027 Philadelphia and New York office addresses, of the kind printed in county atlases; the publication is not identified. Original source unknown. Public domain in the U.S. by age."
                                                            },
                                                            {
                                                                "url":  "photos/sterling-slope-portal-1934.jpg",
                                                                "caption":  "Workers at the concrete slope portal dated \"Nov 1934\", the entrance to the Henry Clay and Sterling mines.",
-                                                               "credit":  "Photograph print, 1934 (date cast on the portal). Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print, 1934 (date cast on the portal). Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/sterling-slope-portal-water.jpg",
                                                                "caption":  "The same \"Nov 1934\" portal with mine water pouring out.",
-                                                               "credit":  "Photograph print, 1934 (date cast on the portal). Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print, 1934 (date cast on the portal). Original source unknown."
                                                            }
                                                        ],
                                             "sources":  [
@@ -1242,22 +1404,22 @@
                                                            {
                                                                "url":  "photos/pennsylvania-breaker.jpg",
                                                                "caption":  "The Pennsylvania Colliery breaker, with a row of boiler-house smokestacks and the culm bank behind it.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/pennsylvania-breaker-1933.jpg",
                                                                "caption":  "The breaker from the railroad yard, with loaded hopper cars and a power shovel. The print is marked 1933.",
-                                                               "credit":  "Photograph print with a pencil note including \"1933\". Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print with a pencil note including \"1933\". Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/pennsylvania-draglines.jpg",
                                                                "caption":  "Two draglines strip-mining at the colliery.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/pennsylvania-slope-head-house-1914.jpg",
                                                                "caption":  "\"Susquehanna Coal Co. Pennsylvania Colly. Mt. Carmel, PA. Interior Accommodation Slope Head House protecting workmen and floor from icy winter weather.\" Dated 9-11-14 (Sept. 11, 1914). Caption printed on the photo.",
-                                                               "credit":  "Susquehanna Coal Co. company photograph, September 11, 1914 (caption written on the negative). Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "Susquehanna Coal Co. company photograph, September 11, 1914 (caption written on the negative). Original source unknown. Public domain in the U.S. by age."
                                                            }
                                                        ],
                                             "opened_estimated":  true,
@@ -1296,12 +1458,12 @@
                                                            {
                                                                "url":  "photos/midvalley-breaker-color.jpg",
                                                                "caption":  "The breaker, with the coal incline running up its left side (hand-colored).",
-                                                               "credit":  "Hand-colored print. Found on Facebook; original source unknown."
+                                                               "credit":  "Hand-colored print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/midvalley-miners-mine-car.jpg",
                                                                "caption":  "Miners with cap lamps beside a loaded mine car underground.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            }
                                                        ],
                                             "operator":  "Righter, Leisenring \u0026 Co. (by 1890); Mid Valley Coal Company (Leisenring and Wentz family interests); Hazle Brook Coal Company (from 1923)",
@@ -1375,12 +1537,12 @@
                                                            {
                                                                "url":  "photos/locust-spring-breaker.jpg",
                                                                "caption":  "Original Locust Spring Breaker.",
-                                                               "credit":  "Newspaper clipping; credit line printed under the photo: \"Photo courtesy of Reading Anthracite Co. Historical [Library]\". Found on Facebook; original source unknown."
+                                                               "credit":  "Newspaper clipping; credit line printed under the photo: \"Photo courtesy of Reading Anthracite Co. Historical [Library]\". Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/locust-spring-headframe.jpg",
                                                                "caption":  "Shaft headframe, with loaded mine cars on the incline beside the building.",
-                                                               "credit":  "Halftone print. Found on Facebook; original source unknown."
+                                                               "credit":  "Halftone print. Original source unknown."
                                                            }
                                                        ],
                                             "operator":  "Parvin and Heaton (1862); Connor \u0026 Patterson (lessees); Graber, Kembel \u0026 Company (from 1867); Bartholomew \u0026 Company; Carter \u0026 Gorman (to 1873)",
@@ -1557,17 +1719,22 @@
                                                            {
                                                                "url":  "photos/potts-postcard-color.jpg",
                                                                "caption":  "\"Ashland, Pa. Potts Colliery.\" (hand-colored postcard)",
-                                                               "credit":  "Hand-colored postcard; publisher not shown. Found on Facebook; original source unknown."
+                                                               "credit":  "Hand-colored postcard; publisher not shown. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/potts-breaker-postcard.jpg",
                                                                "caption":  "The breaker and its tall chimneys, with the coal incline at right (postcard).",
-                                                               "credit":  "Rotograph Co. postcard (copyright line partly cut off, about 1905). Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "Rotograph Co. postcard (copyright line partly cut off, about 1905). Original source unknown. Public domain in the U.S. by age."
                                                            },
                                                            {
                                                                "url":  "photos/potts-aerial.webp",
                                                                "caption":  "Aerial view of the colliery and its rail yard.",
-                                                               "credit":  "Aerial photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Aerial photograph print. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/locustdale-potts-0020a-25.webp",
+                                                               "caption":  "Potts Colliery, Ashland (postcard, State Archives no. 0020A)",
+                                                               "credit":  "Postcard, 1905-12-21. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195571). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
                                                            }
                                                        ],
                                             "operator":  "George M. Potts and Company (1857-1862); Locust Dale Coal Company (George H. Potts, president); Laurel Run Improvement Company (bought 1871 by F.B. Gowan of the Philadelphia and Reading Railroad, run by agent Stephen Harris); Philadelphia and Reading Coal and Iron Company (took over 1873, renamed it Potts Colliery)",
@@ -1628,12 +1795,12 @@
                                                            {
                                                                "url":  "photos/pioneer-engraving-bancroft-lewis.webp",
                                                                "caption":  "\"Pioneer Colliery at Ashland, Bancroft Lewis \u0026 Co.\" (19th-century engraving)",
-                                                               "credit":  "19th-century engraving; the book or atlas it came from is not identified. Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "19th-century engraving; the book or atlas it came from is not identified. Original source unknown. Public domain in the U.S. by age."
                                                            },
                                                            {
                                                                "url":  "photos/pioneer-engraving.jpg",
                                                                "caption":  "Engraving of the colliery, with the breaker in the foreground and the plane climbing the mountain.",
-                                                               "credit":  "19th-century engraving; the book it came from is not identified. Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "19th-century engraving; the book it came from is not identified. Original source unknown. Public domain in the U.S. by age."
                                                            }
                                                        ],
                                             "operator":  "Bancroft, Lewis and Company (built it, 1853); later came under the Philadelphia and Reading Coal and Iron Company",
@@ -1705,17 +1872,22 @@
                                                            {
                                                                "url":  "photos/bast-postcard-color.jpg",
                                                                "caption":  "\"Bast Colliery, Ashland, Pa.\" The breaker on its trestle, with the coal incline climbing to the right (hand-colored postcard).",
-                                                               "credit":  "Hand-colored postcard; publisher not shown. Found on Facebook; original source unknown."
+                                                               "credit":  "Hand-colored postcard; publisher not shown. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/bast-breaker-shaft.jpg",
                                                                "caption":  "The breaker on the hillside, with a headframe on the ridge behind and railroad cars below.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/bast-breaker-closeup.jpg",
                                                                "caption":  "Closer view of the breaker buildings.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/bast-0019a-18.webp",
+                                                               "caption":  "Bast Colliery, Ashland (postcard, State Archives no. 0019A)",
+                                                               "credit":  "Postcard, 1906-08-10. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195563). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
                                                            }
                                                        ],
                                             "operator":  "Gideon Bast, Pearson \u0026 Davis (opened 1853, as the east-side drifts of the original Big Mine Colliery); Emanuel Bast, Gideon\u0027s son (bought the east drift workings, 1858); Emanuel Bast and Mr. Steinhilbert (partnership from 1860, operating as Union Colliery); Philadelphia \u0026 Reading Coal \u0026 Iron Company (purchased 1872)",
@@ -1791,7 +1963,7 @@
                                                            {
                                                                "url":  "photos/big-mine-run-engraving.webp",
                                                                "caption":  "Engraving of a colliery and its great culm bank above a mining village (19th century).",
-                                                               "credit":  "19th-century lithograph; the atlas or book it came from is not identified. Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "19th-century lithograph; the atlas or book it came from is not identified. Original source unknown. Public domain in the U.S. by age."
                                                            }
                                                        ],
                                             "operator":  "Gideon Bast and Pearson \u0026 Company (1853-1868); Jeremiah Taylor, Lindsey \u0026 Company (1868-1890s, after Bast\u0027s retirement); Reilly, Lilley \u0026 Lentz (leased 1894-1896); Lehigh Valley Coal Company (from 1896, run together with Centralia Colliery)",
@@ -1863,12 +2035,417 @@
                                                            {
                                                                "url":  "photos/st-nicholas-original-breaker.jpg",
                                                                "caption":  "\"Reading\u0027s Original St. Nicholas Breaker near Mahanoy City, Pa. Erected in 1858\" (caption printed with the photo). The wooden breaker torn down in 1928.",
-                                                               "credit":  "Photograph print with typed caption. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print with typed caption. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/st-nicholas-loading-reading-cars.webp",
                                                                "caption":  "Workers trimming coal as conveyors load Reading Company railroad cars.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-dry-screen-1938.webp",
+                                                               "caption":  "Coal being sorted by size on a \"dry\" screen inside the breaker, 1938.",
+                                                               "credit":  "Sheldon Dick, 1938, for the Farm Security Administration. Library of Congress, digital ID fsa.8c02343 (https://hdl.loc.gov/loc.pnp/fsa.8c02343). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-coal-jig-1938.webp",
+                                                               "caption":  "A \"wet\" jig separator at work inside the breaker, removing rock from the coal, 1938.",
+                                                               "credit":  "Sheldon Dick, 1938, for the Farm Security Administration. Library of Congress, digital ID fsa.8c02345 (https://hdl.loc.gov/loc.pnp/fsa.8c02345). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-inspector-1938.webp",
+                                                               "caption":  "A company inspector examining coal on a car-loading belt, 1938.",
+                                                               "credit":  "Farm Security Administration, 1938. Library of Congress, digital ID fsa.8c02368 (https://hdl.loc.gov/loc.pnp/fsa.8c02368). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-01.webp",
+                                                               "caption":  "Overview of the plant, from the south. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-1). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-02.webp",
+                                                               "caption":  "Overview of the plant, from the east. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-2). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-03.webp",
+                                                               "caption":  "The site north of the breaker: the hamlet of Maple Hill, the steam plant and the thawing shed. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-3). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-04.webp",
+                                                               "caption":  "The breaker site, looking west (pairs with the next photo). (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-4). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-05.webp",
+                                                               "caption":  "The breaker site, looking west (pairs with the previous photo). (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-5). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-06.webp",
+                                                               "caption":  "The breaker, from the east. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-6). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-07.webp",
+                                                               "caption":  "The breaker, seen from the outgoing scales house. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-7). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-08.webp",
+                                                               "caption":  "The breaker, from the southeast. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-8). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-09.webp",
+                                                               "caption":  "The breaker, from the southeast (color). (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-9). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-10.webp",
+                                                               "caption":  "The breaker, from the south. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-10). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-11.webp",
+                                                               "caption":  "The breaker, south side. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-11). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-12.webp",
+                                                               "caption":  "Prepared-coal test lab, from the southwest. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-12). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-13.webp",
+                                                               "caption":  "South side. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-13). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-14.webp",
+                                                               "caption":  "The breaker, from the southwest. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-14). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-15.webp",
+                                                               "caption":  "The breaker, from the southwest. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-15). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-16.webp",
+                                                               "caption":  "North side. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-16). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-17.webp",
+                                                               "caption":  "East side. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-17). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-18.webp",
+                                                               "caption":  "Looking north from the breaker. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-18). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-19.webp",
+                                                               "caption":  "Looking south from the breaker. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-19). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-20.webp",
+                                                               "caption":  "Looking north from the breaker. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-20). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-21.webp",
+                                                               "caption":  "Looking north from the breaker, with the rotary car dump and steam plant in the distance. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-21). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-22.webp",
+                                                               "caption":  "Looking north from the breaker, with the rotary car dump and steam plant in the distance. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-22). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-23.webp",
+                                                               "caption":  "Dorr thickener, northwest of the breaker. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-23). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-24.webp",
+                                                               "caption":  "Top of the main coal conveyor. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-24). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-25.webp",
+                                                               "caption":  "The main coal conveyor emptying onto the main coal feeder. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-25). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-26.webp",
+                                                               "caption":  "The main coal conveyor emptying onto the main coal feeder. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-26). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-27.webp",
+                                                               "caption":  "The main coal conveyor emptying onto the main coal feeder. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-27). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-28.webp",
+                                                               "caption":  "Primary bypass feeder. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-28). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-29.webp",
+                                                               "caption":  "Picking table on the primary bypass feeder. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-29). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-30.webp",
+                                                               "caption":  "Detail of how the screens connect to their cams. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-30). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-31.webp",
+                                                               "caption":  "Looking up to the primary screen level. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-31). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-32.webp",
+                                                               "caption":  "Refuse separator. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-32). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-33.webp",
+                                                               "caption":  "Primary de-silting screens. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-33). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-34.webp",
+                                                               "caption":  "Looking down toward the primary cones control panel. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-34). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-35.webp",
+                                                               "caption":  "Secondary cones control panel. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-35). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-36.webp",
+                                                               "caption":  "No. 2 rolls. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-36). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-37.webp",
+                                                               "caption":  "Looking down on the secondary cones control panel. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-37). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-38.webp",
+                                                               "caption":  "Secondary cone. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-38). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-39.webp",
+                                                               "caption":  "Secondary cone. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-39). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-40.webp",
+                                                               "caption":  "Inside a secondary cone. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-40). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-41.webp",
+                                                               "caption":  "Final sizing screens. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-41). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-42.webp",
+                                                               "caption":  "Final sizing screens. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-42). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-43.webp",
+                                                               "caption":  "Final sizing screens, detail of the cams. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-43). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-44.webp",
+                                                               "caption":  "Final sizing screens, detail of the cams. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-44). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-45.webp",
+                                                               "caption":  "Collector conveyors leading to the loading shakers. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-45). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-46.webp",
+                                                               "caption":  "Hopper and sand pump below the final sizing screens. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-46). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-47.webp",
+                                                               "caption":  "Sand pump and the underside of a secondary cone. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-47). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-48.webp",
+                                                               "caption":  "Underside of a secondary cone. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-48). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-49.webp",
+                                                               "caption":  "Sand pumps below the rice and barley final sizing screens. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-49). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-50.webp",
+                                                               "caption":  "Sand pump motor, with refuse screens beyond. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-50). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-51.webp",
+                                                               "caption":  "Refuse screen below a secondary cone. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-51). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-52.webp",
+                                                               "caption":  "Primary spray pumps. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-52). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-53.webp",
+                                                               "caption":  "Primary incoming water pumps. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-53). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-54.webp",
+                                                               "caption":  "Prepared-coal laboratory. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-54). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-55.webp",
+                                                               "caption":  "Prepared-coal laboratory, sizing shaker. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-55). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-56.webp",
+                                                               "caption":  "Prepared-coal laboratory, sample elevator. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-56). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-57.webp",
+                                                               "caption":  "Prepared-coal laboratory, sample elevator and window. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-57). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-58.webp",
+                                                               "caption":  "Prepared-coal laboratory, electric dryers. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-58). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-59.webp",
+                                                               "caption":  "Welfare room. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-59). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-60.webp",
+                                                               "caption":  "Electrical panel and transformer room. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-60). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-61.webp",
+                                                               "caption":  "Box car loader, from the east. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-61). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-62.webp",
+                                                               "caption":  "Box car loader, from the southeast. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-62). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-63.webp",
+                                                               "caption":  "Carpenter shop. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-63). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-64.webp",
+                                                               "caption":  "Carpenter shop, table saw and jointer. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-64). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-65.webp",
+                                                               "caption":  "Carpenter shop, jointer. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-65). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-66.webp",
+                                                               "caption":  "Carpenter shop, drill press. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-66). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-67.webp",
+                                                               "caption":  "Plant office. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-67). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-68.webp",
+                                                               "caption":  "Wooden pattern for a breaker roll. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-68). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-69.webp",
+                                                               "caption":  "Platform step carved with workers\u0027 inscriptions. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-69). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-70.webp",
+                                                               "caption":  "Thawing shed, south side. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-70). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-71.webp",
+                                                               "caption":  "Steam plant, from the northwest. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-71). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-72.webp",
+                                                               "caption":  "Steam plant, south side. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-72). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-73.webp",
+                                                               "caption":  "Rotary car dump, looking north through the east bay. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-73). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-74.webp",
+                                                               "caption":  "Rotary car dump, tipping mechanism, from below. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-74). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-75.webp",
+                                                               "caption":  "Remains of the briquette plant. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-75). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-76.webp",
+                                                               "caption":  "Maple Hill transfer house, with the Maple Hill washery in the distance. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-76). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-77.webp",
+                                                               "caption":  "Maple Hill transfer house, east side. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-77). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/st-nicholas-haer-78.webp",
+                                                               "caption":  "Maple Hill washery, south side. (2002)",
+                                                               "credit":  "Joseph E. B. Elliott, 2002, for the Historic American Engineering Record (PA-578-78). Library of Congress (https://www.loc.gov/item/pa3867/). No known restrictions (U.S. Government photograph)."
                                                            }
                                                        ],
                                             "operator":  "Colonel Henry Cake and Mr. Guise (original colliery, from 1861, as \"Cake\u0027s Colliery\"); Philadelphia and Reading Coal and Iron Company / successor Reading Anthracite Company (second, central breaker, from 1931; Reading Anthracite still owned the site as of 2013)",
@@ -1928,7 +2505,7 @@
                                                            {
                                                                "url":  "photos/maple-hill-postcard.jpg",
                                                                "caption":  "\"Maple Hill Colliery, Shenandoah, Pa.\" The breaker beside the railroad, with mine timber stacked by the track (hand-colored postcard).",
-                                                               "credit":  "Hand-colored postcard no. 367; publisher not shown. Found on Facebook; original source unknown."
+                                                               "credit":  "Hand-colored postcard no. 367; publisher not shown. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/maple-hill-headframe.jpg",
@@ -1939,6 +2516,116 @@
                                                                "url":  "photos/maple-hill-sheave-wheel.webp",
                                                                "caption":  "Looking out through the spokes of a headframe\u0027s sheave wheel over the mining landscape.",
                                                                "credit":  "Sheldon Dick, 1938, for the Farm Security Administration. Library of Congress, LC-USF34-040417-D (https://www.loc.gov/item/2017790717/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-breaker-boys-1906.webp",
+                                                               "caption":  "\"Breaker boys at dinner hour, Maple Hill Colliery, Mahanoy City, Pa.\" The boys sit on the breaker steps and a coal car. The card is dated in ink July 16, 1906.",
+                                                               "credit":  "Postcard published by Geo. V. Millar & Co., Scranton (via Wikimedia Commons, from a private postcard collection). Public domain in the United States (published before 1931)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-bulletin-board-1938.webp",
+                                                               "caption":  "A miner at the bulletin board at the foot of No. 1 shaft, with hoisting signals, safety notices and Christmas greetings, 1938.",
+                                                               "credit":  "Sheldon Dick, 1938, for the Farm Security Administration. Library of Congress, LC-USF34-040416-D (https://www.loc.gov/item/2017790716/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-shaft-bottom-cage-1938.webp",
+                                                               "caption":  "The cage at the bottom of the shaft, 700 feet below ground, 1938.",
+                                                               "credit":  "Sheldon Dick, 1938, for the Farm Security Administration. Library of Congress, digital ID fsa.8c28697 (https://hdl.loc.gov/loc.pnp/fsa.8c28697). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-mule-stable-1938.webp",
+                                                               "caption":  "A miner and a mule in the underground mule stable, 700 feet below ground, 1938.",
+                                                               "credit":  "Sheldon Dick, 1938, for the Farm Security Administration. Library of Congress, digital ID fsa.8c28696 (https://hdl.loc.gov/loc.pnp/fsa.8c28696). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-drilling-1938.webp",
+                                                               "caption":  "Miners Renick and Gladski drilling to set a blast in tunnel 29, 1938.",
+                                                               "credit":  "Sheldon Dick, 1938, for the Farm Security Administration. Library of Congress, digital ID fsa.8c28708 (https://hdl.loc.gov/loc.pnp/fsa.8c28708). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-setting-dynamite-1938.webp",
+                                                               "caption":  "Miner Joe Gladski setting dynamite in tunnel 25, 1938.",
+                                                               "credit":  "Sheldon Dick, 1938, for the Farm Security Administration. Library of Congress, digital ID fsa.8c28709 (https://hdl.loc.gov/loc.pnp/fsa.8c28709). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-01.webp",
+                                                               "caption":  "Overview of the Maple Hill Colliery site, looking south. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-1). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-02.webp",
+                                                               "caption":  "Maple Hill shaft headframe, with the St. Nicholas steam plant in the distance, looking south. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-2). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-03.webp",
+                                                               "caption":  "Men working on pump piping at the Maple Hill shaft. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-3). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-04.webp",
+                                                               "caption":  "Looking west from the Maple Hill shaft: hoist engine house foundation at left, wash house at right. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-4). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-05.webp",
+                                                               "caption":  "Wash house, east side. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-5). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-06.webp",
+                                                               "caption":  "Wash house. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-6). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-07.webp",
+                                                               "caption":  "Wash house, detail of the east side. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-7). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-08.webp",
+                                                               "caption":  "Wash house roof structure, with the pulleys for the miners\u0027 clothing-basket cables. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-8). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-09.webp",
+                                                               "caption":  "Machinery repair shed, looking northeast. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-9). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-10.webp",
+                                                               "caption":  "Machinery repair shed, with earth movers in front. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-10). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-11.webp",
+                                                               "caption":  "Men posing at the machinery repair shed. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-11). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-12.webp",
+                                                               "caption":  "Houses along Patriotic Hill Road, with the St. Nicholas Central Breaker behind, looking south. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-12). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-13.webp",
+                                                               "caption":  "Houses along Patriotic Hill Road, with the St. Nicholas Central Breaker behind, looking south. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-13). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-14.webp",
+                                                               "caption":  "Houses along Patriotic Hill Road, looking south. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-14). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-15.webp",
+                                                               "caption":  "St. Aldan\u0027s Church, at Route 54 and Gilberton Road, looking west. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-15). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maple-hill-haer-16.webp",
+                                                               "caption":  "Foundation of a former school, across Route 54 from the St. Nicholas Central Breaker. (2000)",
+                                                               "credit":  "Joseph E. B. Elliott, 2000, for the Historic American Engineering Record (PA-664-16). Library of Congress (https://www.loc.gov/item/pa4211/). No known restrictions (U.S. Government photograph)."
                                                            }
                                                        ],
                                             "operator":  "Philadelphia \u0026 Reading Coal \u0026 Iron Company",
@@ -2005,17 +2692,17 @@
                                                            {
                                                                "url":  "photos/centralia-bretz-1880s.jpg",
                                                                "caption":  "\"An anthracite colliery in Centralia, probably in the 1880s.\" Two locomotives stand below the breaker. (The original caption doesn\u0027t name which Centralia-area colliery.)",
-                                                               "credit":  "George Bretz, photographer. George Bretz Collection, Albin O. Kuhn Library, University of Maryland, Baltimore County (credit printed with the photo in a book). Found on Facebook. Public domain in the U.S. by age."
+                                                               "credit":  "George Bretz, photographer. George Bretz Collection, Albin O. Kuhn Library, University of Maryland, Baltimore County (credit printed with the photo in a book). Public domain in the U.S. by age."
                                                            },
                                                            {
                                                                "url":  "photos/centralia-breaker.jpg",
                                                                "caption":  "The breaker and colliery buildings.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/centralia-drift-mouth.jpg",
                                                                "caption":  "Miners at the timbered mouth of a drift.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            }
                                                        ],
                                             "operator":  "Joseph M. Freck (early operator, to early 1870s); Dr. G.M. Provost (pumped out flooded mine, resumed by 1878); Lewis A. Reilly \u0026 Co. (1880-mid-1890s, with an 1881 partnership as Reilly, Lilley \u0026 Lentz); Lehigh Valley Coal Co. (underground and stripping, into the early 1930s); Centralia Collieries Co. (revived the mine 1935); Mahanoy Coal Mining Co. (during WWII); Centralia Mining Co. (deep- and strip-mined and remined culm banks postwar); C.Q. \u0026 W. Coal Co. (1949); Coates Coal Co. (leased 1955, ended operations 1962)",
@@ -2118,17 +2805,17 @@
                                                            {
                                                                "url":  "photos/hickory-ridge-breaker.jpg",
                                                                "caption":  "The Hickory Ridge breaker from the railroad, with the boiler house and its row of smokestacks at right.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/hickory-ridge-plant.jpg",
                                                                "caption":  "Colliery buildings and boiler stacks below the culm bank, with a plane running up the hill behind.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/hickory-ridge-engine-room.jpg",
                                                                "caption":  "Inside an engine room at the colliery: two steam-driven machines with an operator\u0027s chair between them.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            }
                                                        ],
                                             "sources":  [
@@ -2211,17 +2898,17 @@
                                                            {
                                                                "url":  "photos/hickory-swamp-conveyor.jpg",
                                                                "caption":  "Conveyor, coal piles and colliery buildings, with a headframe at right.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/hickory-swamp-patch.jpg",
                                                                "caption":  "Miners\u0027 houses along a dirt street in the colliery patch.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/hickory-swamp-1937-warning.jpg",
                                                                "caption":  "Susquehanna Collieries Co. warning notice: on May 14, 1937, the Northumberland County court barred anyone from mining or removing coal from the Hickory Ridge and Hickory Swamp collieries without permission.",
-                                                               "credit":  "Susquehanna Collieries Co. printed notice, 1937. Found on Facebook; original source unknown."
+                                                               "credit":  "Susquehanna Collieries Co. printed notice, 1937. Original source unknown."
                                                            }
                                                        ],
                                             "sources":  [
@@ -2298,7 +2985,7 @@
                                                            {
                                                                "url":  "photos/locust-gap-breaker.jpg",
                                                                "caption":  "Locust Gap Colliery: the wooden breaker on the hillside, with loaded mine cars on the tracks below.",
-                                                               "credit":  "Photographed book page; the book is not identified. Found on Facebook; original source unknown."
+                                                               "credit":  "Photographed book page; the book is not identified. Original source unknown."
                                                            }
                                                        ],
                                             "sources":  [
@@ -2455,7 +3142,7 @@
                                                            {
                                                                "url":  "photos/richards-plant-overview.jpg",
                                                                "caption":  "Wide view of the Richards Colliery plant: the breaker at right, with rail yard, shops and buildings spread across the hillside.",
-                                                               "credit":  "Glass-plate negative scan. Found on Facebook; original source unknown."
+                                                               "credit":  "Glass-plate negative scan. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/richards-1914-man-car.jpg",
@@ -2465,12 +3152,12 @@
                                                            {
                                                                "url":  "photos/richards-1907-engine-houses.jpg",
                                                                "caption":  "\"Damaged engine houses, Richards dynamite explosion, March 5th 1907.\" Caption written on the photo.",
-                                                               "credit":  "Glass-plate negative scan, March 1907 (caption scratched on the negative). Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "Glass-plate negative scan, March 1907 (caption scratched on the negative). Original source unknown. Public domain in the U.S. by age."
                                                            },
                                                            {
                                                                "url":  "photos/richards-1907-powder-house.jpg",
                                                                "caption":  "\"X showing where powder house stood, Richards explosion, March 5th 07.\" Caption written on the photo.",
-                                                               "credit":  "Glass-plate negative scan, March 1907 (caption scratched on the negative). Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "Glass-plate negative scan, March 1907 (caption scratched on the negative). Original source unknown. Public domain in the U.S. by age."
                                                            }
                                                        ],
                                             "sources":  [
@@ -2538,7 +3225,7 @@
                                                            {
                                                                "url":  "photos/natalie-breaker-yard.jpg",
                                                                "caption":  "The Natalie breaker and rail yard, with loaded cars at the breaker, a conveyor to the refuse bank, and the culm bank and plane behind.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            }
                                                        ],
                                             "sources":  [
@@ -2731,9 +3418,9 @@
                                             "status":  "Breaker demolished",
                                             "confidence":  "Good. Labeled \"Enterprise Breaker\" on three copies of a company property map. Opening (1864) and closing (October 1935) from the Reading Anthracite Co. historian.",
                                             "history":  "Enterprise was opened in 1864 by C. F. Norton and Thomas Baumgardner with a drift driven west on the north dip of the Bottom Split Mammoth vein, on Weikel\u0027s Run two miles west of Locust Gap. The first shipment, 11,372 tons, went out in 1865, the same year the drift was sold by the sheriff. Mining engineer R. A. Ammerman ran it as agent until 1867, when Baumgardner and partners organized the Enterprise Coal Co., sank a 420-foot slope and built a new breaker. A second slope went down in 1873 and a third in 1885. On July 15, 1880, the breaker burned and a large double breaker replaced it. That breaker burned in turn in 1895; the new one was built at the No. 3 Slope so coal was hoisted straight into it. On the night of December 4, 1898, a snow and wind storm blew down part of it, wrecking the boilers; a newspaper dispatch from Shamokin the next day put the damage at $100,000 and said 400 men and boys were thrown out of work. The Enterprise Coal Co. was then owned mainly by Congressman William Connell and his son, a former mayor of Scranton. A shaft was sunk in 1904, fire was found in the mine in 1908, and the lower levels flooded in 1913–14. By 1928 Enterprise had shipped 7,484,901 tons. The colliery closed in October 1935.",
-                                            "photo_url":  "",
-                                            "photo_caption":  "",
-                                            "photo_credit":  "",
+                                            "photo_url":  "photos/enterprise-postcard-1905.webp",
+                                            "photo_caption":  "\"Shamokin, Pa. Enterprise Colliery.\" The wooden breaker, with a locomotive in front, about 1905.",
+                                            "photo_credit":  "Postcard published by Myron Thomas, Shamokin. Library of Congress Prints and Photographs Division, LC-DIG-pcrd-1a13073 (https://www.loc.gov/item/2025675024/). No known restrictions on publication.",
                                             "sources":  [
                                                             {
                                                                 "title":  "Frank Blase, \"Coal Castles: Enterprise Colliery (1864-1935)\", Pottsville Republican \u0026 Herald, Jan. 10, 1998 (reprinted by Lykens Valley History)",
@@ -2813,7 +3500,7 @@
                                                            {
                                                                "url":  "photos/hazel-dell-breaker-stereoview.jpg",
                                                                "caption":  "The Hazel Dell breaker on the hillside, with loading chutes over the track below. Half of a stereoview, so it dates from before the breaker was torn down in 1889.",
-                                                               "credit":  "Half of a stereoview made before 1889; publisher not shown. Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "Half of a stereoview made before 1889; publisher not shown. Original source unknown. Public domain in the U.S. by age."
                                                            }
                                                        ]
                                         }
@@ -3019,7 +3706,7 @@
                                                            {
                                                                "url":  "photos/morea-colliery-overview.jpg",
                                                                "caption":  "Morea Colliery from above: the breaker with its tall headhouse, the boiler house and stacks at left, and coal cars on the railroad at right, with timber and shops in the yard.",
-                                                               "credit":  "Halftone from a book or magazine; the publication is not identified. Found on Facebook; original source unknown."
+                                                               "credit":  "Halftone from a book or magazine; the publication is not identified. Original source unknown."
                                                            }
                                                        ]
                                         }
@@ -3194,7 +3881,7 @@
                                                            {
                                                                "url":  "photos/north-mahanoy-engraving.jpg",
                                                                "caption":  "Engraving of the breaker and its incline, with the town of Mahanoy City behind.",
-                                                               "credit":  "19th-century engraving; the book or atlas it came from is not identified. Found on Facebook; original source unknown. Public domain in the U.S. by age."
+                                                               "credit":  "19th-century engraving; the book or atlas it came from is not identified. Original source unknown. Public domain in the U.S. by age."
                                                            }
                                                        ]
                                         }
@@ -3326,7 +4013,7 @@
                                                            {
                                                                "url":  "photos/greenough-breaker.jpg",
                                                                "caption":  "The Greenough breaker, with a man standing on the tracks in front and the boiler house and its stacks on the hill at right. An early automobile is parked at far left.",
-                                                               "credit":  "Photograph print. Found on Facebook; original source unknown."
+                                                               "credit":  "Photograph print. Original source unknown."
                                                            }
                                                        ]
                                         }
@@ -3369,6 +4056,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Mahanoy City, at the north edge of the borough",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/mahanoy-city-mahanoy-colliery-alternate-title-scenery-of-schuyl-33.webp",
+                                                               "caption":  "Mahanoy Colliery, from the stereo series \"Scenery of Schuylkill County, Pa.\" (no. 39)",
+                                                               "credit":  "Amos M. Allen (1823-1907), photographer, 1864-1866. New York Public Library, Miriam and Ira D. Wallach Division of Art, Prints and Photographs. Via Wikimedia Commons. Public domain."
+                                                           }
+                                                       ],
                                             "operator":  "Hill \u0026 Harris (1860–1870); Rommel, Hill \u0026 Harris (1870–1873); Philadelphia \u0026 Reading Coal and Iron Co. (1873–1953)",
                                             "years_active":  "1860 – March 15, 1953",
                                             "year_opened":  1860,
@@ -4435,6 +5129,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Mahanoy Plane (north side of Mahanoy Creek), West Mahanoy Township",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/east-bear-ridge-directors-inspecting-the-00.webp",
+                                                               "caption":  "Directors inspecting the East Bear Ridge Colliery",
+                                                               "credit":  "George M. Bretz, photographer, 1896. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/135). Rights held by UMBC; ask UMBC before reusing."
+                                                           }
+                                                       ],
                                             "operator":  "W. H. Sheafer (1863–1869); Tunnel Coal Co. and Sheafer, Hartz \u0026 Co. (1869–1872); A. L. Mumper \u0026 Co. (to 1879); Myers, McCreary \u0026 Co. (1880–1883); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1883–1913); East Bear Ridge Co. (1915–1941)",
                                             "years_active":  "1863–1941 (tunnel first driven 1834; idle 1910–1915 after the breaker burned)",
                                             "year_opened":  1863,
@@ -4615,6 +5316,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Gilberton borough, near the foot of the Mahanoy Plane",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/west-bear-ridge-board-of-directors-inspecting-the-17.webp",
+                                                               "caption":  "Board of directors inspecting the Bear Ridge Colliery",
+                                                               "credit":  "George M. Bretz, photographer, 1890. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/163). Rights held by UMBC; ask UMBC before reusing."
+                                                           }
+                                                       ],
                                             "operator":  "Morris Robinson (1863–1865); Robinson, Guiterman \u0026 Co. (1865–1870); Day, Huddle \u0026 Co. / Bear Ridge Coal Co. (1870–1879); Meyers, McCleary \u0026 Co. (1880–1883); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1883–1899); Brookwood Coal Co. (1904–1905); W. R. McTurke \u0026 Co. (1905–1913)",
                                             "years_active":  "1863–1913 (idle 1885–1888 and 1899–1904)",
                                             "year_opened":  1863,
@@ -5208,6 +5916,23 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "East end of Shenandoah, on Shenandoah Creek",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/shenandoah-city-view-13.webp",
+                                                               "caption":  "Shenandoah City Colliery",
+                                                               "credit":  "George M. Bretz, photographer, c. 1880s. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/139). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/shenandoah-city-gangway-14.webp",
+                                                               "caption":  "Shenandoah City Colliery gangway",
+                                                               "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/183). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/shenandoah-city-miners-drilling-holes-15.webp",
+                                                               "caption":  "Shenandoah City Colliery, miners drilling holes",
+                                                               "credit":  "George M. Bretz, photographer, 1880s/1977. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/30). Rights held by UMBC; ask UMBC before reusing."
+                                                           }
+                                                       ],
                                             "operator":  "Miller, Son \u0026 Roads (1862–1878; under trustee James Neal 1867–1872); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (from 1878)",
                                             "years_active":  "1862–October 28, 1932",
                                             "year_opened":  1862,
@@ -5267,6 +5992,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "East end of Shenandoah, between Lloyd Street extended and Centre Street",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/indian-ridge-breast-no-1-03.webp",
+                                                               "caption":  "Indian Ridge Colliery, breast No.1",
+                                                               "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/201). Rights held by UMBC; ask UMBC before reusing."
+                                                           }
+                                                       ],
                                             "operator":  "Kendrick, Dovey \u0026 Davis (1870–1872); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1872–1932)",
                                             "years_active":  "1870–October 28, 1932 (own breaker used to 1905)",
                                             "year_opened":  1870,
@@ -5393,6 +6125,58 @@
                                             "photo_url":  "photos/kohinoor-breaker-boys-1891.jpg",
                                             "photo_caption":  "Breaker boys at the Kohinoor mine, Shenandoah City, 1891.",
                                             "photo_credit":  "Frances Benjamin Johnston, 1891. Library of Congress, Frances Benjamin Johnston Collection (loc.gov/item/93500119). No known restrictions on publication.",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/kohinoor-bretz-1884.webp",
+                                                               "caption":  "Men at work underground in the Kohinoor mine, about 1884.",
+                                                               "credit":  "George Bretz, photographer, about 1884. Smithsonian Institution (via Wikimedia Commons, File:Bretz, Kohinoor Mine, 1884.jpg). Public domain in the United States by age."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-arnoux-electric-light-plant-04.webp",
+                                                               "caption":  "Arnoux Electric Light Plant, Kohinoor Colliery",
+                                                               "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/190). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-coal-vein-miners-at-work-06.webp",
+                                                               "caption":  "Coal vein, Miners at work, Kohinoor Colliery",
+                                                               "credit":  "George M. Bretz, photographer, 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/143). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-gangway-from-breast-no-39-07.webp",
+                                                               "caption":  "Gangway from breast No.39, Kohinoor Colliery",
+                                                               "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/199). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-view-09.webp",
+                                                               "caption":  "Kohinoor Colliery",
+                                                               "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/184). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-interior-view-10.webp",
+                                                               "caption":  "Kohinoor Colliery interior view",
+                                                               "credit":  "George M. Bretz, photographer, c. 1880s. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/44). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-miner-using-coal-auger-12.webp",
+                                                               "caption":  "Miner using coal auger, Kohinoor Colliery",
+                                                               "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/165). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-coal-breaker-05.webp",
+                                                               "caption":  "Coal breaker, Kohinoor Colliery",
+                                                               "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/170). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-bretz-photographing-08.webp",
+                                                               "caption":  "George Bretz [?] photographing underground, Kohinoor Colliery",
+                                                               "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/166). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-lift-operator-11.webp",
+                                                               "caption":  "Lift operator, Kohinoor Colliery",
+                                                               "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/168). Rights held by UMBC; ask UMBC before reusing."
+                                                           }
+                                                       ],
                                             "sources":  [
                                                             {
                                                                 "title":  "Smithsonian Institution Archives, \"Interior View of Kohinoor Mine, Shenandoah, Pennsylvania\" (1884)",
