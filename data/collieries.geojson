@@ -576,6 +576,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Shamokin / Coal Township, along Route 61",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/glen-burn-no-1-slope-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, June 8, 1959. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Pennsylvania Aerial Surveys, Inc.; frame northumberland_060859_aqo_2w_193. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_2w_193.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Susquehanna Collieries Co. and Stevens Coal Co. (1930s); Susquehanna, 1940–1966; Kerris & Helfrick Inc., 1966–c.1970; public tour run by LAREDO under lease, 1968–1977",
                                             "years_active":  "Opening year not found – 1970 (deep mining); public mine tour 1968–1977",
                                             "year_opened":  null,
@@ -711,6 +718,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Shamokin (Greenback Patch)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/greenback-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, June 8, 1959. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Pennsylvania Aerial Surveys, Inc.; frame northumberland_060859_aqo_2w_178. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_2w_178.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Unnamed early operator (early 1870s–c. 1884); Philadelphia \u0026 Reading Coal and Iron Company (purchased shortly before August 1884, abandoned c. 1889)",
                                             "years_active":  "Early 1870s – c. 1889",
                                             "year_opened":  1871,
@@ -1306,6 +1320,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Mount Carmel area (Saylor Estate tract, near Atlas)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/sioux-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, June 8, 1959. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Pennsylvania Aerial Surveys, Inc.; frame northumberland_060859_aqo_2w_25. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_2w_25.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Unknown original operator (as \"Girard Colliery\"); Lehigh Valley Coal Company (took over and renamed it Sioux, date unknown); Black Diamond Mining Inc. (modern reclamation/strip operation, active as of 2009)",
                                             "years_active":  "Opening date as Girard Colliery unknown; renamed Sioux Colliery under Lehigh Valley Coal Co. by 1901; deep mining ended c. 1930 (estimated). Already \"old\" (idle) by c. 1936-37, when the Stevens Coal Co. stripped it along with the adjoining Black Diamond Colliery for the new Cameron breaker. A \"Sioux Mine\" was still being worked/reclaimed as of 2009 (PA DEP records).",
                                             "year_opened":  1901,
@@ -3358,6 +3379,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Mahanoy City (east of town, Mahanoy Township)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/primrose-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.4 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_185. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_185.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Steele \u0026 Patterson (1862–1866); later Caleb Kneavles, Caldwell \u0026 Co. and Nevills \u0026 Co. / Primrose Coal Co. (sources differ); Lehigh Valley Coal Co. (1896–1914); Peca Coal Co. (1950s, probably this site)",
                                             "years_active":  "1862 – c. 1956 (closing year estimated)",
                                             "year_opened":  1862,
@@ -3641,6 +3669,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Columbia County",
                                             "nearest_town":  "Centralia, about a mile east of town",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/continental-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_171. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_171.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Robert Gorrell (1863–1878); J. T. Audenried (1878–1882); Lehigh Valley Coal Co. (1882–early 20th century); Hazle Brook Coal Co. (1930s–1954); Sanchez Coal Co. (stripping, 1956–1965); Lehigh Valley Anthracite Co. (stripping, 1965–1966)",
                                             "years_active":  "1863 – 1954 underground; stripping to 1966",
                                             "year_opened":  1863,
@@ -3727,7 +3762,16 @@
                                                         ],
                                             "location_note":  "NO BREAKER LABELED: Logan had a breaker (see photo), but no surviving map found shows where it stood. Pin is on the \"Main Slope\" beside the \"Logan\" label on Lehigh Valley surface map BMSA_0526-001; the 1894 USGS Catawissa map shows a colliery building about 40 m east. Accuracy about 50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified.",
                                             "photos":  [
-
+                                                           {
+                                                               "url":  "photos/logan-breaker.webp",
+                                                               "caption":  "Undated photo of the Logan Breaker near Centralia, taken sometime between 1881 and 1896.",
+                                                               "credit":  "Original source unknown. Image found on the PA Oddities blog (http://paoddities.blogspot.com/2020/08/centralias-forgotten-neighbor-ghost.html)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/logan-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.2 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_215. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_215.jpg). Public domain (U.S. government work)."
+                                                           }
                                                        ]
                                         }
                      },
@@ -4018,6 +4062,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Mahanoy City, north of the borough",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/schuylkill-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_184. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_184.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Abraham Focht (1863–1865); Focht, Whittaker \u0026 Co. (1865–1877); Philadelphia \u0026 Reading Coal and Iron Co. (1877–1897, then as part of North Mahanoy)",
                                             "years_active":  "1863 – 1897 (then part of North Mahanoy until 1931)",
                                             "year_opened":  1863,
@@ -4237,6 +4288,18 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "West end of Mahanoy City, south side of Mahanoy Creek (Cole\u0027s Patch)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/tunnel-ridge-lykens-valley.webp",
+                                                               "caption":  "A photograph taken about 1930 of the Tunnel Ridge Colliery at right and at left a part of Mahanoy City, Schuylkill County, Pennsylvania, including a church steeple at left.",
+                                                               "credit":  "Photograph from the Lykens Valley: History & Genealogy \"Coal Castles\" series (https://www.lykensvalley.org/coal-castles-tunnel-ridge-colliery/), from Pottsville Republican and Herald articles, 1998. Ask Lykens Valley before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/tunnel-ridge-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_183. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_183.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "George W. Cole (1862–1879); Philadelphia \u0026 Reading Coal and Iron Co. (1879–1931)",
                                             "years_active":  "1862 – October 1931",
                                             "year_opened":  1862,
@@ -4301,6 +4364,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "West end of Mahanoy City (Foundry Row)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/elmwood-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_184. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_184.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Ralph R. Lee and Thomas and George Wren (1871–1874); Philadelphia \u0026 Reading Coal and Iron Co. (1874–1897)",
                                             "years_active":  "1871 – late 1896 (breaker abandoned between November 10 and December 12, 1896)",
                                             "year_opened":  1871,
@@ -4369,6 +4439,18 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Boston Run, east of Gilberton (south side of Mahanoy Creek)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/boston-run-lykens-valley.webp",
+                                                               "caption":  "A photograph from 1922 of the double-track slope of the Boston Run Breaker.",
+                                                               "credit":  "Photograph from the Lykens Valley: History & Genealogy \"Coal Castles\" series (https://www.lykensvalley.org/coal-castles-boston-run-colliery-1863-1939/), from Pottsville Republican and Herald articles, 1998. Ask Lykens Valley before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/boston-run-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_46. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_46.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Focht \u0026 Althouse (1863–1873); Philadelphia \u0026 Reading Coal and Iron Co. (1873–1939)",
                                             "years_active":  "1863 – May 14, 1928 (pumping until March 16, 1939)",
                                             "year_opened":  1863,
@@ -4435,6 +4517,18 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Suffolk, north of St. Nicholas on Waste House Run",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/suffolk-lykens-valley.webp",
+                                                               "caption":  "A farrier at Suffolk Colliery shoes a mule for service in the mines. This photo was taken about 1900.",
+                                                               "credit":  "Photograph from the Lykens Valley: History & Genealogy \"Coal Castles\" series (https://www.lykensvalley.org/coal-castles-suffolk-colliery-1860-1941/), from Pottsville Republican and Herald articles, 1998. Ask Lykens Valley before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/suffolk-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_45. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_45.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Frank Carter (1860–1861); Coal Creek Coal Co. (1861–1864); Suffolk Coal Co. (1864–1883); Philadelphia \u0026 Reading Coal and Iron Co. (January 1, 1884 – 1941)",
                                             "years_active":  "1860 – February 6, 1941",
                                             "year_opened":  1860,
@@ -4498,6 +4592,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Wiggans (upper Wiggan\u0027s Patch), west of St. Nicholas",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/bear-run-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_45. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_45.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "George Wiggan and Treibels (late 1850s – ?); Philadelphia \u0026 Reading Coal and Iron Co. (by the 1890s)",
                                             "years_active":  "Late 1850s – spring 1896 (breaker abandoned by April 21, 1896); the mine was worked through St. Nicholas after that",
                                             "year_opened":  1858,
@@ -4581,6 +4682,18 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Yatesville (formerly Fowler\u0027s), northwest of Mahanoy City",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/knickerbocker-lykens-valley.webp",
+                                                               "caption":  "An 1890 view of the Knickerbocker Breaker and power house. Note how close the colliery patch houses are to the operation.",
+                                                               "credit":  "Photograph from the Lykens Valley: History & Genealogy \"Coal Castles\" series (https://www.lykensvalley.org/coal-castles-knickerbocker-colliery/), from Pottsville Republican and Herald articles, 1998. Ask Lykens Valley before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/knickerbocker-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.3 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_43. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_43.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "M. P. Fowler and Henry Kuhn (1861–1865); Knickerbocker Coal Co. of New York (1865–1873); Philadelphia \u0026 Reading Coal and Iron Co. (January 1873 – 1953)",
                                             "years_active":  "1861 – 1953",
                                             "year_opened":  1861,
@@ -4666,6 +4779,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Ellangowan (Ellen Gowan), between Shenandoah and Mahanoy City",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/ellangowan-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_44. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_44.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Fisher (about 1860); Lanigan; Philadelphia \u0026 Reading Coal and Iron Co. (1870s – 1930s)",
                                             "years_active":  "About 1860 – c. 1936 (closing year estimated)",
                                             "year_opened":  1860,
@@ -4738,6 +4858,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Mahanoy City, just north of the borough (Lawton\u0027s or Glendon patch)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/glendon-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_184. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_184.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Abram Pott (1861–1863); Alfred Lawton (1863–1866); James B. Boylan (1866–1876); J. C. Hayden \u0026 Co., lessees of the Delano Land Co. (1876–1893); leased to the Philadelphia \u0026 Reading (from February 1893)",
                                             "years_active":  "1861 – 1895",
                                             "year_opened":  1861,
@@ -4806,6 +4933,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Shoemakers, north of Mahanoy City",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/west-lehigh-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_185. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_185.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Shoemaker of Trenton, N.J. (1864–1870); Bedford \u0026 Co. (1870–1874); Fisher Hazard (from 1874); Lentz, Lilly \u0026 Co. (by 1885)",
                                             "years_active":  "1864 – closing year not found",
                                             "year_opened":  1864,
@@ -4871,6 +5005,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Bowmans, north of Mahanoy City",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/copley-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_185. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_185.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "The Bowman brothers (1862); Lentz \u0026 Bowman (by 1870); L. F. Lentz and Lentz, Lilly \u0026 Co., later the Lentz Coal Co. (to June 30, 1911); Lehigh Valley Coal Co. (July 1, 1911 – 1953)",
                                             "years_active":  "Spring 1862 – 1953 (as Park No. 1 from about 1883)",
                                             "year_opened":  1862,
@@ -4943,6 +5084,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Mahanoy City, south of the 600 block of East Mahanoy Street",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/hartford-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_184. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_184.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Thomas Gorman \u0026 Son (1859–1863); Bordman, Rataburn \u0026 Phillips (1863–1865); Hartford Coal Association (1865–1870); Henry Eshelman and William F. Patterson (1870–1874); Philadelphia \u0026 Reading Coal and Iron Co., leased to Richard Phillips \u0026 Co. (1874–1877) and Reynolds, Roberts \u0026 Co. (1877–1884)",
                                             "years_active":  "1859 – 1884",
                                             "year_opened":  1859,
@@ -5004,6 +5152,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Trevorton (Zerbe Township), at the mouth of Zerbe Gap southwest of town",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/north-franklin-1-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, June 8, 1959. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Pennsylvania Aerial Surveys, Inc.; frame northumberland_060859_aqo_3w_114. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_3w_114.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "J. E. Rathbun \u0026 Co. (c. 1870–1873); Philadelphia \u0026 Reading Coal and Iron Co. (1873–1929); the site was later worked by the Stevens Coal Co. (1940s) and the Reading Anthracite Co. (1960s)",
                                             "years_active":  "c. 1870 – 1929",
                                             "year_opened":  1870,
@@ -5092,6 +5247,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Trevorton (Zerbe Township), about a mile south of town on Zerbe Run",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/north-franklin-2-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, June 8, 1959. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Pennsylvania Aerial Surveys, Inc.; frame northumberland_060859_aqo_3w_114. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_3w_114.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Philadelphia \u0026 Reading Coal and Iron Co.",
                                             "years_active":  "by 1878 – 1929 (approximate)",
                                             "year_opened":  1878,
@@ -5168,6 +5330,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Yatesville, northwest of Mahanoy City",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/yatesville-aerial-1971.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 12, 1971. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Agricultural Stabilization and Conservation Service aerial survey, flown by Keystone Aerial Surveys, Inc.; frame schuylkill_081271_aqs_2mm_12. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1970/schuylkill_1971/schuylkill_1971_photos_jpg_400/schuylkill_081271_aqs_2mm_12.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "White, Fowler \u0026 Co. (by 1872); McNeal Coal Co. (1873); Philadelphia \u0026 Reading Coal and Iron Co. (1874 – c. 1885)",
                                             "years_active":  "c. 1863 – c. 1885",
                                             "year_opened":  1863,
@@ -5365,6 +5534,23 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Gilberton (south side of Mahanoy Creek)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/draper-lykens-valley.webp",
+                                                               "caption":  "A circa 1922 photograph showing the method of installing cable in Shaft No. 3 headframe at the Draper Colliery.",
+                                                               "credit":  "Photograph from the Lykens Valley: History & Genealogy \"Coal Castles\" series (https://www.lykensvalley.org/coal-castles-draper-colliery-1863-1928/), from Pottsville Republican and Herald articles, 1998. Ask Lykens Valley before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/draper-silt-mahanoy-creek-1928.webp",
+                                                               "caption":  "Silt in Mahanoy Creek at Draper Colliery, with the colliery at right (Plate XV-A), 1928.",
+                                                               "credit":  "Anthracite Culm and Silt (Harrisburg, Pa., 1928), Plate XV. Via Internet Archive (https://archive.org/details/anthraciteculmsi0000vari/page/n124). Public domain (published in the US before 1931)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/draper-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_88. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_88.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "H. R. Smith (1860–1862); Mahanoy \u0026 Boston Coal Co. and Mammoth Vein Consolidated Coal Co. (1862–1871); Hickory Coal Co. and Smith, Almon \u0026 Co. (1871–1879); Draper Coal Co. (Milnes, Deston \u0026 Co., 1880–1893); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (from 1893)",
                                             "years_active":  "1860–1926 as a separate colliery (worked on with Gilberton afterward)",
                                             "year_opened":  1860,
@@ -5492,6 +5678,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Mahanoy Plane (south side of Mahanoy Creek)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/lawrence-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_88. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_88.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Jacob S. Lawrence, Michael Merkle \u0026 Co. (1868–1881); Lawrence, Brown \u0026 Co. (1881–1892); Moore \u0026 Burchell (1892–1894); Gilbert Coal Co. (1894–1897); Lawrence Coal Co. (1897–1904); Harleigh-Brookwood Coal Co. (from 1914)",
                                             "years_active":  "1868–1904; reopened 1914 (worked with Stanton from 1916)",
                                             "year_opened":  1868,
@@ -5552,6 +5745,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Raven Run, north of Girardville",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/girard-mammoth-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_113. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_113.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "John and Frank Donaldson (1856–1864); Girard Mammoth Coal Co. (1864–1879); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1879–1906); James brothers (1906–1908); Cockel, Christ \u0026 Co. (1908–1918); Raven Run Coal Co. (Wentz \u0026 Co., 1918–1923); Hazle Brook Coal Co. (from 1923)",
                                             "years_active":  "1856–after 1928",
                                             "year_opened":  1856,
@@ -5607,6 +5807,18 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Girardville (south side of Mahanoy Creek)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/girard-lykens-valley.webp",
+                                                               "caption":  "A photograph taken on February 5, 1889 of the old wood breaker at the Girard Colliery. Small boiler houses are at left.",
+                                                               "credit":  "Photograph from the Lykens Valley: History & Genealogy \"Coal Castles\" series (https://www.lykensvalley.org/coal-castles-girard-colliery-1863-1928/), from Pottsville Republican and Herald articles, 1998. Ask Lykens Valley before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/girard-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_158. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_158.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Cornelius Garretson (1863–1867); Theodore Garretson \u0026 James Beaty (1867–1876); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1876–1895); W. R. McTurke \u0026 Co. (1899–1921); Girardville Mining Co. (1921–1923); Hazle Brook Coal Co. (from 1923)",
                                             "years_active":  "1863–after 1928 (idle 1895–1899)",
                                             "year_opened":  1863,
@@ -5737,6 +5949,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Just west of Girardville, south of Mahanoy Creek",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/preston-no-3-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_158. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_158.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Buckley, Moody \u0026 Co. (1857–1862, and for the Preston Coal \u0026 Improvement Co. after 1864); John Jones \u0026 Co. (1862–1864); William Kendrick \u0026 Co. (1871–1872); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1872–1902)",
                                             "years_active":  "1857–1902",
                                             "year_opened":  1857,
@@ -5790,6 +6009,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "East of Girardville, south side of Shenandoah Creek",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/colorado-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_114. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_114.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "George Huntzinger \u0026 Jeremiah Seitzinger (1861–1867); Philadelphia Coal Co. (1867–1874, then with the Lehigh Valley Coal Co.); Lehigh Valley Coal Co. as Packer No. 1 (1881–about 1892)",
                                             "years_active":  "1861–about 1892 (own breaker used to 1885)",
                                             "year_opened":  1861,
@@ -5853,6 +6079,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Lost Creek, about 2 miles west of Shenandoah",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/packer-no-2-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.1 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_113. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_113.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Franklin B. Kaercher \u0026 George Huntzinger (1863–1865); Girard Mutual Coal Co. (1865–1868); Philadelphia Coal Co. (1868–1874); Lehigh Valley Coal Co. (from 1874; as Packer No. 2 from 1880)",
                                             "years_active":  "1863–after 1928 (idle 1885–1888 after a mine fire)",
                                             "year_opened":  1863,
@@ -6215,6 +6448,23 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "William Penn, West Mahanoy Township",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/william-penn-colliery-1932.webp",
+                                                               "caption":  "William Penn Colliery, Shenandoah, from the Susquehanna Collieries Co. history in Coal Age, Oct. 1932.",
+                                                               "credit":  "Coal Age, vol. 37 no. 10, October 1932, p. 353. Via Internet Archive (https://archive.org/details/sim_coal-age_1932-10_37_10/page/n4). Photographer not named; copyright status not confirmed (1932 magazine, likely not renewed)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/william-penn-pumproom-1930.webp",
+                                                               "caption":  "The underground pump room at the William Penn Colliery, 1930.",
+                                                               "credit":  "Coal Age, vol. 35 no. 12, December 1930, p. 715 (Fig. 5). Via Internet Archive (https://archive.org/details/sim_coal-age_1930-12_35_12/page/n10). Public domain (published in the US before 1931)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/william-penn-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_89. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_89.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Samuel E. Griscom \u0026 Co. (from 1864); later William Penn Coal Co.",
                                             "years_active":  "1864–closing year not found",
                                             "year_opened":  1864,
@@ -6388,6 +6638,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "East of Mahanoy Plane, north side of Mahanoy Creek",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/stanton-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_88. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_88.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Miller, Hoch \u0026 Co.; later P\u0026R C\u0026I Co. and Harleigh-Brookwood Coal Co.",
                                             "years_active":  "1870-1916",
                                             "year_opened":  1870,
@@ -6442,6 +6699,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Turkey Run, south-west of Shenandoah",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/turkey-run-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_89. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_89.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Philadelphia \u0026 Reading Coal \u0026 Iron Co.",
                                             "years_active":  "By 1881-1900 as a separate colliery; the name stayed in use to 1917",
                                             "status":  "Breaker no longer standing",
@@ -6502,6 +6766,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Lost Creek",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/packer-no-4-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_89. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_89.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Lehigh Valley Coal Co.",
                                             "years_active":  "By 1884-after 1917",
                                             "status":  "Breaker no longer standing",
@@ -6566,6 +6837,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "East side of Shenandoah",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/plank-ridge-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_44. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_44.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Philadelphia \u0026 Reading Coal \u0026 Iron Co. (by 1884)",
                                             "years_active":  "By 1873-1884 as a colliery; later a washery (recorded 1907-1917)",
                                             "status":  "Breaker no longer standing",
@@ -6620,6 +6898,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "North side of Shenandoah",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/kehley-run-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_44. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_44.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Thomas Coal Co. (on Girard Estate land)",
                                             "years_active":  "By 1882-after 1917",
                                             "status":  "Breaker no longer standing",
@@ -6680,6 +6965,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "North-east of Gilberton",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/furnace-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_45. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_45.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Philadelphia \u0026 Reading Coal \u0026 Iron Co.",
                                             "years_active":  "By 1890-after 1911 (later part of Gilberton)",
                                             "status":  "Breaker no longer standing",
@@ -6736,6 +7028,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Raven Run, north of Girardville",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/cuyler-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_114. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_114.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Unknown",
                                             "years_active":  "Abandoned before 1895",
                                             "status":  "Breaker no longer standing",
@@ -6792,6 +7091,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "North-west of Girardville",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/preston-no-1-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_159. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_159.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Philadelphia \u0026 Reading Coal \u0026 Iron Co. (Girard Estate)",
                                             "years_active":  "Working about 1890; dates not found",
                                             "status":  "Breaker no longer standing",
@@ -6844,6 +7150,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "North-west of Girardville",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/preston-no-2-aerial-1959.webp",
+                                                               "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
+                                                               "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_159. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_159.jpg). Public domain (U.S. government work)."
+                                                           }
+                                                       ],
                                             "operator":  "Philadelphia \u0026 Reading Coal \u0026 Iron Co. (Girard Estate)",
                                             "years_active":  "Working about 1890; dates not found",
                                             "status":  "Breaker no longer standing",
