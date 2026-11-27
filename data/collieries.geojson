@@ -3062,7 +3062,11 @@
                                             "photo_caption":  "",
                                             "photo_credit":  "",
                                             "photos":  [
-
+                                                           {
+                                                               "url":  "photos/mount-carmel-coal-breaker-postcard.webp",
+                                                               "caption":  "Coal Breaker, Mt. Carmel, Pa. (postcard). The card names the town, not the colliery, so this may be another Mount Carmel breaker.",
+                                                               "credit":  "Postcard, about 1905. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185631). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
+                                                           }
                                                        ],
                                             "sources":  [
                                                             {
@@ -5196,6 +5200,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Gilberton (north side of Mahanoy Creek)",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/gilberton-water-shaft-postcard.webp",
+                                                               "caption":  "Water Shaft, Gilberton, Pa. (postcard)",
+                                                               "credit":  "Postcard, early 1900s. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195613). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
+                                                           }
+                                                       ],
                                             "operator":  "Kendrick \u0026 Tyson (1862–1864); Gilberton Coal Co. (H. K. Smith \u0026 Co., 1864–1879); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1879–1938)",
                                             "years_active":  "1862–November 10, 1938",
                                             "year_opened":  1862,
@@ -5551,6 +5562,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Butler Township, on Raven Run north-east of Girardville",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/hammond-breaker-plans-1883.webp",
+                                                               "caption":  "The Hammond Colliery breaker on the City Girard lands: ground plan, front view and section on the centre line (Second Geological Survey atlas, plate XVIII)",
+                                                               "credit":  "Drawn by V. E. Briend, 1883. Second Geological Survey of Pennsylvania, Report AC, Atlas Plate XVIII. Penn State University Libraries (https://digital.libraries.psu.edu/digital/collection/pageol/id/52675). Public domain."
+                                                           }
+                                                       ],
                                             "operator":  "James J. Connor \u0026 Joseph D. Patterson (1861–1866); Connor \u0026 Son (1866–1869); Agard, Moodie \u0026 Co. (1869–1876); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1876–1939)",
                                             "years_active":  "1861–November 10, 1939",
                                             "year_opened":  1861,
@@ -5857,6 +5875,13 @@
                                             "field":  "Western Middle",
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "West end of Shenandoah",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/shenandoah-breaker-and-slope-postcard-1910.webp",
+                                                               "caption":  "View of Breaker and Slope, Shenandoah, Pa. (postcard, mailed 1910). The card does not name the colliery; placed here as a possible match.",
+                                                               "credit":  "Postcard, G. V. Millar & Co., Scranton, mailed 1910. Pennsylvania Highlands Community College, Northern Cambria Collection, via POWER Library (https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3A166480). In copyright, educational use permitted."
+                                                           }
+                                                       ],
                                             "operator":  "Michael Maize \u0026 William Lewis (1869–1874); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1874–1928)",
                                             "years_active":  "1869–November 10, 1928",
                                             "year_opened":  1869,
