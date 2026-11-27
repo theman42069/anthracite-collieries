@@ -3358,6 +3358,28 @@
                                             "field":  "Western Middle",
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Ranshaw (Coal Township), near the Coal Township Walmart",
+                                            "photos":  [
+                                                           {
+                                                               "url":  "photos/maysville-quaker-run-upstream-2015.webp",
+                                                               "caption":  "Quaker Run looking upstream in Ranshaw, 2015. The Maysville No. 2 Slope stood on the north bank of this stream; nothing of the colliery remains.",
+                                                               "credit":  "Jakec, 2015. Via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Quaker_Run_looking_upstream.JPG). CC BY-SA 4.0."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maysville-quaker-run-downstream-2015.webp",
+                                                               "caption":  "Quaker Run looking downstream in Ranshaw, 2015, near where the Maysville slopes worked.",
+                                                               "credit":  "Jakec, 2015. Via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Quaker_Run_looking_downstream.JPG). CC BY-SA 4.0."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maysville-underground-lunch-1947.webp",
+                                                               "caption":  "\"Meatless Tuesday 500 Ft. Underground\": officials and customers of the Susquehanna Collieries Division of the M. A. Hanna Co. at lunch on the 500-ft. level of the Maysville mine, 1947",
+                                                               "credit":  "Coal Age, vol. 52 no. 11, November 1947, p. 141. Via Internet Archive (https://archive.org/details/sim_coal-age_1947-11_52_11/page/n109). Photographer not named; copyright status not confirmed (1947 magazine, likely not renewed)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/maysville-kiwanis-tour-1946.webp",
+                                                               "caption":  "Shamokin Kiwanis Club members underground on a tour of the Maysville Slope, given by colliery officials, 1946",
+                                                               "credit":  "The Kiwanis Magazine, vol. 31 no. 5, May 1946, p. 34 (\"Short Shots\"). Via Internet Archive (https://archive.org/details/sim_kiwanis_1946-05_31_5/page/n35). Photographer not named; copyright status not confirmed (1946 magazine, likely not renewed)."
+                                                           }
+                                                       ],
                                             "operator":  "Susquehanna Collieries Co. (at least 1945–1959)",
                                             "years_active":  "Opening year not found – 1966",
                                             "year_opened":  1874,
