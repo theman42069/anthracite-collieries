@@ -578,6 +578,16 @@
                                             "nearest_town":  "Shamokin / Coal Township, along Route 61",
                                             "photos":  [
                                                            {
+                                                               "url":  "photos/glen-burn-mine-tour-cars-postcard.webp",
+                                                               "caption":  "Tour cars full of visitors at the mine mouth, under the sign \"Glen Burn Mine, World's 1st Tour of a Working Anthracite Mine\", Shamokin, on a postcard from the years the tour ran (1968–1977).",
+                                                               "credit":  "Color postcard, Glen Burn Working Anthracite Mine Tour, Shamokin, about 1968–1977. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/glen-burn-mine-tour-visitors-postcard.webp",
+                                                               "caption":  "Visitors walking away from the tour cars at the Glen Burn mine tour, Shamokin, about 1968–1977, with the Glen Burn breaker behind them.",
+                                                               "credit":  "Color postcard, Glen Burn Working Anthracite Mine Tour, Shamokin, about 1968–1977. Original source unknown."
+                                                           },
+                                                           {
                                                                "url":  "photos/glen-burn-no-1-slope-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, June 8, 1959. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Pennsylvania Aerial Surveys, Inc.; frame northumberland_060859_aqo_2w_193. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_2w_193.jpg). Public domain (U.S. government work)."
@@ -4786,6 +4796,11 @@
                                                                "credit":  "Photograph taken in 1884 for the U.S. National Museum (Smithsonian Institution Archives, Acc. 11-006, image MAH-2832). Printed as Plate XXX in Bulletin of the United States National Museum No. 42 (1891) (https://archive.org/details/bulletinunitedst421891unit). Public domain."
                                                            },
                                                            {
+                                                               "url":  "photos/ellangowan-breaker-plate-xxix-1884.webp",
+                                                               "caption":  "\"Breaker at Ellangowan Colliery\", Shenandoah, photographed in 1884 for the U.S. National Museum. The bulletin's own catalogue numbers suggest the captions of this plate and the Kohinoor breaker plate may have been swapped.",
+                                                               "credit":  "Bulletin of the United States National Museum No. 42 (1891), Plate XXIX (https://archive.org/details/bulletinunitedst421891unit). Public domain."
+                                                           },
+                                                           {
                                                                "url":  "photos/ellangowan-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_44. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_44.jpg). Public domain (U.S. government work)."
@@ -6606,6 +6621,11 @@
                                                                "url":  "photos/kohinoor-lift-operator-11.webp",
                                                                "caption":  "Lift operator, Kohinoor Colliery",
                                                                "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/168). Rights held by UMBC; ask UMBC before reusing."
+                                                           },
+                                                           {
+                                                               "url":  "photos/kohinoor-breaker-plate-xxxi-1884.webp",
+                                                               "caption":  "\"Breaker at Kohinoor Colliery\", Shenandoah, photographed in 1884 from the top of a head frame, showing the coal and dirt planes. The bulletin's catalogue lists this view (No. 59016) as the Ellangowan breaker, so the caption may be swapped with the Ellangowan plate.",
+                                                               "credit":  "Bulletin of the United States National Museum No. 42 (1891), Plate XXXI (https://archive.org/details/bulletinunitedst421891unit). Public domain."
                                                            }
                                                        ],
                                             "sources":  [
@@ -6676,6 +6696,11 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "East of Mahanoy Plane, north side of Mahanoy Creek",
                                             "photos":  [
+                                                           {
+                                                               "url":  "photos/stanton-breaker-c1910.webp",
+                                                               "caption":  "Probably the Stanton Colliery breaker, about 1910: a wooden breaker partly clad in corrugated metal, with a railroad car under the loading chutes. The original caption does not name the colliery.",
+                                                               "credit":  "Photograph, about 1910, printed with Frank Blase's \"Coal Castles\" article on the Stanton Colliery (Pottsville Republican & Herald, December 6, 1997). Original source unknown."
+                                                           },
                                                            {
                                                                "url":  "photos/stanton-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -7341,7 +7366,7 @@
                              "closed_estimate_note": "Estimated. In August 1883 The Columbian reported \"the stoppage of Montana colliery\", and the colliery does not appear in the inspectors' reports after 1883.",
                              "status": "No longer standing; site not checked",
                              "confidence": "Medium. Breaker drawn on the 1882 state survey mine sheet; opening year from the 1879 inspector's report; closing year from an 1883 newspaper report and the colliery's absence from later inspectors' reports.",
-                             "history": "The village of Montana, now Aristes, was laid out in 1865, and several small collieries worked the hills around it. The first was the Reno Colliery, opened about 1865 by Morris Robison & Co. about a mile west of the village; the 1876 county atlas marks its site as the \"Old Montana Colliery\" at the end of the Lehigh Valley Railroad's Montana Branch, and by 1882 it was abandoned. A \"Montana Coal Company\" ran one colliery in Columbia County in 1873. In 1878 the inspector described a small Montana colliery operated by Miller, Rupp & Beaver on lands of the Locust Mountain Coal and Iron Company: a 50-yard slope on the Lykens Valley vein, six men, selling coal only to local buyers. It was listed as Montana No. 1, abandoned, by 1882. In 1879 A. H. Church sank a new slope 111 yards deep on the Mammoth vein at the western edge of the village. He called it the Monroe Colliery; the inspector listed it as Montana No. 2. Church built a breaker and a 10-foot ventilating fan in 1880, drove a 115-foot tunnel across the basin in 1881, and shipped 35,854 tons in 1882. In 1883 he was sinking a new slope on the Lykens Valley vein and pumping out the old Reno workings to reach the Skidmore vein. The partners were Church & Monroe, which explains the Monroe name. In August 1883 the colliery stopped (\"the stoppage of Montana colliery\"), and it does not appear in the inspectors' reports after that year; by 1885 Church was keeping a store. The old Reno was reopened instead: the Lehigh Valley Coal Company owned it by 1885 and built a new breaker, but suspended work that August because the colliery was not paying. That Reno breaker, idle for years and bought by the Morris Ridge Coal Company, burned in December 1894. One newspaper credited it to Church & Monroe, but the other reports call it the old Reno breaker, known as the \"Red Tavern\".",
+                             "history": "The village of Montana, now Aristes, was laid out in 1865, and several small collieries worked the hills around it. The first was the Reno Colliery, opened about 1865 by Morris Robison & Co. about a mile west of the village; the 1876 county atlas marks its site as the \"Old Montana Colliery\" at the end of the Lehigh Valley Railroad's Montana Branch, and by 1882 it was abandoned. A \"Montana Coal Company\" ran one colliery in Columbia County in 1873. In 1878 the inspector described a small Montana colliery operated by Miller, Rupp & Beaver on lands of the Locust Mountain Coal and Iron Company: a 50-yard slope on the Lykens Valley vein, six men, selling coal only to local buyers. It was listed as Montana No. 1, abandoned, by 1882. The state survey's 1883 Topographical Sheet No. III marks a \"Lykens Valley Colliery\" slope just east of the village; it was most likely this Montana No. 1, though no record gives the slope's position. In 1879 A. H. Church sank a new slope 111 yards deep on the Mammoth vein at the western edge of the village. He called it the Monroe Colliery; the inspector listed it as Montana No. 2. Church built a breaker and a 10-foot ventilating fan in 1880, drove a 115-foot tunnel across the basin in 1881, and shipped 35,854 tons in 1882. In 1883 he was sinking a new slope on the Lykens Valley vein and pumping out the old Reno workings to reach the Skidmore vein. The partners were Church & Monroe, which explains the Monroe name. In August 1883 the colliery stopped (\"the stoppage of Montana colliery\"), and it does not appear in the inspectors' reports after that year; by 1885 Church was keeping a store. The old Reno was reopened instead: the Lehigh Valley Coal Company owned it by 1885 and built a new breaker, but suspended work that August because the colliery was not paying. That Reno breaker, idle for years and bought by the Morris Ridge Coal Company, burned in December 1894. One newspaper credited it to Church & Monroe, but the other reports call it the old Reno breaker, known as the \"Red Tavern\".",
                              "photo_url": "",
                              "photo_caption": "",
                              "photo_credit": "",
@@ -7397,6 +7422,10 @@
                                  {
                                      "title": "Atlas of Columbia and Montour Counties (F. W. Beers & Co., 1876), Conyngham Township and Montana",
                                      "url": "https://www.phmc.state.pa.us/Bah/dam/mg/di/m011/Map0796Interface.html"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Coal Field Topographical Sheet No. III (1883), \"Lykens Valley Colliery\" east of Montana",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42951"
                                  },
                                  {
                                      "title": "Second Geological Survey of Pennsylvania, Western Middle Coal Field Mine Sheet No. IV (1882)",
