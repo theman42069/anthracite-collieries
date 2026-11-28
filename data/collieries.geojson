@@ -7180,6 +7180,101 @@
                                                               40.79835
                                                           ]
                                       }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "montana-colliery",
+                             "name": "Montana Colliery",
+                             "other_names": [
+                                 "Monroe Colliery",
+                                 "Montana No. 2"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "A. H. Church",
+                                 "Morris Ridge Coal Company"
+                             ],
+                             "status_tags": [],
+                             "related": [],
+                             "field": "Western Middle",
+                             "county": "Columbia County",
+                             "nearest_town": "Aristes (called Montana until 1897), Conyngham Township, about a mile north of Centralia",
+                             "operator": "Church & Monroe (A. H. Church), 1879 to about 1893; Morris Ridge Coal Company, briefly, until 1894",
+                             "years_active": "1879 – c. 1894",
+                             "year_opened": 1879,
+                             "year_closed": 1894,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated. The breaker burned in December 1894, after the Morris Ridge Coal Company had \"closed down indefinitely\"; no later record of mining here has been found.",
+                             "status": "Breaker burned in 1894; site not checked",
+                             "confidence": "Medium. Breaker drawn on the 1882 state survey mine sheet; opening year from the 1879 inspector's report; closing year estimated from an 1894 newspaper report of the breaker fire.",
+                             "history": "The village of Montana, now Aristes, was laid out in 1865, and several small collieries worked the hills around it. The first was the Reno Colliery, opened about 1865 by Morris Robison & Co. about a mile west of the village; the 1876 county atlas marks its site as the \"Old Montana Colliery\" at the end of the Lehigh Valley Railroad's Montana Branch, and by 1882 it was abandoned. A \"Montana Coal Company\" ran one colliery in Columbia County in 1873. In 1878 the inspector described a small Montana colliery operated by Miller, Rupp & Beaver on lands of the Locust Mountain Coal and Iron Company: a 50-yard slope on the Lykens Valley vein, six men, selling coal only to local buyers. It was listed as Montana No. 1, abandoned, by 1882. In 1879 A. H. Church sank a new slope 111 yards deep on the Mammoth vein at the western edge of the village. He called it the Monroe Colliery; the inspector listed it as Montana No. 2. Church built a breaker and a 10-foot ventilating fan in 1880, drove a 115-foot tunnel across the basin in 1881, and shipped 35,854 tons in 1882. In 1883 he was sinking a new slope on the Lykens Valley vein and pumping out the old Reno workings to reach the Skidmore vein, and by the 1890s the colliery went by the old Reno name. The partners were Church & Monroe, which explains the Monroe name. The Morris Ridge Coal Company took it over, worked it for a short time and then \"closed down indefinitely\"; on a Friday in December 1894 the breaker burned to the ground, and no later record of mining here has been found.",
+                             "photo_url": "",
+                             "photo_caption": "",
+                             "photo_credit": "",
+                             "sources": [
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania, 1878 (\"Montana\", Miller, Rupp & Beaver)",
+                                     "url": "https://archive.org/details/reportsofinspect1878penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines, 1879 (\"Monroe\", A. H. Church)",
+                                     "url": "https://archive.org/details/reportsofinspect1879penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines, 1880 (\"Montana No. 2\": new breaker; \"called Monroe\")",
+                                     "url": "https://archive.org/details/reportsofinspect1880penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines, 1881 (Montana No. 2 tunnel)",
+                                     "url": "https://archive.org/details/reportsofinspect1881penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines, 1883 (Monroe Colliery; old Reno colliery)",
+                                     "url": "https://archive.org/details/reportsofinspect1883penn"
+                                 },
+                                 {
+                                     "title": "Freeland Tribune, December 17, 1894, p. 1 (\"Breaker Destroyed\": Reno colliery at Montana)",
+                                     "url": "https://panewsarchive.psu.edu/lccn/sn87080287/1894-12-17/ed-1/seq-1/"
+                                 },
+                                 {
+                                     "title": "History of Columbia and Montour Counties, Pennsylvania (1887), Chapter XXII, Conyngham Township",
+                                     "url": "https://www.pa-roots.com/columbia/history/chapter22.html"
+                                 },
+                                 {
+                                     "title": "Annual Report of the Bureau of Statistics of Pennsylvania, 1873 (Montana Coal Company, Columbia County)",
+                                     "url": "https://archive.org/details/annualreportofbu09penn"
+                                 },
+                                 {
+                                     "title": "Atlas of Columbia and Montour Counties (F. W. Beers & Co., 1876), Conyngham Township and Montana",
+                                     "url": "https://www.phmc.state.pa.us/Bah/dam/mg/di/m011/Map0796Interface.html"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Coal Field Mine Sheet No. IV (1882)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42948"
+                                 }
+                             ],
+                             "location_note": "Pin is on the \"Monroe Colliery\" breaker drawn at the southwest corner of the village of Montana on Second Geological Survey Mine Sheet No. IV (1882). Placed by matching the 1882 village street layout to today's streets in Aristes (the road running south from the bottom of the grid is today's Summit Hill Road). The abandoned Reno Colliery (the 1876 atlas's \"Old Montana Colliery\") is drawn about 1.4 km farther west, near 40.8183, -76.3555. Accuracy about 75 m; not field-verified.",
+                             "photos": [
+                                 {
+                                     "url": "photos/montana-monroe-reno-mine-sheet-1882.webp",
+                                     "caption": "Montana, the Monroe Colliery breaker and the abandoned Reno Colliery on the state survey's Western Middle Coal Field Mine Sheet No. IV, December 1882 (a map, not a photograph).",
+                                     "credit": "Second Geological Survey of Pennsylvania, Anthracite District, Western Middle Coal Field Mine Sheet No. IV (AA Atlas vol. 3), 1882. Penn State University Libraries (https://digital.libraries.psu.edu/digital/collection/pageol/id/42948). Public domain."
+                                 },
+                                 {
+                                     "url": "photos/montana-village-old-colliery-atlas-1876.webp",
+                                     "caption": "The village of Montana and the \"Old Montana Colliery\" at the end of the Montana Branch railroad, from the 1876 county atlas (a map, not a photograph).",
+                                     "credit": "Atlas of Columbia and Montour Counties, Pennsylvania (F. W. Beers & Co., 1876), Conyngham Township. Pennsylvania State Archives, MG-11 Map #796 (https://www.phmc.state.pa.us/Bah/dam/mg/di/m011/Map0796Interface.html). Public domain."
+                                 }
+                             ]
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.3411,
+                                 40.81877
+                             ]
+                         }
                      }
                  ]
 }
