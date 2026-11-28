@@ -46,7 +46,10 @@
     e.preventDefault();
     if (!what.value.trim()) { what.focus(); status.textContent = 'Please fill in the main box first.'; return; }
     var m = message();
-    window.open(REPO + '?title=' + encodeURIComponent(m.title) + '&body=' + encodeURIComponent(m.body), '_blank', 'noopener');
+    var url = REPO + '?title=' + encodeURIComponent(m.title) + '&body=' + encodeURIComponent(m.body);
+    // GitHub rejects very long links (about 8,000 characters).
+    if (url.length > 8000) { status.textContent = 'This note is too long for a GitHub link. Use “Copy the message instead”.'; return; }
+    window.open(url, '_blank', 'noopener');
     status.textContent = 'GitHub opened in a new tab. Check the note there and press “Create” to send it.';
   });
 

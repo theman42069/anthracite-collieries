@@ -27,6 +27,11 @@ foreach ($f in $geo.features) {
   }
 }
 
+# House rule: never credit a social-media repost (use "Original source unknown." instead).
+foreach ($f in $geo.features) {
+  if ((ConvertTo-Json $f.properties -Depth 6 -Compress) -match 'found on facebook') { $problems.Add("$($f.properties.id): credit says 'Found on Facebook'") }
+}
+
 $mem = Get-Content data\memorial.json -Raw -Encoding UTF8 | ConvertFrom-Json
 $n = 0
 foreach ($row in $mem.people) {
