@@ -193,6 +193,11 @@
                                                                "url":  "photos/scott-panorama.jpg",
                                                                "caption":  "Panoramic view of the colliery with the town beyond.",
                                                                "credit":  "Newspaper halftone; the newspaper is not identified. Original source unknown."
+                                                           },
+                                                           {
+                                                               "url":  "photos/scott-sanborn-1920.webp",
+                                                               "caption":  "Sanborn fire-insurance map of the Scott Colliery plant, September 1920: the breaker building with its pump and engine house, the boiler house, mine hoists, fan house, lamp house, wash house (\"Bath Ho.\"), emergency hospital, office and supply house, and the \"Scott Br.\" railroad, with the waste dump to the east.",
+                                                               "credit":  "Sanborn Map Company, \"Kulpmont, Northumberland County, Pennsylvania,\" September 1920, sheet 4 (cropped). Library of Congress, Geography and Map Division (https://www.loc.gov/item/sanborn07751_001/). Public domain."
                                                            }
                                                        ],
                                             "operator":  "Susquehanna Coal Company (1894–1917); Susquehanna Collieries Company (1917–1922); Susquehanna Collieries Co., M.A. Hanna subsidiary (1922–1928)",
@@ -238,6 +243,10 @@
                                                             {
                                                                 "title":  "Report of the Department of Mines of Pennsylvania, 1904, 1913 and 1914 (Scott breaker, wash-house and fan)",
                                                                 "url":  "https://archive.org/details/reportofdepartme191301penn"
+                                                            },
+                                                            {
+                                                                "title":  "Sanborn Fire Insurance Map, Kulpmont, September 1920, sheet 4 (Susquehanna Collieries Co. plant and breaker building)",
+                                                                "url":  "https://www.loc.gov/item/sanborn07751_001/"
                                                             }
                                                         ]
                                         }
