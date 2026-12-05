@@ -1,0 +1,147 @@
+{
+ "id": "alaska-colliery",
+ "name": "Alaska Colliery",
+ "type": "colliery",
+ "operators": [
+  "Philadelphia and Reading Coal and Iron Company",
+  "Reading Anthracite Company"
+ ],
+ "status_tags": [
+  "demolished",
+  "strip-mined"
+ ],
+ "related": [
+  {
+   "id": "reliance-colliery",
+   "note": "Neighboring Philadelphia and Reading colliery; the Reliance Pit's 1958 expansion destroyed the village of Alaska."
+  }
+ ],
+ "field": "Western Middle",
+ "county": "Northumberland County",
+ "nearest_town": "Mount Carmel (village of Alaska / Mount Carmel Junction)",
+ "operator": "Philadelphia and Reading Coal and Iron Company (1874–1954); Reading Anthracite Company (strip mining, 1950s–1960s)",
+ "years_active": "1874–1954",
+ "year_opened": 1874,
+ "year_closed": 1954,
+ "status": "Colliery structures demolished; site strip-mined and village of Alaska cleared by the mid-1960s",
+ "confidence": "Good. Exact open (1874, first shipment) and close (April 30, 1954, confirmed by a contemporary newspaper) dates.",
+ "history": "Begun in 1873 about two miles southwest of Mount Carmel to work the Mammoth Vein, the Alaska shaft shipped 2,510 tons on its first day in 1874, the same year (March 15) a fire destroyed its unfinished engine, boiler and shaft houses. The coal shaft went down 99 yards (about 300 feet) to the Mammoth, which lay 20 feet thick there and dipped 10 degrees south. It had two hoisting compartments, a pump way and an air way. An air shaft (52 yards) followed in 1875, with a powerful Guibal fan; in 1878 the state inspector named Alaska one of the best-ventilated collieries in his district. In the inspectors' reports from 1876 to 1887 it usually appears as the \"Mount Carmel Shaft\" (in 1878, \"near Alaska station, between Locust Gap and borough of Mount Carmel\"), which is why deaths there in those years were long missing from Alaska's record. The colliery stood at Alaska Junction (Alaska station) on the Shamokin & Mount Carmel Railroad. On June 5, 1886, the breaker burned along with an adjoining sawmill; at full capacity it had handled about 25,000 tons a month with 500 workers. In 1889 a hoisting slope was sunk from the main west gangway 183 yards into the basin to raise output, and in 1890 a 12-foot fan was put on the Skidmore vein. In June 1897 the Baldwin Locomotive Works supplied a compound compressed-air locomotive for underground haulage. By 1899 Alaska was the Reading Company's largest operation in the region, employing nearly 1,000 men and boys; that year a tunnel was driven toward the Lykens Valley Vein, which was not found in workable condition. Annie Oakley and her company toured the underground workings and the breaker in November 1902. In 1904 a No. 3 slope was being sunk in the bottom bench of the Mammoth. In 1913 the company set out to make Alaska the largest electrically operated mine in the anthracite fields, and by 1915 it had mechanical loading and electric haulage. It employed 777 people in 1920. On April 19, 1926, a fire that began in the conveyor line destroyed the uninsured wooden breaker, about $500,000 in damage, idling some 650 men underground. Rising pumping costs led the company to announce an abandonment plan in April 1944; in September 1950 the UMWA's Alaska local campaigned to keep it open with a new slope to the Lykens Vein, with about 500 jobs at stake. P.&R. C.&I. closed the colliery on April 30, 1954, with about 300 men still employed, saying its profitable reserves were exhausted. The Reading Anthracite Company then strip-mined the site, demolishing the colliery and the century-old village of Alaska (about 40 residents in 1958).",
+ "photo_url": "https://en.wikipedia.org/wiki/Special:FilePath/Alaska-colliery.jpg",
+ "photo_caption": "",
+ "photo_credit": "Unknown photographer, via Wikipedia (File:Alaska-colliery.jpg; Wikipedia gives its source as a document on CDC Stacks, stacks.cdc.gov). Public domain in the United States (published before 1931).",
+ "photos": [
+  {
+   "url": "photos/alaska-colliery-center.webp",
+   "caption": "\"Reading Anthracite Colliery Center. A colliery operation near Mt. Carmel, Pa., electrically equipped, and with high speed automatic machinery for dumping coal cars into the cleaner plant at the left.\" (caption printed with the photo)",
+   "credit": "Page from a Reading Anthracite Co. publication (title and caption printed with the photo). Original source unknown."
+  },
+  {
+   "url": "photos/alaska-aerial-sepia.webp",
+   "caption": "Aerial view of the colliery.",
+   "credit": "Aerial photograph print. Original source unknown."
+  },
+  {
+   "url": "photos/alaska-shaft-and-cleaner.webp",
+   "caption": "Headframe and plant building in winter.",
+   "credit": "Photograph print. Original source unknown."
+  },
+  {
+   "url": "photos/alaska-aerial-overhead.webp",
+   "caption": "Overhead aerial view of the site.",
+   "credit": "Vertical aerial survey photograph. Original source unknown."
+  },
+  {
+   "url": "photos/alaska-breaker-wittemann.webp",
+   "caption": "\"Alaska Colliery, Mt. Carmel, Pa.\" The wooden breaker, with a line of workers in front, before the 1926 fire. Date not recorded.",
+   "credit": "Wittemann Collection, Library of Congress Prints and Photographs Division, LC-USZ62-66303 (https://www.loc.gov/item/2003688435/). The Library has not evaluated its rights status; published before 1931, so likely public domain in the United States."
+  },
+  {
+   "url": "photos/alaska-hoist-house-1918.webp",
+   "caption": "The hoist house at the No. 10 Plane in the Mammoth vein, with the mouth of the plane at its left corner. The electric hoist inside was installed in 1917.",
+   "credit": "Coal Age, Vol. 13, No. 15 (April 13, 1918), p. 672, \"Electric Hoist at Alaska Colliery\"; photographer not named. Via Internet Archive (https://archive.org/details/sim_coal-age_1918-04-13_13_15). Public domain in the United States (published before 1931)."
+  },
+  {
+   "url": "photos/alaska-hoist-room-1918-a.webp",
+   "caption": "Inside the No. 10 Plane hoist house: the two-speed electric hoist built by the S. Flory Manufacturing Co. of Bangor, Pa., with its operator.",
+   "credit": "Coal Age, Vol. 13, No. 15 (April 13, 1918), p. 672, Fig. 1; photographer not named. Via Internet Archive (https://archive.org/details/sim_coal-age_1918-04-13_13_15). Public domain in the United States (published before 1931)."
+  },
+  {
+   "url": "photos/alaska-hoist-room-1918-b.webp",
+   "caption": "The other side of the No. 10 Plane electric hoist, showing its gearing and drum.",
+   "credit": "Coal Age, Vol. 13, No. 15 (April 13, 1918), p. 672, Fig. 2; photographer not named. Via Internet Archive (https://archive.org/details/sim_coal-age_1918-04-13_13_15). Public domain in the United States (published before 1931)."
+  },
+  {
+   "url": "photos/alaska-breaker-fire-1926.webp",
+   "caption": "\"Alaska Breaker Passes Away in Clouds of Smoke.\" The ruins still smoking and being hosed down, with a crowd watching from the tracks. Coal Age gave the date as April 17, 1926, and said the breaker burned almost level with the ground within two hours.",
+   "credit": "Coal Age, Vol. 29, No. 17 (April 29, 1926), p. 613; photographer not named. Via Internet Archive (https://archive.org/details/sim_coal-age_1926-04-29_29_17). Public domain in the United States (published before 1931)."
+  },
+  {
+   "url": "photos/alaska-anglin-1930.webp",
+   "caption": "Richard Anglin, superintendent of the Alaska Colliery, wearing a World War I trench helmet converted into a miner's safety hat, 1930.",
+   "credit": "Edmonton Bulletin, December 8, 1930, news-photo page; photographer and agency not named. Via Internet Archive (https://archive.org/details/EDJ_1930120801). Public domain in the United States (published before 1931)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Alaska Colliery",
+   "url": "https://en.wikipedia.org/wiki/Alaska_Colliery"
+  },
+  {
+   "title": "\"Alaska Colliery to Be Abandoned on April 30,\" Shamokin News-Dispatch, April 24, 1954",
+   "url": "https://www.newspapers.com/article/shamokin-news-dispatch-apr-24-1954-alask/207825243/"
+  },
+  {
+   "title": "\"Tiny Village Falls Prey To Coal Industry,\" The Daily Item, June 11, 1958",
+   "url": "https://www.newspapers.com/article/the-daily-item-alaska-village-falls/206794072/"
+  },
+  {
+   "title": "Report of the Department of Mines of Pennsylvania, 1904, p. 412",
+   "url": "https://archive.org/details/reportofdepartme190401penn/page/412/mode/2up"
+  },
+  {
+   "title": "Report of the Bureau of Mines of Pennsylvania, 1898, p. 23",
+   "url": "https://archive.org/details/reportofbureauof1897penn/page/23/mode/2up"
+  },
+  {
+   "title": "\"Alaska Colliery Notes,\" Engineering and Mining Journal, March 28, 1874",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/The_Engineering_and_Mining_Journal_1874-03-28-_Vol_17_Iss_13_%28IA_sim_engineering-and-mining-journal_1874-03-28_17_13%29.pdf"
+  },
+  {
+   "title": "\"Annie Oakley Visited the Mines,\" The Daily News (Mount Carmel), Nov. 18, 1902",
+   "url": "https://www.newspapers.com/article/the-daily-news-annie-oaklry-vists-mine/206793287/"
+  },
+  {
+   "title": "\"Electricity for Alaska Colliery,\" Mount Carmel Item, June 2, 1913",
+   "url": "https://www.newspapers.com/article/mount-carmel-item-alaska-electricity-jun/207763976/"
+  },
+  {
+   "title": "\"Mechanical loading at Alaska Colliery,\" Hagley Museum and Library",
+   "url": "https://digital.hagley.org/80318_025"
+  },
+  {
+   "title": "\"All Alaska Workers Back in 4 to 6 Days, Officials Say,\" The Daily News (Mount Carmel), April 20, 1926",
+   "url": "https://www.newspapers.com/article/the-daily-news-alaska-fire-1926/206790212/"
+  },
+  {
+   "title": "\"Mine Union Moves To Avert Closing Of Alaska Colliery,\" Shamokin News-Dispatch, Sept. 14, 1950",
+   "url": "https://www.newspapers.com/article/shamokin-news-dispatch-sep-14-1950-prolo/207961740/"
+  },
+  {
+   "title": "\"81-Year-Old Colliery To Shutdown April 30,\" The Daily Item, April 27, 1954",
+   "url": "https://www.newspapers.com/article/the-daily-item/203628267/"
+  },
+  {
+   "title": "Reports of the Inspectors of Mines, 1873–1878 (Alaska Shaft descriptions)",
+   "url": "https://archive.org/details/reportsofinspect1874penn"
+  },
+  {
+   "title": "Reports of the Inspectors of Mines, 1889–1890 (Alaska slope and fan improvements)",
+   "url": "https://archive.org/details/reportsofinspect1889penn"
+  },
+  {
+   "title": "Reports of the Inspectors of Mines, 1876–1886 (deaths at the \"Mt. Carmel Shaft,\" i.e. Alaska)",
+   "url": "https://archive.org/details/reportsofinspect1882penn"
+  }
+ ],
+ "location_note": "Pin is on the breaker. Breaker drawn at the foot of the shaft-pillar conveyor on surface plan BMSA_0012_A, marked \"Destroyed by fire Apr. 17, 1926\"; BMSA_0009 labels the same building \"Alaska Breaker\". Accuracy about 20-30 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.78347, -76.43807)."
+}
