@@ -1,0 +1,869 @@
+[
+ {
+  "id": "alaska-colliery",
+  "name": "Alaska Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Mount Carmel (village of Alaska / Mount Carmel Junction)",
+  "years_active": "1874–1954",
+  "operator": "Philadelphia and Reading Coal and Iron Company (1874–1954); Reading Anthracite Company (strip mining, 1950s–1960s)"
+ },
+ {
+  "id": "scott-colliery",
+  "name": "Scott Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Kulpmont",
+  "years_active": "1898–1928",
+  "operator": "Susquehanna Coal Company (1894–1917); Susquehanna Collieries Company (1917–1922); Susquehanna Collieries Co., M.A. Hanna subsidiary (1922–1928)"
+ },
+ {
+  "id": "sayre-colliery",
+  "name": "Sayre Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Mount Carmel (Mount Carmel Township)",
+  "years_active": "c. 1905–c. 1930 (deep mining)",
+  "operator": "Lehigh Valley Coal Company"
+ },
+ {
+  "id": "reliance-colliery",
+  "name": "Reliance Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Mount Carmel (Mount Carmel Township, on Locust Mountain south of the borough)",
+  "years_active": "1867–1955 (deep mining)",
+  "operator": "Thos. Baumgardner & Co. (1867–c. 1890s); Philadelphia and Reading Coal and Iron Company (by 1902–1956); Reading Anthracite Company (Reliance Pit strip mining, 1956–1960s)"
+ },
+ {
+  "id": "glen-burn-colliery",
+  "name": "Glen Burn Colliery",
+  "other_names": [
+   "Cameron Colliery",
+   "The Gap"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "Shamokin / Coal Township",
+  "years_active": "c. 1836/37–1970 (deep mining); known as Cameron Colliery 1862/64–1940, Glen Burn from 1940",
+  "operator": "Mineral Railroad & Mining Co. (Pennsylvania Railroad / Northern Central), to 1917; Susquehanna Coal Co., to 1917; Susquehanna Collieries Co., 1917–1930s; Stevens Coal Co. (lessee), 1930s–1940; Susquehanna, 1940–1966; Kerris & Helfrick Inc., 1966–c.1970; independent operator (unconfirmed), late 1980s–c.1995"
+ },
+ {
+  "id": "big-mountain-colliery",
+  "name": "Big Mountain Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Shamokin (Coal Township), about 1.5 miles south",
+  "years_active": "1837–1934",
+  "operator": "Jacob Mowry (1837–1840); Sheff & Black (1845–1856); Bird, Douty & John (1856–1867); J. Langdon & Co. (1867–1873); Edward Patterson, Llewellyn & Co. (1873–1886); Philadelphia & Reading Coal and Iron Co. (1886–1934, operated as part of the Henry Clay Colliery)"
+ },
+ {
+  "id": "greenback-colliery",
+  "name": "Greenback Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Shamokin (Greenback Patch)",
+  "years_active": "1867 – c. 1889",
+  "operator": "Unnamed early operator (early 1870s–c. 1884); Philadelphia & Reading Coal and Iron Company (purchased shortly before August 1884, abandoned c. 1889)"
+ },
+ {
+  "id": "burnside-colliery",
+  "name": "Burnside Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Shamokin (Coal Township), about 2.5 miles south, on the Big Mountain Improvement Company tract",
+  "years_active": "1863–1933",
+  "operator": "Stephen Bittenbender Son & Co. (1863–1871); Isaac May & Co. (1871–1878); Philadelphia & Reading Coal and Iron Co. (1878–1933)"
+ },
+ {
+  "id": "bear-valley-colliery",
+  "name": "Bear Valley Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Shamokin (Coal Township), about 3.5 miles southwest",
+  "years_active": "1863–1939 (deep mining); surface stripping resumed during WWII",
+  "operator": "Shamokin and Bear Valley Coal Co. (1863–1870, lessees Booth, Loeb & Foltz then Heim/Goodwill & Co.); Philadelphia & Reading Coal and Iron Co. (1873/1878–1938); Bear Valley Coal Co. (1938–1939)"
+ },
+ {
+  "id": "buck-ridge-colliery",
+  "name": "Buck Ridge Colliery",
+  "other_names": [
+   "Buckridge Colliery",
+   "Buck Ridge No. 1 & 2"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "Ranshaw",
+  "years_active": "1864 – 1931/32 (abandoned by the Philadelphia & Reading in 1900; reopened in 1903)",
+  "operator": "Operator before 1884 not established; Philadelphia & Reading Coal and Iron Co. owned it through at least 1884, abandoned it either c. 1889 (per one source) or c. 1900 (per another, conflicting source); Buck Ridge Coal Mining Co. (1903–mid-1920s, incorporated 1911, bought the property 1923); later Puritan Coal Mining Co.; Junior Coal Co. (1931–32)"
+ },
+ {
+  "id": "luke-fidler-colliery",
+  "name": "Luke Fidler Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Shamokin / Coal Run",
+  "years_active": "1850 – December 1928",
+  "operator": "Susquehanna Coal Company (one of seven mines it ran in the county, through 1917); Susquehanna Collieries Company (1917–December 1928)"
+ },
+ {
+  "id": "henry-clay-colliery",
+  "name": "Henry Clay Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Shamokin (Coal Township), just south of Shamokin",
+  "years_active": "1849–1939 (breaker dismantled); breaker operated 1886–1932, mine pumping stopped November 1933",
+  "operator": "John Douty & Son (1849–1852); Bird Douty & Company (1852–1855, failed); Douty & Baumgartner (leased 1856, breaker built 1859); Fulton Coal Company / Hass & Bower (1860–1862); Robert Ammerman & Company (1862–1868, J.B. Douty as agent); Robertson, Gutterman & Company (1868–1873); J. Langdon, Fulton & Company (1873–1885); Philadelphia & Reading Coal and Iron Company (1885–1933)"
+ },
+ {
+  "id": "sterling-colliery",
+  "name": "Sterling Colliery",
+  "other_names": [
+   "Stirling Colliery"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "Shamokin (Coal Township), adjoining the Henry Clay and Burnside collieries",
+  "years_active": "1876 – c. 1933 (closing year estimated)",
+  "operator": "Philadelphia & Reading Coal and Iron Company (by 1886, as one of the mines feeding the rebuilt Henry Clay breaker)"
+ },
+ {
+  "id": "sioux-colliery",
+  "name": "Sioux Colliery",
+  "other_names": [
+   "Girard Colliery",
+   "Sioux Mine"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "Mount Carmel area (Saylor Estate tract, near Atlas)",
+  "years_active": "Opening date as Girard Colliery unknown; renamed Sioux Colliery under Lehigh Valley Coal Co. by 1901; deep mining ended c. 1930 (estimated). Already \"old\" (idle) by c. 1936-37, when the Stevens Coal Co. stripped it along with the adjoining Black Diamond Colliery for the new Cameron breaker. A \"Sioux Mine\" was still being worked/reclaimed as of 2009 (PA DEP records).",
+  "operator": "Unknown original operator (as \"Girard Colliery\"); Lehigh Valley Coal Company (took over and renamed it Sioux, date unknown); Black Diamond Mining Inc. (modern reclamation/strip operation, active as of 2009)"
+ },
+ {
+  "id": "pennsylvania-colliery",
+  "name": "Pennsylvania Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "West of Green Ridge, near Mount Carmel / Atlas",
+  "years_active": "Opening date unknown; working by 1902 and still preparing coal c. 1935; closed c. 1950 (rough estimate)",
+  "operator": "Susquehanna Coal Company / Susquehanna Collieries Company (one of its Northumberland County mines, alongside Cameron, Hickory Ridge, Hickory Swamp, Luke Fidler, Richards, and Scott)"
+ },
+ {
+  "id": "midvalley-colliery",
+  "name": "Midvalley Colliery",
+  "other_names": [
+   "Mid Valley Colliery",
+   "Wilburton No. 1"
+  ],
+  "county": "Columbia County (southern, near the Northumberland County line)",
+  "nearest_town": "Mount Carmel area, on the North Branch of Shamokin Creek, near Aristes/Numidia",
+  "years_active": "1889 (work begun) – April 1964 (Wilburton Nos. 1 & 2 Fine Coal Plant closed, ending 73 years of mining)",
+  "operator": "Righter, Leisenring & Co. (by 1890); Mid Valley Coal Company (Leisenring and Wentz family interests); Hazle Brook Coal Company (from 1923)"
+ },
+ {
+  "id": "locust-spring-colliery",
+  "name": "Locust Spring Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Locust Gap",
+  "years_active": "1862 – mid-1950s; own breaker replaced in 1890 by the New Locust Gap Breaker, later worked as a mine feeding the Locust Summit Breaker (closing year estimated)",
+  "operator": "Parvin and Heaton (1862); Connor & Patterson (lessees); Graber, Kembel & Company (from 1867); Bartholomew & Company; Carter & Gorman (to 1873)"
+ },
+ {
+  "id": "locustdale-potts-colliery",
+  "name": "Locustdale (Potts) Colliery",
+  "other_names": [
+   "Potts Colliery",
+   "Locust Dale Colliery"
+  ],
+  "county": "At the Schuylkill / Northumberland / Columbia County line",
+  "nearest_town": "Locustdale, on Big Run Creek",
+  "years_active": "1857–1955",
+  "operator": "George M. Potts and Company (1857-1862); Locust Dale Coal Company (George H. Potts, president); Laurel Run Improvement Company (bought 1871 by F.B. Gowan of the Philadelphia and Reading Railroad, run by agent Stephen Harris); Philadelphia and Reading Coal and Iron Company (took over 1873, renamed it Potts Colliery)"
+ },
+ {
+  "id": "bancroft-pioneer-colliery",
+  "name": "Bancroft Colliery (Pioneer Colliery)",
+  "other_names": [
+   "Pioneer Colliery",
+   "Pioneer Tunnel"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Ashland",
+  "years_active": "1853–c. 1929/1931",
+  "operator": "Bancroft, Lewis and Company (built it, 1853); later came under the Philadelphia and Reading Coal and Iron Company"
+ },
+ {
+  "id": "bast-colliery",
+  "name": "Bast Colliery",
+  "other_names": [
+   "Union Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Butler Township, north of Ashland, east side of Big Mine Run Creek",
+  "years_active": "1853–September 29, 1934",
+  "operator": "Gideon Bast, Pearson & Davis (opened 1853, as the east-side drifts of the original Big Mine Colliery); Emanuel Bast, Gideon's son (bought the east drift workings, 1858); Emanuel Bast and Mr. Steinhilbert (partnership from 1860, operating as Union Colliery); Philadelphia & Reading Coal & Iron Company (purchased 1872)"
+ },
+ {
+  "id": "big-mine-run-west-colliery",
+  "name": "Big Mine Run Colliery (West)",
+  "other_names": [
+   "Big Mine Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "North of Ashland, west side of Big Mine Run Creek",
+  "years_active": "1853–1899 (operated as a distinct colliery; shipments reported jointly with Centralia Colliery after 1899)",
+  "operator": "Gideon Bast and Pearson & Company (1853-1868); Jeremiah Taylor, Lindsey & Company (1868-1890s, after Bast's retirement); Reilly, Lilley & Lentz (leased 1894-1896); Lehigh Valley Coal Company (from 1896, run together with Centralia Colliery)"
+ },
+ {
+  "id": "maple-hill-colliery",
+  "name": "Maple Hill Colliery",
+  "other_names": null,
+  "county": "Schuylkill County",
+  "nearest_town": "Mahanoy Township, about half a mile north of St. Nicholas, along Waste House Run Creek",
+  "years_active": "1888/1890–June 25, 1955",
+  "operator": "Philadelphia & Reading Coal & Iron Company"
+ },
+ {
+  "id": "centralia-colliery",
+  "name": "Centralia Colliery",
+  "other_names": null,
+  "county": "Columbia County",
+  "nearest_town": "Centralia, eastern edge of town",
+  "years_active": "c. 1857/1862–1962",
+  "operator": "Joseph M. Freck (early operator, to early 1870s); Dr. G.M. Provost (pumped out flooded mine, resumed by 1878); Lewis A. Reilly & Co. (1880-mid-1890s, with an 1881 partnership as Reilly, Lilley & Lentz); Lehigh Valley Coal Co. (underground and stripping, into the early 1930s); Centralia Collieries Co. (revived the mine 1935); Mahanoy Coal Mining Co. (during WWII); Centralia Mining Co. (deep- and strip-mined and remined culm banks postwar); C.Q. & W. Coal Co. (1949); Coates Coal Co. (leased 1955, ended operations 1962)"
+ },
+ {
+  "id": "hickory-ridge-colliery",
+  "name": "Hickory Ridge Colliery",
+  "other_names": [],
+  "county": "Northumberland County",
+  "nearest_town": "Between Shamokin and Kulpmont (Coal Township), by the patch village of Sagon",
+  "years_active": "c. 1869 – after 1942",
+  "operator": "Mineral Railroad & Mining Company (a Pennsylvania Railroad company), later the Susquehanna Collieries Company"
+ },
+ {
+  "id": "hickory-swamp-colliery",
+  "name": "Hickory Swamp Colliery",
+  "other_names": [
+   "Hickory Swamp Slope"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "Coal Run, east of Shamokin (Coal Township)",
+  "years_active": "1868 – 1928; slope reopened c. 1935 – 1950s",
+  "operator": "Mineral Railroad & Mining Company, later the Susquehanna Collieries Company"
+ },
+ {
+  "id": "locust-gap-colliery",
+  "name": "Locust Gap Colliery",
+  "other_names": [],
+  "county": "Northumberland County",
+  "nearest_town": "Locust Gap (Mount Carmel Township)",
+  "years_active": "By the early 1870s – c. 1955 (closing year estimated)",
+  "operator": "Philadelphia & Reading Coal and Iron Company"
+ },
+ {
+  "id": "mount-carmel-colliery",
+  "name": "Mount Carmel Colliery",
+  "other_names": [
+   "Stewartsville Colliery",
+   "Stuartville Colliery"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "East end of Mount Carmel (Stuartsville)",
+  "years_active": "c. 1858 – 1905",
+  "operator": "William Montelius (1870s–80s); later the Lehigh Valley Coal Company"
+ },
+ {
+  "id": "richards-colliery",
+  "name": "Richards Colliery",
+  "other_names": [
+   "Richards No. 4"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "North edge of Mount Carmel, toward Atlas (Mount Carmel Township)",
+  "years_active": "1892 – after 1945",
+  "operator": "Union Coal Company, later the Susquehanna Coal Company and Susquehanna Collieries Company"
+ },
+ {
+  "id": "natalie-colliery",
+  "name": "Natalie Colliery",
+  "other_names": [],
+  "county": "Northumberland County",
+  "nearest_town": "Natalie (Mount Carmel Township), north-west of Mount Carmel",
+  "years_active": "1890s – after 1947",
+  "operator": "Natalie collieries (operators varied; the 1895 inspector report lists it under Patterson)"
+ },
+ {
+  "id": "primrose-colliery",
+  "name": "Primrose Colliery",
+  "other_names": [
+   "Steele's Colliery",
+   "Primrose Colliery No. 7"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Mahanoy City (east of town, Mahanoy Township)",
+  "years_active": "1862 – c. 1956 (closing year estimated)",
+  "operator": "Steele & Patterson (1862–1866); later Caleb Kneavles, Caldwell & Co. and Nevills & Co. / Primrose Coal Co. (sources differ); Lehigh Valley Coal Co. (1896–1914); Peca Coal Co. (1950s, probably this site)"
+ },
+ {
+  "id": "maysville-colliery",
+  "name": "Maysville Colliery",
+  "other_names": [
+   "Maysville Slopes",
+   "Maysville Nos. 1 & 2"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "Ranshaw (Coal Township), near the Coal Township Walmart",
+  "years_active": "Opening year not found – 1966",
+  "operator": "Susquehanna Collieries Co. (at least 1945–1959)"
+ },
+ {
+  "id": "enterprise-colliery",
+  "name": "Enterprise Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Excelsior (Coal Township), on Weikel's Run two miles west of Locust Gap",
+  "years_active": "1864 – October 1935",
+  "operator": "C. F. Norton & Thomas Baumgardner (1864–1865); R. A. Ammerman, agent (to 1867); Enterprise Coal Co.; Northumberland Mining Co. (1920s–1935)"
+ },
+ {
+  "id": "hazel-dell-colliery",
+  "name": "Hazel Dell Colliery",
+  "other_names": [
+   "Hazle Dell Colliery",
+   "Hazeldell Colliery"
+  ],
+  "county": "Columbia County",
+  "nearest_town": "Centralia, south-east edge of town",
+  "years_active": "1860 – 1890",
+  "operator": "Robert Gorrell (lessee of the Locust Mountain Coal & Iron Co.); Gorrell & Norton (by 1873); George Troutman (late 1870s); Sykes & Jones (mid-1880s); Lewis A. Reilly & Co. (1886–1889); Kaul & Hall (1890)"
+ },
+ {
+  "id": "continental-colliery",
+  "name": "Continental Colliery",
+  "other_names": [
+   "Continental Mine",
+   "Continental Shaft"
+  ],
+  "county": "Columbia County",
+  "nearest_town": "Centralia, about a mile east of town",
+  "years_active": "1863 – 1954 underground; stripping to 1966",
+  "operator": "Robert Gorrell (1863–1878); J. T. Audenried (1878–1882); Lehigh Valley Coal Co. (1882–early 20th century); Hazle Brook Coal Co. (1930s–1954); Sanchez Coal Co. (stripping, 1956–1965); Lehigh Valley Anthracite Co. (stripping, 1965–1966)"
+ },
+ {
+  "id": "logan-colliery",
+  "name": "Logan Colliery",
+  "other_names": null,
+  "county": "Columbia County",
+  "nearest_town": "Logan patch, west of Centralia",
+  "years_active": "1881 – c. 1930 underground; stripping 1948 – early 1960s",
+  "operator": "Lewis A. Reilly & Co. (1881–1890s); Lehigh Valley Coal Co. (1890s–c. 1930); M. A. Hanna Co. (stripping, 1948–1958); small strippers into the early 1960s"
+ },
+ {
+  "id": "morea-colliery",
+  "name": "Morea Colliery",
+  "other_names": [
+   "Old Boston Breaker"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Morea (Mahanoy Township)",
+  "years_active": "1888 – early 1960s",
+  "operator": "Dodson Coal Co. (1888–1918); Mill Creek Coal Co. (1918–1937; Madeira, Hill & Co. for a time in the 1920s); Morea Coal Co. (1937); Morea-New Boston Coal Corp. (1940s); Morea Mining Co. (from 1949); Peca Coal Co. (breaker, early 1960s)"
+ },
+ {
+  "id": "new-boston-colliery",
+  "name": "New Boston Colliery",
+  "other_names": [
+   "Middle Lehigh Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "New Boston (Mahanoy Township), south of Mahanoy City",
+  "years_active": "1864 – after 1949 (closing year not found)",
+  "operator": "New Boston Coal Co. (1864–1871); Broad Mountain & Lehigh Co. (to 1873); Middle Lehigh Co.; John Hitch (lessee, 1876/78); Asa Packer & Eugene Delano (1880); Middle Creek Coal Co. (c. 1880–1891); Mill Creek Coal Co. (c. 1903–1937); Morea Coal Co. (1937); Lykens Coal Co., Morea-New Boston Breaker Corp. and Morea Mining Co. (after 1940)"
+ },
+ {
+  "id": "north-mahanoy-colliery",
+  "name": "North Mahanoy Colliery",
+  "other_names": [
+   "Silliman's Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Mahanoy City, just north of the borough",
+  "years_active": "1858 – January 7, 1931",
+  "operator": "James and Edward Silliman (1858–1870); Rommel, Hill & Harris (1870–1873); Philadelphia & Reading Coal and Iron Co. (1873–1931)"
+ },
+ {
+  "id": "schuylkill-colliery",
+  "name": "Schuylkill Colliery",
+  "other_names": [
+   "Focht's Colliery",
+   "Schuylkill Colliery No. 3"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Mahanoy City, north of the borough",
+  "years_active": "1863 – 1897 (then part of North Mahanoy until 1931)",
+  "operator": "Abraham Focht (1863–1865); Focht, Whittaker & Co. (1865–1877); Philadelphia & Reading Coal and Iron Co. (1877–1897, then as part of North Mahanoy)"
+ },
+ {
+  "id": "greenough-colliery",
+  "name": "Greenough Colliery",
+  "other_names": null,
+  "county": "Northumberland County",
+  "nearest_town": "Marion Heights (south edge of town)",
+  "years_active": "1899 – 1943",
+  "operator": "Greenough Red Ash Coal Co. (1899 – 1920s); Colonial Collieries Co. (from about 1925)"
+ },
+ {
+  "id": "mahanoy-city-colliery",
+  "name": "Mahanoy City Colliery",
+  "other_names": [
+   "Hill's Colliery",
+   "Mahanoy Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Mahanoy City, at the north edge of the borough",
+  "years_active": "1860 – March 15, 1953",
+  "operator": "Hill & Harris (1860–1870); Rommel, Hill & Harris (1870–1873); Philadelphia & Reading Coal and Iron Co. (1873–1953)"
+ },
+ {
+  "id": "tunnel-ridge-colliery",
+  "name": "Tunnel Ridge Colliery",
+  "other_names": [
+   "Cole's Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "West end of Mahanoy City, south side of Mahanoy Creek (Cole's Patch)",
+  "years_active": "1862 – October 1931",
+  "operator": "George W. Cole (1862–1879); Philadelphia & Reading Coal and Iron Co. (1879–1931)"
+ },
+ {
+  "id": "elmwood-colliery",
+  "name": "Elmwood Colliery",
+  "other_names": null,
+  "county": "Schuylkill County",
+  "nearest_town": "West end of Mahanoy City (Foundry Row)",
+  "years_active": "1871 – late 1896 (breaker abandoned between November 10 and December 12, 1896)",
+  "operator": "Ralph R. Lee and Thomas and George Wren (1871–1874); Philadelphia & Reading Coal and Iron Co. (1874–1897)"
+ },
+ {
+  "id": "boston-run-colliery",
+  "name": "Boston Run Colliery",
+  "other_names": null,
+  "county": "Schuylkill County",
+  "nearest_town": "Boston Run, east of Gilberton (south side of Mahanoy Creek)",
+  "years_active": "1863 – May 14, 1928 (pumping until March 16, 1939)",
+  "operator": "Focht & Althouse (1863–1873); Philadelphia & Reading Coal and Iron Co. (1873–1939)"
+ },
+ {
+  "id": "suffolk-colliery",
+  "name": "Suffolk Colliery",
+  "other_names": [
+   "Fiske's Colliery",
+   "Coal Run Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Suffolk, north of St. Nicholas on Waste House Run",
+  "years_active": "1860 – February 6, 1941",
+  "operator": "Frank Carter (1860–1861); Coal Creek Coal Co. (1861–1864); Suffolk Coal Co. (1864–1883); Philadelphia & Reading Coal and Iron Co. (January 1, 1884 – 1941)"
+ },
+ {
+  "id": "bear-run-colliery",
+  "name": "Bear Run Colliery",
+  "other_names": [
+   "Wiggan & Treibels' Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Wiggans (upper Wiggan's Patch), west of St. Nicholas",
+  "years_active": "1863 – spring 1896 (breaker abandoned by April 21, 1896); the mine was worked through St. Nicholas after that",
+  "operator": "George Wiggan and Treibels (late 1850s – ?); Philadelphia & Reading Coal and Iron Co. (by the 1890s)"
+ },
+ {
+  "id": "knickerbocker-colliery",
+  "name": "Knickerbocker Colliery",
+  "other_names": [
+   "Fowler's Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Yatesville (formerly Fowler's), northwest of Mahanoy City",
+  "years_active": "1861 – 1953",
+  "operator": "M. P. Fowler and Henry Kuhn (1861–1865); Knickerbocker Coal Co. of New York (1865–1873); Philadelphia & Reading Coal and Iron Co. (January 1873 – 1953)"
+ },
+ {
+  "id": "ellangowan-colliery",
+  "name": "Ellangowan Colliery",
+  "other_names": [
+   "Lanigan's Colliery",
+   "Ellengowan"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Ellangowan (Ellen Gowan), between Shenandoah and Mahanoy City",
+  "years_active": "About 1860 – c. 1936 (closing year estimated)",
+  "operator": "Fisher (about 1860); Lanigan; Philadelphia & Reading Coal and Iron Co. (1870s – 1930s)"
+ },
+ {
+  "id": "glendon-colliery",
+  "name": "Glendon Colliery",
+  "other_names": [
+   "Lawton's Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Mahanoy City, just north of the borough (Lawton's or Glendon patch)",
+  "years_active": "1861 – 1895",
+  "operator": "Abram Pott (1861–1863); Alfred Lawton (1863–1866); James B. Boylan (1866–1876); J. C. Hayden & Co., lessees of the Delano Land Co. (1876–1893); leased to the Philadelphia & Reading (from February 1893)"
+ },
+ {
+  "id": "west-lehigh-colliery",
+  "name": "West Lehigh Colliery",
+  "other_names": [
+   "Shoemaker's Colliery",
+   "Malvern Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Shoemakers, north of Mahanoy City",
+  "years_active": "1864 – closing year not found",
+  "operator": "Shoemaker of Trenton, N.J. (1864–1870); Bedford & Co. (1870–1874); Fisher Hazard (from 1874); Lentz, Lilly & Co. (by 1885)"
+ },
+ {
+  "id": "copley-colliery",
+  "name": "Copley Colliery",
+  "other_names": [
+   "Bowman's Colliery",
+   "Coplay Colliery",
+   "Park No. 1"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Bowmans, north of Mahanoy City",
+  "years_active": "Spring 1862 – 1953 (as Park No. 1 from about 1883)",
+  "operator": "The Bowman brothers (1862); Lentz & Bowman (by 1870); L. F. Lentz and Lentz, Lilly & Co., later the Lentz Coal Co. (to June 30, 1911); Lehigh Valley Coal Co. (July 1, 1911 – 1953)"
+ },
+ {
+  "id": "hartford-colliery",
+  "name": "Hartford Colliery",
+  "other_names": [
+   "North Star Colliery",
+   "Gorman's Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Mahanoy City, south of the 600 block of East Mahanoy Street",
+  "years_active": "1859 – 1884",
+  "operator": "Thomas Gorman & Son (1859–1863); Bordman, Rataburn & Phillips (1863–1865); Hartford Coal Association (1865–1870); Henry Eshelman and William F. Patterson (1870–1874); Philadelphia & Reading Coal and Iron Co., leased to Richard Phillips & Co. (1874–1877) and Reynolds, Roberts & Co. (1877–1884)"
+ },
+ {
+  "id": "north-franklin-1-colliery",
+  "name": "North Franklin No. 1 Colliery",
+  "other_names": [
+   "Trevorton Colliery"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "Trevorton (Zerbe Township), at the mouth of Zerbe Gap southwest of town",
+  "years_active": "c. 1870 – 1929",
+  "operator": "J. E. Rathbun & Co. (c. 1870–1873); Philadelphia & Reading Coal and Iron Co. (1873–1929); the site was later worked by the Stevens Coal Co. (1940s) and the Reading Anthracite Co. (1960s)"
+ },
+ {
+  "id": "north-franklin-2-colliery",
+  "name": "North Franklin No. 2 Colliery",
+  "other_names": [],
+  "county": "Northumberland County",
+  "nearest_town": "Trevorton (Zerbe Township), about a mile south of town on Zerbe Run",
+  "years_active": "by 1878 – 1929 (approximate)",
+  "operator": "Philadelphia & Reading Coal and Iron Co."
+ },
+ {
+  "id": "yatesville-colliery",
+  "name": "Yatesville Colliery",
+  "other_names": [
+   "McNeal Colliery",
+   "M'Neal Colliery",
+   "Yeatsville Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Yatesville, northwest of Mahanoy City",
+  "years_active": "c. 1863 – c. 1885",
+  "operator": "White, Fowler & Co. (by 1872); McNeal Coal Co. (1873); Philadelphia & Reading Coal and Iron Co. (1874 – c. 1885)"
+ },
+ {
+  "id": "east-bear-ridge-colliery",
+  "name": "East Bear Ridge Colliery",
+  "other_names": [
+   "Girard Tunnel Colliery",
+   "Bear Ridge Tunnel"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Mahanoy Plane (north side of Mahanoy Creek), West Mahanoy Township",
+  "years_active": "1863–1941 (tunnel first driven 1834; idle 1910–1915 after the breaker burned)",
+  "operator": "W. H. Sheafer (1863–1869); Tunnel Coal Co. and Sheafer, Hartz & Co. (1869–1872); A. L. Mumper & Co. (to 1879); Myers, McCreary & Co. (1880–1883); Philadelphia & Reading Coal & Iron Co. (1883–1913); East Bear Ridge Co. (1915–1941)"
+ },
+ {
+  "id": "gilberton-colliery",
+  "name": "Gilberton Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "Gilberton (north side of Mahanoy Creek)",
+  "years_active": "1862–November 10, 1938",
+  "operator": "Kendrick & Tyson (1862–1864); Gilberton Coal Co. (H. K. Smith & Co., 1864–1879); Philadelphia & Reading Coal & Iron Co. (1879–1938)"
+ },
+ {
+  "id": "draper-colliery",
+  "name": "Draper Colliery",
+  "other_names": [
+   "Mahanoy Valley Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Gilberton (south side of Mahanoy Creek)",
+  "years_active": "1860–1926 as a separate colliery (worked on with Gilberton afterward)",
+  "operator": "H. R. Smith (1860–1862); Mahanoy & Boston Coal Co. and Mammoth Vein Consolidated Coal Co. (1862–1871); Hickory Coal Co. and Smith, Almon & Co. (1871–1879); Draper Coal Co. (Milnes, Deston & Co., 1880–1893); Philadelphia & Reading Coal & Iron Co. (from 1893)"
+ },
+ {
+  "id": "west-bear-ridge-colliery",
+  "name": "West Bear Ridge Colliery",
+  "other_names": [
+   "Bear Ridge No. 1 Colliery",
+   "Bear Ridge Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Gilberton borough, near the foot of the Mahanoy Plane",
+  "years_active": "1863–1913 (idle 1885–1888 and 1899–1904)",
+  "operator": "Morris Robinson (1863–1865); Robinson, Guiterman & Co. (1865–1870); Day, Huddle & Co. / Bear Ridge Coal Co. (1870–1879); Meyers, McCleary & Co. (1880–1883); Philadelphia & Reading Coal & Iron Co. (1883–1899); Brookwood Coal Co. (1904–1905); W. R. McTurke & Co. (1905–1913)"
+ },
+ {
+  "id": "lawrence-colliery",
+  "name": "Lawrence Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "Mahanoy Plane (south side of Mahanoy Creek)",
+  "years_active": "1868–1904; reopened 1914 (worked with Stanton from 1916)",
+  "operator": "Jacob S. Lawrence, Michael Merkle & Co. (1868–1881); Lawrence, Brown & Co. (1881–1892); Moore & Burchell (1892–1894); Gilbert Coal Co. (1894–1897); Lawrence Coal Co. (1897–1904); Harleigh-Brookwood Coal Co. (from 1914)"
+ },
+ {
+  "id": "girard-mammoth-colliery",
+  "name": "Girard Mammoth Colliery",
+  "other_names": [
+   "Raven Run Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Raven Run, north of Girardville",
+  "years_active": "1856–after 1928",
+  "operator": "John and Frank Donaldson (1856–1864); Girard Mammoth Coal Co. (1864–1879); Philadelphia & Reading Coal & Iron Co. (1879–1906); James brothers (1906–1908); Cockel, Christ & Co. (1908–1918); Raven Run Coal Co. (Wentz & Co., 1918–1923); Hazle Brook Coal Co. (from 1923)"
+ },
+ {
+  "id": "girard-colliery",
+  "name": "Girard Colliery",
+  "other_names": [
+   "Garretson's Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Girardville (south side of Mahanoy Creek)",
+  "years_active": "1863–after 1928 (idle 1895–1899)",
+  "operator": "Cornelius Garretson (1863–1867); Theodore Garretson & James Beaty (1867–1876); Philadelphia & Reading Coal & Iron Co. (1876–1895); W. R. McTurke & Co. (1899–1921); Girardville Mining Co. (1921–1923); Hazle Brook Coal Co. (from 1923)"
+ },
+ {
+  "id": "hammond-colliery",
+  "name": "Hammond Colliery",
+  "other_names": [
+   "Girardville Colliery",
+   "Connor Colliery",
+   "McMichael Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Butler Township, on Raven Run north-east of Girardville",
+  "years_active": "1861–November 10, 1939",
+  "operator": "James J. Connor & Joseph D. Patterson (1861–1866); Connor & Son (1866–1869); Agard, Moodie & Co. (1869–1876); Philadelphia & Reading Coal & Iron Co. (1876–1939)"
+ },
+ {
+  "id": "preston-no-3-colliery",
+  "name": "Preston No. 3 Colliery",
+  "other_names": [
+   "Folkton Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Just west of Girardville, south of Mahanoy Creek",
+  "years_active": "1857–1902",
+  "operator": "Buckley, Moody & Co. (1857–1862, and for the Preston Coal & Improvement Co. after 1864); John Jones & Co. (1862–1864); William Kendrick & Co. (1871–1872); Philadelphia & Reading Coal & Iron Co. (1872–1902)"
+ },
+ {
+  "id": "colorado-colliery",
+  "name": "Colorado Colliery",
+  "other_names": [
+   "Packer No. 1 Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "East of Girardville, south side of Shenandoah Creek",
+  "years_active": "1861–about 1892 (own breaker used to 1885)",
+  "operator": "George Huntzinger & Jeremiah Seitzinger (1861–1867); Philadelphia Coal Co. (1867–1874, then with the Lehigh Valley Coal Co.); Lehigh Valley Coal Co. as Packer No. 1 (1881–about 1892)"
+ },
+ {
+  "id": "packer-no-2-colliery",
+  "name": "Shenandoah Lost Creek Colliery (Packer No. 2)",
+  "other_names": [
+   "Packer No. 2 Colliery",
+   "Shenandoah Colliery",
+   "Girard Mutual Colliery"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Lost Creek, about 2 miles west of Shenandoah",
+  "years_active": "1863–after 1928 (idle 1885–1888 after a mine fire)",
+  "operator": "Franklin B. Kaercher & George Huntzinger (1863–1865); Girard Mutual Coal Co. (1865–1868); Philadelphia Coal Co. (1868–1874); Lehigh Valley Coal Co. (from 1874; as Packer No. 2 from 1880)"
+ },
+ {
+  "id": "weston-colliery",
+  "name": "Weston Colliery",
+  "other_names": [
+   "Packer No. 3 Colliery (earlier breaker on the site)"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "Weston Place, north slope of the Shenandoah valley west of Shenandoah",
+  "years_active": "1913–1933",
+  "operator": "Locust Mountain Coal Co. (Bair Snyder Jr., 1913–1933); Shenandoah Coal Co. (one-year lease from July 1933)"
+ },
+ {
+  "id": "west-shenandoah-colliery",
+  "name": "West Shenandoah Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "West end of Shenandoah",
+  "years_active": "1869–November 10, 1928",
+  "operator": "Michael Maize & William Lewis (1869–1874); Philadelphia & Reading Coal & Iron Co. (1874–1928)"
+ },
+ {
+  "id": "shenandoah-city-colliery",
+  "name": "Shenandoah City Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "East end of Shenandoah, on Shenandoah Creek",
+  "years_active": "1862–October 28, 1932",
+  "operator": "Miller, Son & Roads (1862–1878; under trustee James Neal 1867–1872); Philadelphia & Reading Coal & Iron Co. (from 1878)"
+ },
+ {
+  "id": "indian-ridge-colliery",
+  "name": "Indian Ridge Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "East end of Shenandoah, between Lloyd Street extended and Centre Street",
+  "years_active": "1870–October 28, 1932 (own breaker used to 1905)",
+  "operator": "Kendrick, Dovey & Davis (1870–1872); Philadelphia & Reading Coal & Iron Co. (1872–1932)"
+ },
+ {
+  "id": "william-penn-colliery",
+  "name": "William Penn Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "William Penn, West Mahanoy Township",
+  "years_active": "1864–after 1918 (closing year not found)",
+  "operator": "Samuel E. Griscom & Co. (from 1864); William Penn Coal Co. (by 1877); Susquehanna Coal Co. (by 1903); Susquehanna Collieries Co. (by 1918)"
+ },
+ {
+  "id": "kohinoor-colliery",
+  "name": "Kohinoor Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "West end of Shenandoah",
+  "years_active": "1868–1900 as a separate colliery (then part of West Shenandoah)",
+  "operator": "Richard Heckscher & Co. (1870s to at least 1881); Philadelphia & Reading Coal & Iron Co. (by the 1880s)"
+ },
+ {
+  "id": "stanton-colliery",
+  "name": "Stanton Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "East of Mahanoy Plane, north side of Mahanoy Creek",
+  "years_active": "1870-1916",
+  "operator": "Miller, Hoch & Co.; later P&R C&I Co. and Harleigh-Brookwood Coal Co."
+ },
+ {
+  "id": "turkey-run-colliery",
+  "name": "Turkey Run Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "Turkey Run, south-west of Shenandoah",
+  "years_active": "By 1870-1900 as a separate colliery; the name stayed in use to 1917",
+  "operator": "George Johnson & Dovey (1870); Haas, Brenizer & Co. (1877); Philadelphia & Reading Coal & Iron Co."
+ },
+ {
+  "id": "packer-no-4-colliery",
+  "name": "Packer No. 4 Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "Lost Creek",
+  "years_active": "By 1884-after 1917",
+  "operator": "Lehigh Valley Coal Co."
+ },
+ {
+  "id": "plank-ridge-colliery",
+  "name": "Plank Ridge Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "East side of Shenandoah",
+  "years_active": "About 1860–1884 as a colliery; later a washery (recorded 1907-1917)",
+  "operator": "Lee, Grant & Co. (from about 1860); Philadelphia & Reading Coal & Iron Co. (by 1884)"
+ },
+ {
+  "id": "kehley-run-colliery",
+  "name": "Kehley Run Colliery",
+  "other_names": [
+   "Kehley's Run",
+   "Kehly Run"
+  ],
+  "county": "Schuylkill County",
+  "nearest_town": "North side of Shenandoah",
+  "years_active": "By 1880-after 1917",
+  "operator": "Thomas Coal Co. (on Girard Estate land)"
+ },
+ {
+  "id": "furnace-colliery",
+  "name": "Furnace Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "North-east of Gilberton",
+  "years_active": "About 1869–after 1911 (later part of Gilberton)",
+  "operator": "Atkins & Brother (from about 1869); later Harry Zerby, Mahlon Gerber and P. S. Seaman; Philadelphia & Reading Coal & Iron Co."
+ },
+ {
+  "id": "cuyler-colliery",
+  "name": "Cuyler Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "Raven Run, north of Girardville",
+  "years_active": "1865–abandoned before 1895",
+  "operator": "S. M. Heaton & Brothers (1865–1885); Philadelphia & Reading Coal & Iron Co. (from 1885)"
+ },
+ {
+  "id": "preston-no-1-colliery",
+  "name": "Preston No. 1 Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "North-west of Girardville",
+  "years_active": "1859–1878",
+  "operator": "Buckley & Moodie (1859–1864); Preston Improvement Co. (1864–1867); Kendricks, Dovey & Son (1867–1869); Agard Moodie & Co. (1869–1871); William Kendrick (1871–1872); Philadelphia & Reading Coal & Iron Co. (1872–1878)"
+ },
+ {
+  "id": "preston-no-2-colliery",
+  "name": "Preston No. 2 Colliery",
+  "other_names": [],
+  "county": "Schuylkill County",
+  "nearest_town": "North-west of Girardville",
+  "years_active": "1863–1885 (then part of Bast)",
+  "operator": "Buckley & Moodie and the Preston Improvement Co. (1863–1872); Philadelphia & Reading Coal & Iron Co. (from 1872)"
+ },
+ {
+  "id": "montana-colliery",
+  "name": "Montana Colliery",
+  "other_names": [
+   "Monroe Colliery",
+   "Montana No. 2"
+  ],
+  "county": "Columbia County",
+  "nearest_town": "Aristes (called Montana until 1897), Conyngham Township, about a mile north of Centralia",
+  "years_active": "1879 – 1883",
+  "operator": "Church & Monroe (A. H. Church), 1879 to 1883"
+ },
+ {
+  "id": "old-diamond-colliery",
+  "name": "Old Diamond Colliery",
+  "other_names": [
+   "Locust Summit Colliery",
+   "Old Black Diamond Colliery"
+  ],
+  "county": "Northumberland County",
+  "nearest_town": "Locust Gap (Mount Carmel Township)",
+  "years_active": "1855 - c. 1873 (closing year estimated)",
+  "operator": "Anthony, Lloyd & Rosser (lessees from 1855; listed as Anthony & Lloyd in 1857)"
+ }
+]

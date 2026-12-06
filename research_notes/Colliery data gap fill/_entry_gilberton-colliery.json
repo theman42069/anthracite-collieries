@@ -1,0 +1,55 @@
+{
+ "id": "gilberton-colliery",
+ "name": "Gilberton Colliery",
+ "type": "colliery",
+ "other_names": [],
+ "operators": [
+  "Kendrick & Tyson",
+  "Gilberton Coal Company",
+  "Philadelphia and Reading Coal and Iron Company"
+ ],
+ "status_tags": [
+  "demolished"
+ ],
+ "related": [
+  {
+   "id": "draper-colliery",
+   "note": "Connected underground by a tunnel to the Gilberton water shaft from 1898; Draper's tonnage counted with Gilberton from 1926"
+  },
+  {
+   "id": "furnace-colliery",
+   "note": "Furnace was consolidated with Gilberton's first level"
+  }
+ ],
+ "field": "Western Middle",
+ "county": "Schuylkill County",
+ "nearest_town": "Gilberton (north side of Mahanoy Creek)",
+ "photos": [
+  {
+   "url": "photos/gilberton-water-shaft-postcard.webp",
+   "caption": "Water Shaft, Gilberton, Pa. (postcard)",
+   "credit": "Postcard, early 1900s. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195613). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
+  }
+ ],
+ "operator": "Kendrick & Tyson (1862–1864); Gilberton Coal Co. (H. K. Smith & Co., 1864–1879); Philadelphia & Reading Coal & Iron Co. (1879–1938)",
+ "years_active": "1862–November 10, 1938",
+ "year_opened": 1862,
+ "year_closed": 1938,
+ "status": "Breaker no longer standing",
+ "confidence": "Fair. Dates are from the Reading Anthracite Co. historian. His article gives the closing as November 10, 1938, though a photo caption with it says 1939.",
+ "history": "Kendrick and Tyson took a lease on June 28, 1862, drove a water-level tunnel 250 feet north to the Mammoth vein and sank a slope to the first level. They sold to the Gilberton Coal Company (H. K. Smith & Co.) in 1864 for $200,000. The company went into receivership after its gangways failed in 1867, reorganized in 1870, sank both slopes to a second level and spent $300,000 on improvements, but failed again in 1879, when the Philadelphia & Reading Coal & Iron Company bought the colliery at sheriff's sale. The Reading tunneled to the Buck Mountain vein, took in the old Furnace colliery, sank the Gilberton water shaft 1,070 feet in 1896 and linked it to the Draper workings in 1898. The old Laurel Ridge slopes became part of Gilberton in 1911, and a new breaker went into operation in 1913. Gilberton had shipped 8,243,296 tons by 1928.",
+ "photo_url": "",
+ "photo_caption": "",
+ "photo_credit": "",
+ "sources": [
+  {
+   "title": "Frank Blase, \"Coal Castles: Gilberton Colliery\", Pottsville Republican & Herald, October 8, 1997 (reprinted by Lykens Valley History)",
+   "url": "https://www.lykensvalley.org/coal-castles-gilberton-colliery/"
+  },
+  {
+   "title": "PA Mine Map Atlas, BMSA_4614-001 (Philadelphia & Reading / Girard Estate geologic map of the Western Middle field, with breakers drawn and collieries labeled)",
+   "url": "https://www.minemaps.psu.edu/"
+  }
+ ],
+ "location_note": "Pin is on the breaker drawn beside the \"Gilberton\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia & Reading and Lehigh Valley surveys. This is the breaker of about 1890; the article says a new breaker went into operation in 1913, and the 1950 USGS Shenandoah topo shows colliery buildings about 200 m south-west, so the later breaker may have stood there. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+}

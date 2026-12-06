@@ -1,0 +1,64 @@
+{
+ "id": "shenandoah-city-colliery",
+ "name": "Shenandoah City Colliery",
+ "type": "colliery",
+ "other_names": [],
+ "operators": [
+  "Miller, Son & Roads",
+  "Philadelphia and Reading Coal and Iron Company"
+ ],
+ "status_tags": [
+  "demolished"
+ ],
+ "related": [
+  {
+   "id": "indian-ridge-colliery",
+   "note": "Indian Ridge coal was prepared at the Shenandoah City breaker from 1909"
+  },
+  {
+   "id": "plank-ridge-colliery",
+   "note": "Connected underground from 1873; ventilated together from 1884"
+  }
+ ],
+ "field": "Western Middle",
+ "county": "Schuylkill County",
+ "nearest_town": "East end of Shenandoah, on Shenandoah Creek",
+ "photos": [
+  {
+   "url": "photos/shenandoah-city-view-13.webp",
+   "caption": "Shenandoah City Colliery",
+   "credit": "George M. Bretz, photographer, c. 1880s. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/139). Rights held by UMBC; ask UMBC before reusing."
+  },
+  {
+   "url": "photos/shenandoah-city-gangway-14.webp",
+   "caption": "Shenandoah City Colliery gangway",
+   "credit": "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/183). Rights held by UMBC; ask UMBC before reusing."
+  },
+  {
+   "url": "photos/shenandoah-city-miners-drilling-holes-15.webp",
+   "caption": "Shenandoah City Colliery, miners drilling holes",
+   "credit": "George M. Bretz, photographer, 1880s/1977. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/30). Rights held by UMBC; ask UMBC before reusing."
+  }
+ ],
+ "operator": "Miller, Son & Roads (1862–1878; under trustee James Neal 1867–1872); Philadelphia & Reading Coal & Iron Co. (from 1878)",
+ "years_active": "1862–October 28, 1932",
+ "year_opened": 1862,
+ "year_closed": 1932,
+ "status": "Breaker no longer standing",
+ "confidence": "Fair. Dates are from the Reading Anthracite Co. historian.",
+ "history": "The first colliery in the Shenandoah basin. Miller, Son & Roads cleared the timber and built 47 company houses in 1862–63, opened a drift east on the Mammoth vein in 1863 and the same year finished a breaker built from 900,000 feet of lumber cut on the spot. The first coal went out in February 1864, when the railroad arrived, and 55,028 tons shipped that year. A 772-foot slope was sunk in 1867 on a Mammoth vein 80 feet thick, after which the firm was sold out by the sheriff and run by a trustee until 1872. Miller, Son & Roads then installed the region's first air compressor, running an inside hoisting engine on compressed air. The Philadelphia & Reading Coal & Iron Company took over when their lease ran out in 1878. From 1909 the Indian Ridge coal was prepared at the Shenandoah City breaker, and electric haulage and lighting arrived in 1914. A fire found on September 10, 1929 led to the colliery being sealed, and it officially closed on October 28, 1932, having shipped 10,974,296 tons by 1928.",
+ "photo_url": "",
+ "photo_caption": "",
+ "photo_credit": "",
+ "sources": [
+  {
+   "title": "Frank Blase, \"Coal Castles: Shenandoah City Colliery (1862-1932)\", Pottsville Republican & Herald, 1997 (reprinted by Lykens Valley History)",
+   "url": "https://www.lykensvalley.org/coal-castles-shenandoah-city-colliery-1862-1932/"
+  },
+  {
+   "title": "PA Mine Map Atlas, BMSA_4614-001 (Philadelphia & Reading / Girard Estate geologic map of the Western Middle field, with breakers drawn and collieries labeled)",
+   "url": "https://www.minemaps.psu.edu/"
+  }
+ ],
+ "location_note": "Pin is on the breaker drawn beside the \"Shenandoah City Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia & Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+}
