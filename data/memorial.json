@@ -56,6 +56,14 @@
                     "IOCR":  {
                                  "title":  "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania (1874-1891) and Report of the Bureau of Mines (1899): fatal accident lists, read from the archive.org scans",
                                  "url":  "https://archive.org/search?query=%22Reports+of+the+Inspectors+of+Mines%22+anthracite"
+                             },
+                    "DM":  {
+                                 "title":  "Report of the Department of Mines of Pennsylvania, Part I: Anthracite (yearly, 1903-1930), fatal accident accounts, read from the archive.org page images",
+                                 "url":  "https://archive.org/search?query=%22Report+of+the+Department+of+Mines+of+Pennsylvania%22"
+                             },
+                    "Z":  {
+                                 "title":  "Joseph H. Zerbey, History of Pottsville and Schuylkill County, Pennsylvania (1936), vol. 2, pp. 570-571 (Gilberton), read from the archive.org page images",
+                                 "url":  "https://archive.org/details/jhzerbeyhistoryo0002jose"
                              }
                 },
     "years_searched":  "Every year from 1899 to 1918 and 1924 to 1972 is covered by the state accident registers. 1919 to 1923 comes from local newspaper reports and is not complete. For 1869 to 1898 the names come from the inspectors\u0027 yearly reports and genealogy transcriptions, which are complete for most Northumberland County years but have gaps elsewhere.",
@@ -14621,6 +14629,76 @@
                        "Single"
                    ],
                    [
+                       "1906-05-15",
+                       "John Kutsko",
+                       "",
+                       "repairman",
+                       "shenandoah-city-colliery",
+                       "Explosion of dynamite and black powder at a tunnel between the fifth and sixth breasts, first lift, Buck Mountain slope",
+                       "DM",
+                       "Lithuanian. Report of the Department of Mines, 1906, p. 464"
+                   ],
+                   [
+                       "1906-05-15",
+                       "Anthony Check",
+                       "",
+                       "repairman",
+                       "shenandoah-city-colliery",
+                       "Explosion of dynamite and black powder at a tunnel between the fifth and sixth breasts, first lift, Buck Mountain slope",
+                       "DM",
+                       "Lithuanian. Report of the Department of Mines, 1906, p. 464"
+                   ],
+                   [
+                       "1906-05-15",
+                       "Felix Varacofski",
+                       "",
+                       "miner",
+                       "shenandoah-city-colliery",
+                       "Crushed by timber blown out by the explosion, at the sixteenth and seventeenth breasts, first lift, Buck Mountain slope",
+                       "DM",
+                       "Polish. Report of the Department of Mines, 1906, p. 464; the same page also spells him \"Varancofski\""
+                   ],
+                   [
+                       "1906-05-15",
+                       "Joseph Batusky",
+                       "",
+                       "driver",
+                       "shenandoah-city-colliery",
+                       "Thrown from his mule at No. 9 breast and smothered by dirt and rock when the explosion blew out the timber, first lift, Buck Mountain slope",
+                       "DM",
+                       "Lithuanian. Report of the Department of Mines, 1906, p. 464"
+                   ],
+                   [
+                       "1906-05-15",
+                       "John Juko",
+                       "",
+                       "miner",
+                       "shenandoah-city-colliery",
+                       "Explosion of dynamite and black powder at a tunnel between the fifth and sixth breasts, first lift, Buck Mountain slope",
+                       "DM",
+                       "Polish. Report of the Department of Mines, 1906, p. 464"
+                   ],
+                   [
+                       "1906-05-15",
+                       "James Quinofski",
+                       "",
+                       "miner",
+                       "shenandoah-city-colliery",
+                       "Crushed by timber blown out by the explosion, at the sixteenth and seventeenth breasts, first lift, Buck Mountain slope",
+                       "DM",
+                       "Polish. Report of the Department of Mines, 1906, p. 464; the list of victims says \"James\", the account of the bodies says \"Joseph and Walter Quinofski\""
+                   ],
+                   [
+                       "1906-05-15",
+                       "Walter Quinofski",
+                       "",
+                       "miner",
+                       "shenandoah-city-colliery",
+                       "Crushed by timber blown out by the explosion, at the sixteenth and seventeenth breasts, first lift, Buck Mountain slope",
+                       "DM",
+                       "Polish. Report of the Department of Mines, 1906, p. 464"
+                   ],
+                   [
                        "1906-05-28",
                        "August Bushpics",
                        "16",
@@ -24288,7 +24366,7 @@
                        "locust-spring-colliery",
                        "Killed when one of a nest of twenty boilers exploded at midnight",
                        "LOC",
-                       "Harrisburg Telegraph, April 14, 1919 (Associated Press)"
+                       "Harrisburg Telegraph, April 14, 1919 (Associated Press). A wire story of April 15 (Daily Banner, Cambridge, Md., p. 4) gives a different account: \"John Bergen, Locust Gap\" killed in a boiler explosion at the Locust Gap colliery, and \"George Yockit, Mt. Carmel\" injured"
                    ],
                    [
                        "1919-04-14",
@@ -24298,7 +24376,7 @@
                        "locust-spring-colliery",
                        "Killed when one of a nest of twenty boilers exploded at midnight",
                        "LOC",
-                       "Harrisburg Telegraph, April 14, 1919 (Associated Press)"
+                       "Harrisburg Telegraph, April 14, 1919 (Associated Press). A wire story of April 15 (Daily Banner, Cambridge, Md., p. 4) gives a different account: \"John Bergen, Locust Gap\" killed in a boiler explosion at the Locust Gap colliery, and \"George Yockit, Mt. Carmel\" injured"
                    ],
                    [
                        "1919-05-05",
@@ -24321,6 +24399,16 @@
                        "Of Exchange; left a widow and three children. Pennsylvania Newspaper Archive, June 26, 1919"
                    ],
                    [
+                       "1919-06",
+                       "Peter Reginus",
+                       "46",
+                       "contract miner",
+                       "tunnel-ridge-colliery",
+                       "Buried under an avalanche of coal ten minutes after going down the Tunnel Ridge mine slope",
+                       "PNA",
+                       "Six children orphaned. Harrisburg Telegraph, June 18, 1919, p. 15 (Mahanoy City dispatch of June 18)"
+                   ],
+                   [
                        "1919-07-23",
                        "William Reagan",
                        "37",
@@ -24328,7 +24416,17 @@
                        "locustdale-potts-colliery",
                        "Gas caused a rush of coal that carried him through the manway and buried him",
                        "NP",
-                       "Of Locust Dale; wife Margaret (Lynch) and 4 small children; Pottsville Republican, July 24, 1919"
+                       "Of Locust Dale; wife Margaret (Lynch) and 4 small children; Pottsville Republican, July 24, 1919. The Harrisburg Telegraph of July 23, 1919 (Ashland dispatch) says he was killed by a fall of coal at Potts colliery \"late yesterday afternoon\", which would make the date July 22"
+                   ],
+                   [
+                       "1919-08",
+                       "Harry Alexander",
+                       "",
+                       "fire boss",
+                       "pennsylvania-colliery",
+                       "Overcome by black damp in the Pennsylvania colliery near Mount Carmel; died without regaining consciousness",
+                       "PNA",
+                       "Of Green Ridge. Harrisburg Telegraph, Aug. 5, 1919, p. 4 (Mount Carmel dispatch, \"yesterday morning\")"
                    ],
                    [
                        "1919-09-13",
@@ -24361,6 +24459,16 @@
                        "A World War veteran discharged the week before; it was his first day back in the mines. Evening Public Ledger (Philadelphia), Sept. 23, 1919; surname printed unclearly (\"Ilicklnitis\", \"Kicklatis\")"
                    ],
                    [
+                       "1919-10",
+                       "Daniel Gerrity",
+                       "22",
+                       "laborer in the boiler house",
+                       "henry-clay-colliery",
+                       "A steam line exploded and a piece of pipe struck him; died several hours later",
+                       "PNA",
+                       "A crewman of the tanker Emden who had spent two years in a German prison camp. Centre Reporter, Oct. 30, 1919, p. 2 (weekly state news, so the accident was on or before that date)"
+                   ],
+                   [
                        "1919-10-30",
                        "Joseph Horvack",
                        "",
@@ -24369,6 +24477,16 @@
                        "Caught under a fall of top rock; died on the way to the hospital",
                        "LOC",
                        "Harrisburg Telegraph, Oct. 31, 1919"
+                   ],
+                   [
+                       "1920",
+                       "Thomas Allen",
+                       "",
+                       "",
+                       "scott-colliery",
+                       "Slipped going down a manway, fell 30 feet against a battery and broke his neck",
+                       "PNA",
+                       "Patton Courier, Dec. 10, 1920, p. 7 (weekly state news, so the accident was on or before that date)"
                    ],
                    [
                        "1920-01-06",
@@ -24391,6 +24509,16 @@
                        "Of Kulpmont; Mount Carmel Item, Jan. 16, 1920"
                    ],
                    [
+                       "1920-02-21",
+                       "Frank Adamavage",
+                       "45",
+                       "",
+                       "gilberton-colliery",
+                       "Buried under a fall of coal just as he reached his chamber; broke his back and died a few minutes after reaching the State Hospital",
+                       "PNA",
+                       "Widow and five children. Evening Public Ledger (Philadelphia), Feb. 21, 1920, p. 2; the scan reads \"Adaniavage\""
+                   ],
+                   [
                        "1920-03",
                        "Stanney Morecavage",
                        "40",
@@ -24408,7 +24536,7 @@
                        "bast-colliery",
                        "The cage tipped at the top of the shaft and threw the men down it",
                        "NP",
-                       "Of Big Mine Run; Pottsville Republican, May 6, 1920"
+                       "Of Big Mine Run; Pottsville Republican, May 6, 1920. The Evening Public Ledger (Shenandoah dispatch, May 6, 1920) says the accident happened \"early this morning\", on the night turn, with a fall of 1,200 feet, and names the dead as Thomas Kilroy of Ashland, Harry Snyder of Big Mine Run and Patrick Murray of Homesville"
                    ],
                    [
                        "1920-05-05",
@@ -24418,7 +24546,7 @@
                        "bast-colliery",
                        "The cage tipped at the top of the shaft and threw the men down it",
                        "NP",
-                       "Of Homesville; Pottsville Republican, May 6, 1920"
+                       "Of Homesville; Pottsville Republican, May 6, 1920. The Evening Public Ledger of May 6, 1920 prints his name \"Patrick Murray\" and puts the accident early that morning"
                    ],
                    [
                        "1920-05-05",
@@ -24428,7 +24556,7 @@
                        "bast-colliery",
                        "The cage tipped at the top of the shaft and threw the men down it",
                        "NP",
-                       "Of Ashland; Pottsville Republican, May 6, 1920"
+                       "Of Ashland; Pottsville Republican, May 6, 1920. The Evening Public Ledger of May 6, 1920 prints his name \"Thomas Kilroy\" and puts the accident early that morning"
                    ],
                    [
                        "1920-10-06",
@@ -24449,6 +24577,26 @@
                        "Fell 50 feet down a manway",
                        "NP",
                        "Volunteer fireman of Shamokin; listed at the Cameron Colliery; Mount Carmel Item, Nov. 24, 1920"
+                   ],
+                   [
+                       "1921",
+                       "Joseph Andrewlivich",
+                       "",
+                       "",
+                       "pennsylvania-colliery",
+                       "Burned in a gas explosion; died a week later in the State Hospital, Shamokin",
+                       "PNA",
+                       "Centre Reporter, Aug. 4, 1921, p. 2 (weekly state news); the scan reads \"Andrewlivieh\""
+                   ],
+                   [
+                       "1921",
+                       "Wellington Girton",
+                       "37",
+                       "",
+                       "locustdale-potts-colliery",
+                       "Caught by a rush of coal when he tried to start a battery",
+                       "PNA",
+                       "Of Locustdale; wife and one daughter. Centre Reporter, Dec. 8, 1921, p. 2 (weekly state news, so the accident was on or before that date)"
                    ],
                    [
                        "1921-03-08",
@@ -24498,7 +24646,7 @@
                        "sioux-colliery",
                        "Fell about 100 feet down the slope",
                        "NP",
-                       "Of Mount Carmel; widow and 5 children; Pottsville Republican, Nov. 17, 1922"
+                       "Of Mount Carmel; widow and 5 children; Pottsville Republican, Nov. 17, 1922. The Centre Reporter of Dec. 7, 1922 reports a Frank Diel, 48, who fell 90 feet down the slope of the Sayre colliery near Mount Carmel; it may be the same accident"
                    ],
                    [
                        "1922-12-09",
@@ -27659,6 +27807,86 @@
                        "Fall of rock loading coal face of pillar",
                        "R",
                        "Married"
+                   ],
+                   [
+                       "1930-08-08",
+                       "Charles Yursas",
+                       "43",
+                       "",
+                       "gilberton-colliery",
+                       "Fall of rock below the first lift of the old Furnace (No. 1) slope, which swept down onto a gang repairing the track above the third lift",
+                       "Z",
+                       "Of Gilberton; wife and five children. Eight men died, six outright and two in the hospital at Shenandoah; the state report (Report of the Department of Mines, 1929-1930, pp. 6-8) gives the toll and the coroner\u0027s verdict that the company failed to provide a temporary battery"
+                   ],
+                   [
+                       "1930-08-08",
+                       "Patrick Birmingham",
+                       "48",
+                       "",
+                       "gilberton-colliery",
+                       "Fall of rock below the first lift of the old Furnace (No. 1) slope, which swept down onto a gang repairing the track above the third lift",
+                       "Z",
+                       "Of Gilberton; wife and five children. Eight men died, six outright and two in the hospital at Shenandoah; the state report (Report of the Department of Mines, 1929-1930, pp. 6-8) gives the toll and the coroner\u0027s verdict that the company failed to provide a temporary battery"
+                   ],
+                   [
+                       "1930-08-08",
+                       "Wm. Burke",
+                       "42",
+                       "",
+                       "gilberton-colliery",
+                       "Fall of rock below the first lift of the old Furnace (No. 1) slope, which swept down onto a gang repairing the track above the third lift",
+                       "Z",
+                       "Of Maizeville; wife and one child. Eight men died, six outright and two in the hospital at Shenandoah; the state report (Report of the Department of Mines, 1929-1930, pp. 6-8) gives the toll and the coroner\u0027s verdict that the company failed to provide a temporary battery"
+                   ],
+                   [
+                       "1930-08-08",
+                       "Matthew Kucher",
+                       "29",
+                       "",
+                       "gilberton-colliery",
+                       "Fall of rock below the first lift of the old Furnace (No. 1) slope, which swept down onto a gang repairing the track above the third lift",
+                       "Z",
+                       "Of Maizeville; wife and one child. Eight men died, six outright and two in the hospital at Shenandoah; the state report (Report of the Department of Mines, 1929-1930, pp. 6-8) gives the toll and the coroner\u0027s verdict that the company failed to provide a temporary battery"
+                   ],
+                   [
+                       "1930-08-08",
+                       "Jos. Komerosky",
+                       "21",
+                       "",
+                       "gilberton-colliery",
+                       "Fall of rock below the first lift of the old Furnace (No. 1) slope, which swept down onto a gang repairing the track above the third lift",
+                       "Z",
+                       "Of Turkey Run. Eight men died, six outright and two in the hospital at Shenandoah; the state report (Report of the Department of Mines, 1929-1930, pp. 6-8) gives the toll and the coroner\u0027s verdict that the company failed to provide a temporary battery"
+                   ],
+                   [
+                       "1930-08-08",
+                       "Chas. Strucha",
+                       "",
+                       "",
+                       "gilberton-colliery",
+                       "Fall of rock below the first lift of the old Furnace (No. 1) slope, which swept down onto a gang repairing the track above the third lift",
+                       "Z",
+                       "Of Shenandoah. Eight men died, six outright and two in the hospital at Shenandoah; the state report (Report of the Department of Mines, 1929-1930, pp. 6-8) gives the toll and the coroner\u0027s verdict that the company failed to provide a temporary battery"
+                   ],
+                   [
+                       "1930-08-08",
+                       "Michael Mallich",
+                       "48",
+                       "",
+                       "gilberton-colliery",
+                       "Fall of rock below the first lift of the old Furnace (No. 1) slope, which swept down onto a gang repairing the track above the third lift",
+                       "Z",
+                       "Of Frackville; five children. Eight men died, six outright and two in the hospital at Shenandoah; the state report (Report of the Department of Mines, 1929-1930, pp. 6-8) gives the toll and the coroner\u0027s verdict that the company failed to provide a temporary battery"
+                   ],
+                   [
+                       "1930-08-08",
+                       "Geo. Melobovage",
+                       "35",
+                       "",
+                       "gilberton-colliery",
+                       "Fall of rock below the first lift of the old Furnace (No. 1) slope, which swept down onto a gang repairing the track above the third lift",
+                       "Z",
+                       "Of Frackville; wife and two children. Zerbey also gives the name as \"Neilubowciz\". Eight men died, six outright and two in the hospital at Shenandoah; the state report (Report of the Department of Mines, 1929-1930, pp. 6-8) gives the toll and the coroner\u0027s verdict that the company failed to provide a temporary battery"
                    ],
                    [
                        "1930-08-11",
