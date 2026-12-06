@@ -24379,6 +24379,26 @@
                        "Harrisburg Telegraph, April 14, 1919 (Associated Press). A wire story of April 15 (Daily Banner, Cambridge, Md., p. 4) gives a different account: \"John Bergen, Locust Gap\" killed in a boiler explosion at the Locust Gap colliery, and \"George Yockit, Mt. Carmel\" injured"
                    ],
                    [
+                       "1919-04-16",
+                       "Charles Tushco",
+                       "23",
+                       "",
+                       "glen-burn-colliery",
+                       "Killed with his brother Joseph by an explosion of gas at the Susquehanna Collieries Company\u0027s Cameron colliery; they had been at work only three days",
+                       "LOC",
+                       "Evening Journal (Wilmington), Apr. 17, 1919, p. 16, and Harrisburg Telegraph, Apr. 17, 1919, p. 11 (Associated Press, \"yesterday\"); a double military funeral was planned. The machine-read text gives \"Tuslico\"; the page images read Tushco"
+                   ],
+                   [
+                       "1919-04-16",
+                       "Joseph Tushco",
+                       "21",
+                       "",
+                       "glen-burn-colliery",
+                       "Killed with his brother Charles by an explosion of gas at the Susquehanna Collieries Company\u0027s Cameron colliery; they had been at work only three days",
+                       "LOC",
+                       "Evening Journal (Wilmington), Apr. 17, 1919, p. 16, and Harrisburg Telegraph, Apr. 17, 1919, p. 11 (Associated Press, \"yesterday\"). The machine-read text gives \"Tuslico\"; the page images read Tushco"
+                   ],
+                   [
                        "1919-05-05",
                        "Edward Zelensky",
                        "",
@@ -24407,6 +24427,16 @@
                        "Buried under an avalanche of coal ten minutes after going down the Tunnel Ridge mine slope",
                        "PNA",
                        "Six children orphaned. Harrisburg Telegraph, June 18, 1919, p. 15 (Mahanoy City dispatch of June 18)"
+                   ],
+                   [
+                       "1919-06-26",
+                       "John Latutskie",
+                       "45",
+                       "",
+                       "gilberton-colliery",
+                       "Stepped into the mouth of the shaft and plunged head-first about 1,200 feet",
+                       "PNA",
+                       "Of Shenandoah. Evening Public Ledger (Philadelphia), June 26, 1919, p. 6 (\"this morning\")"
                    ],
                    [
                        "1919-07-23",
@@ -24559,6 +24589,36 @@
                        "Of Ashland; Pottsville Republican, May 6, 1920. The Evening Public Ledger of May 6, 1920 prints his name \"Thomas Kilroy\" and puts the accident early that morning"
                    ],
                    [
+                       "1920-05-06",
+                       "John Demni",
+                       "36",
+                       "laborer",
+                       "maple-hill-colliery",
+                       "Caught in a scraper line; the accident was found only when the body stopped the machinery",
+                       "PNA",
+                       "Married. Evening Public Ledger (Philadelphia), May 6, 1920, p. 3 (\"Maple Hill Mine\", \"this morning\")"
+                   ],
+                   [
+                       "1920-08-10",
+                       "Walter Lock",
+                       "30",
+                       "contract miner",
+                       "packer-no-4-colliery",
+                       "He and his partner fired a blast that loosened a body of water, which swept them down into the mine",
+                       "PNA",
+                       "Evening Public Ledger (Philadelphia), Aug. 10, 1920, p. 2 (\"today\"); \"Packer No. 4\" also in the Daily Banner (Cambridge, Md.), Aug. 11, 1920, p. 4. His partner William Goberick, 36, was reported fatally or severely injured; no death report for him was found"
+                   ],
+                   [
+                       "1920-08-31",
+                       "Joseph Billa",
+                       "25",
+                       "",
+                       "william-penn-colliery",
+                       "Buried beneath a fall of coal just as he entered the mine",
+                       "PNA",
+                       "Single. Evening Public Ledger (Philadelphia), Aug. 31, 1920, p. 13 (\"this morning\"); the machine-read text gives \"Ullla\""
+                   ],
+                   [
                        "1920-10-06",
                        "David L. Muir",
                        "",
@@ -24586,7 +24646,7 @@
                        "pennsylvania-colliery",
                        "Burned in a gas explosion; died a week later in the State Hospital, Shamokin",
                        "PNA",
-                       "Centre Reporter, Aug. 4, 1921, p. 2 (weekly state news); the scan reads \"Andrewlivieh\""
+                       "Centre Reporter, Aug. 4, 1921, p. 2 (weekly state news); the page image reads \"Andrewlivich\" (the machine-read text gives \"Andrewlivieh\")"
                    ],
                    [
                        "1921",
@@ -24627,6 +24687,16 @@
                        "Fatally burned in a gas explosion that also burned four other men",
                        "LOC",
                        "Of Shenandoah. Evening Public Ledger (Philadelphia), June 23, 1921; surname as printed, the scan is unclear"
+                   ],
+                   [
+                       "1922",
+                       "William Wasseunas",
+                       "16",
+                       "",
+                       "draper-colliery",
+                       "His clothing caught in the machinery and he was drawn into the jigs and crushed",
+                       "PNA",
+                       "Centre Reporter, Mar. 2, 1922, p. 2, Mahanoy Plane dateline (weekly state news, so the death was on or before that date)"
                    ],
                    [
                        "1922-01",
