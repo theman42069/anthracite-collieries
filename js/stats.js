@@ -283,11 +283,10 @@
     }
     columns(el, bars, {
       label: 'Names found for each year, ' + from + ' to ' + to,
-      tickEvery: tickEvery,
-      band: { from: 1919 - from, to: 1923 - from, label: 'records missing' }
+      tickEvery: tickEvery
     });
     document.getElementById('years-note').textContent =
-      'From 1899 on, most names come from the state accident registers, which are complete except for 1919–1923 (shaded), where only newspaper reports were found. Before 1899 the inspectors\' reports and genealogy lists are complete for some years and districts but not others, so low early bars partly reflect missing records.';
+      'From 1899 on, the names come from the state accident registers, which cover every year to 1972. Before 1899 the inspectors\' reports and genealogy lists are complete for some years and districts but not others, so low early bars partly reflect missing records.';
     document.getElementById('table-years').innerHTML = table(['Year', 'Names'],
       bars.filter(function (b) { return b.value; }).map(function (b) { return [esc(b.label), b.value]; }));
   }

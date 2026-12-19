@@ -1,0 +1,946 @@
+{
+ "rows": [
+  [
+   "1923-01-25",
+   "Abe Jones",
+   "50",
+   "laborer",
+   "north-mahanoy-colliery",
+   "Rush of culm at bank",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-02-17",
+   "Dan. Pedrina",
+   "43",
+   "miner",
+   "north-mahanoy-colliery",
+   "Fall of top rock in pillar work",
+   "RA",
+   "Married; 5 children. Surname also written \"Pedrianna\" above the line; the first name may read Dom."
+  ],
+  [
+   "1923-03-12",
+   "James Spruce",
+   "38",
+   "starter",
+   "mahanoy-city-colliery",
+   "Caught between cars at bottom of slope uncoupling cars",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-05-12",
+   "Joseph Green",
+   "19",
+   "driver",
+   "tunnel-ridge-colliery",
+   "Caught between car and rib, gangway",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-06-14",
+   "Enoch Sprukee",
+   "37",
+   "miner",
+   "primrose-colliery",
+   "Fall of coal, loading, face of gangway",
+   "RA",
+   "Married. Register lists \"Park (Primrose Section)\" (Lehigh Valley Coal Co.)"
+  ],
+  [
+   "1923-07-03",
+   "Leon Kline",
+   "23",
+   "laborer",
+   "primrose-colliery",
+   "Premature blast, tamping with steel drill, face of gangway",
+   "RA",
+   "Single. Register lists \"Park (Primrose)\" (Lehigh Valley Coal Co.)"
+  ],
+  [
+   "1923-07-03",
+   "Anthony Motchulis",
+   "33",
+   "miner",
+   "primrose-colliery",
+   "Premature blast, tamping with steel drill, face of gangway",
+   "RA",
+   "Married. Register lists \"Park (Primrose)\" (Lehigh Valley Coal Co.)"
+  ],
+  [
+   "1923-10-10",
+   "Anthony Dunkas",
+   "35",
+   "miner",
+   "primrose-colliery",
+   "Fall of slate, loading, face of gangway",
+   "RA",
+   "Married; 2 children. Register lists \"Park (Primrose)\" (Lehigh Valley Coal Co.)"
+  ],
+  [
+   "1923-10-18",
+   "George Keating",
+   "26",
+   "miner",
+   "boston-run-colliery",
+   "Fall of rock, returned after shot, chamber",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-10-26",
+   "Anthony Kravban",
+   "27",
+   "miner",
+   "north-mahanoy-colliery",
+   "Fall of slate, laying sheet iron after shot, pillar work",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-10-31",
+   "John Lazano",
+   "24",
+   "miner",
+   "north-mahanoy-colliery",
+   "Premature blast, tamping with steel bar, face of tunnel",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-11-21",
+   "James Perkofsky",
+   "43",
+   "miner",
+   "north-mahanoy-colliery",
+   "Fall of coal, preparing to tamp holes, face of chute",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1923-12-23",
+   "James Stride",
+   "57",
+   "engineer",
+   "tunnel-ridge-colliery",
+   "Explosion of air compressor, tightening plug, compressor house, outside",
+   "RA",
+   "Widower"
+  ],
+  [
+   "1923-01-05",
+   "Andrew Butcavage",
+   "29",
+   "miner",
+   "shenandoah-city-colliery",
+   "Fall of rock on gangway",
+   "RA",
+   "Married; 1 child"
+  ],
+  [
+   "1923-01-29",
+   "Charles Romaka",
+   "16",
+   "picker",
+   "packer-no-4-colliery",
+   "Run over by railroad cars at breaker",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-02-05",
+   "Lester Lafet",
+   "17",
+   "tender",
+   "shenandoah-city-colliery",
+   "Machinery of coal conveyor line",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-02-06",
+   "John Cranage",
+   "45",
+   "laborer",
+   "hammond-colliery",
+   "Runaway cage in shaft",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-02-06",
+   "John Boylan",
+   "38",
+   "laborer",
+   "hammond-colliery",
+   "Runaway cage in shaft",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-02-12",
+   "John Minnich",
+   "28",
+   "engineer",
+   "kehley-run-colliery",
+   "Machinery in engine house",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-02-21",
+   "Peter Seidel",
+   "27",
+   "miner",
+   "weston-colliery",
+   "Fall of coal, face of breast, pillar",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-02-27",
+   "Francis Reichart",
+   "23",
+   "runner",
+   "weston-colliery",
+   "Caught between cars at breaker",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-03-20",
+   "Angelo Loppy",
+   "22",
+   "laborer",
+   "plank-ridge-colliery",
+   "Rush of culm at bank",
+   "RA",
+   "Single. Register lists the Plank Ridge washery"
+  ],
+  [
+   "1923-05-19",
+   "Emil Shelly",
+   "47",
+   "miner",
+   "turkey-run-colliery",
+   "Caught between mine car and fallen timber riding up slope",
+   "RA",
+   "Married; 4 children"
+  ],
+  [
+   "1923-05-25",
+   "John Nishwetskie",
+   "36",
+   "miner",
+   "packer-no-2-colliery",
+   "Explosion of gas, carbide light, face of chute",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-06-09",
+   "Dominick Millea",
+   "27",
+   "miner",
+   "hammond-colliery",
+   "Fall of roof, shoveling coal, face of breast",
+   "RA",
+   "Married; 1 child"
+  ],
+  [
+   "1923-06-09",
+   "Paul Vei?",
+   "35",
+   "laborer",
+   "hammond-colliery",
+   "Fall of roof, shoveling coal, face of breast",
+   "RA",
+   "Married. Name partly illegible in the register"
+  ],
+  [
+   "1923-06-20",
+   "Earl Brown",
+   "35",
+   "fire boss",
+   "packer-no-4-colliery",
+   "Explosion of gas ignited by carbide lamp, face of chute",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-07-07",
+   "Louie Deguenlinen",
+   "30",
+   "driller",
+   "weston-colliery",
+   "Premature blast, loading a hole, stripping, outside",
+   "RA",
+   "Married; 1 child. Register remarks: cause undetermined"
+  ],
+  [
+   "1923-07-30",
+   "William Uralie?",
+   "48",
+   "miner",
+   "weston-colliery",
+   "Fall of coal, timbering, face of heading",
+   "RA",
+   "Married; 2 children. Name partly illegible in the register"
+  ],
+  [
+   "1923-08-04",
+   "Taffel Sadusky",
+   "52",
+   "miner",
+   "shenandoah-city-colliery",
+   "Fall of coal, loading, pillar work",
+   "RA",
+   "Married; 5 children"
+  ],
+  [
+   "1923-10-08",
+   "Stiney Sabulskie",
+   "40",
+   "miner",
+   "packer-no-2-colliery",
+   "Fall of coal, pulling coal to manway with pick, face of chamber",
+   "RA",
+   "Married; 4 children"
+  ],
+  [
+   "1923-12-19",
+   "William Walker",
+   "25",
+   "laborer",
+   "kehley-run-colliery",
+   "Caught between car and rib, gangway",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1923-01-02",
+   "Harry Berge",
+   "23",
+   "electrical engineer",
+   "continental-colliery",
+   "Electrocuted at transforming tower",
+   "RA",
+   "Single. Register lists the Continental washery"
+  ],
+  [
+   "1923-01-23",
+   "Patrick Brennan",
+   "41",
+   "laborer",
+   "east-bear-ridge-colliery",
+   "Fall of person down outside chute",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-01-30",
+   "Harry Kost",
+   "27",
+   "carpenter helper",
+   "lawrence-colliery",
+   "Fall of person into rollers of breaker",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1923-02-08",
+   "Giovanni Ciccanese",
+   "25",
+   "bank digger",
+   "lawrence-colliery",
+   "Struck by piece of frozen culm at bank",
+   "RA",
+   "Married; 1 child"
+  ],
+  [
+   "1923-02-14",
+   "John Medzow",
+   "57",
+   "laborer",
+   "bancroft-pioneer-colliery",
+   "Run over by mine car at breaker",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-03-13",
+   "Austin Heubler",
+   "34",
+   "miner",
+   "bancroft-pioneer-colliery",
+   "Fall of rock, face of drift, gangway",
+   "RA",
+   "Married; 5 children"
+  ],
+  [
+   "1923-04-30",
+   "George Klussman",
+   "32",
+   "miner",
+   "locustdale-potts-colliery",
+   "Rush of coal in chute",
+   "RA",
+   "Married; 2 children. Register lists the mine as \"Potts\""
+  ],
+  [
+   "1923-05-24",
+   "Gus Cutsavage",
+   "37",
+   "miner",
+   "girard-colliery",
+   "Fall of roof, picking out coal after shot, face of gangway",
+   "RA",
+   "Married; 7 children"
+  ],
+  [
+   "1923-05-28",
+   "Benjamin Glavis",
+   "31",
+   "miner",
+   "draper-colliery",
+   "Rush of water, water broke through after shot was fired, breast",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-06-01",
+   "Anthony Kulklskie",
+   "20",
+   "patcher",
+   "girard-colliery",
+   "Fall of roof, timber knocked out by loaded car, gangway",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-06-05",
+   "John Krull",
+   "45",
+   "miner",
+   "girard-colliery",
+   "Rush of wind from fall of coal, pillar work",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1923-06-15",
+   "Arthur Carmitchell",
+   "35",
+   "electrical engineer",
+   "centralia-colliery",
+   "Electricity, changing fuse on tower",
+   "RA",
+   "Married; 1 child"
+  ],
+  [
+   "1923-07-06",
+   "George Kalbach",
+   "18",
+   "laborer",
+   "lawrence-colliery",
+   "Run over by locomotive, walking on track, outside",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-07-16",
+   "John Vieneski",
+   "47",
+   "miner",
+   "sayre-colliery",
+   "Fall of coal, dressing off after shot, face of breast",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1923-07-31",
+   "John Zepka",
+   "29",
+   "miner",
+   "sayre-colliery",
+   "Electrocuted, contact with trolley wire, loading, gangway",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1923-08-06",
+   "Albert Vershinski",
+   "17",
+   "laborer",
+   "sayre-colliery",
+   "Caught by coal from blast, stripping, outside",
+   "RA",
+   "Single. Register remarks: died Aug. 6"
+  ],
+  [
+   "1923-08-06",
+   "Steve Chaffin",
+   "46",
+   "timberman",
+   "draper-colliery",
+   "Caught between derailed car and timber, walking in gangway",
+   "RA",
+   "Widower; 1 child"
+  ],
+  [
+   "1923-08-09",
+   "Andrew Marlon",
+   "52",
+   "fireman",
+   "gilberton-colliery",
+   "Fell off mine car, riding up plane, outside",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-08-25",
+   "John Conroy",
+   "61",
+   "road cleaner",
+   "centralia-colliery",
+   "Run over by trip of cars, gangway",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-10-25",
+   "Thomas McAtee",
+   "39",
+   "loader",
+   "lawrence-colliery",
+   "Struck by rock that came down battery, loading, at chute",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-12-12",
+   "John Raibeck",
+   "44",
+   "miner",
+   "lawrence-colliery",
+   "Caught by rush of material when pillar pushed out, pillar work",
+   "RA",
+   "Married; 8 children"
+  ],
+  [
+   "1923-12-12",
+   "William Dillman",
+   "42",
+   "miner",
+   "lawrence-colliery",
+   "Caught by rush of material when pillar pushed out, pillar work",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1923-12-15",
+   "William Honacher",
+   "32",
+   "miner",
+   "locust-spring-colliery",
+   "Fall of slate, replacing props discharged by shot, face of chamber",
+   "RA",
+   "Married; 2 children. Listed by both the Reid and Evans districts"
+  ],
+  [
+   "1923-12-19",
+   "Condy Dunleavy",
+   "53",
+   "timberman",
+   "sayre-colliery",
+   "Bumped against chute and knocked under trip, riding motor, gangway",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-01-17",
+   "Frank Wasloskie",
+   "25",
+   "miner",
+   "alaska-colliery",
+   "Fall of rock at pillar on slope",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-02-12",
+   "Stany Moleskie",
+   "28",
+   "miner",
+   "scott-colliery",
+   "Rush of coal in chute",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1923-03-12",
+   "William Kinsel",
+   "26",
+   "driver",
+   "pennsylvania-colliery",
+   "Caught between car and mine prop in slope",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-04-06",
+   "Milt. Wolfgang",
+   "60",
+   "laborer",
+   "locust-spring-colliery",
+   "Mine cars at rock bank",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-04-23",
+   "Angelo Amorosa",
+   "33",
+   "chargeman",
+   "locust-spring-colliery",
+   "Explosion of blasts in tunnel gangway",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-04-23",
+   "Mike Mawerssalo?",
+   "42",
+   "track runner",
+   "locust-spring-colliery",
+   "Explosion of blasts in tunnel gangway",
+   "RA",
+   "Married. Name partly illegible in the register"
+  ],
+  [
+   "1923-05-12",
+   "Basile Gantrella",
+   "23",
+   "miner",
+   "pennsylvania-colliery",
+   "Blast, tamping hole, face of gangway",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-05-17",
+   "Joe Rogers",
+   "48",
+   "miner",
+   "alaska-colliery",
+   "Fall of roof, barring down coal after shot, face of breast",
+   "RA",
+   "Widower"
+  ],
+  [
+   "1923-06-04",
+   "Joe Corteline",
+   "37",
+   "miner",
+   "richards-colliery",
+   "Fall of coal, measuring for props, face of gangway",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1923-06-26",
+   "Richard Harner",
+   "25",
+   "miner",
+   "richards-colliery",
+   "Explosion of gas in tunnel, lighting cigarette",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-06-26",
+   "William Wesloskie",
+   "35",
+   "miner",
+   "richards-colliery",
+   "Explosion of gas in tunnel, lighting cigarette",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1923-06-26",
+   "Patrick Logan",
+   "30",
+   "machinist helper",
+   "richards-colliery",
+   "Explosion of gas in tunnel, lighting cigarette",
+   "RA",
+   "Married; 1 child"
+  ],
+  [
+   "1923-06-26",
+   "Alex Sharako",
+   "25",
+   "miner",
+   "richards-colliery",
+   "Explosion of gas in tunnel, lighting cigarette",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-06-26",
+   "George Oswald",
+   "33",
+   "miner",
+   "richards-colliery",
+   "Explosion of gas in tunnel, lighting cigarette",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1923-10-18",
+   "Charles Sheriff",
+   "20",
+   "driver",
+   "locust-spring-colliery",
+   "Fell under car, riding on bumper, gangway",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-11-30",
+   "John Handerahan",
+   "23",
+   "door boy",
+   "pennsylvania-colliery",
+   "Caught between motor and car, bottom of slope",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-01-23",
+   "Mike Terfango?",
+   "44",
+   "miner",
+   "sterling-colliery",
+   "Fall of top rock in breast",
+   "RA",
+   "Married. Name partly illegible in the register"
+  ],
+  [
+   "1923-02-17",
+   "Joseph Bolsavage",
+   "25",
+   "miner",
+   "enterprise-colliery",
+   "Fall of top rock in breast",
+   "RA",
+   "Single"
+  ],
+  [
+   "1923-02-27",
+   "John Konia",
+   "31",
+   "miner",
+   "buck-ridge-colliery",
+   "Explosion of gas in gangway, open light",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1923-06-18",
+   "George Boyd",
+   "35",
+   "laborer",
+   "henry-clay-colliery",
+   "Crushed by rush of loose coal from rib, loading, face of gangway",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1923-07-17",
+   "William H. Tresler",
+   "55",
+   "miner",
+   "buck-ridge-colliery",
+   "Struck by loaded cars, walking in tunnel",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1923-08-14",
+   "Joseph Nedinskie",
+   "66",
+   "door boy",
+   "north-franklin-1-colliery",
+   "Struck by runaway cars that uncoupled from trip, closing door",
+   "RA",
+   "Married. Register lists \"North Franklin\" and does not separate No. 1 from No. 2"
+  ],
+  [
+   "1923-08-16",
+   "George Krah",
+   "37",
+   "miner",
+   "sterling-colliery",
+   "Fall of coal, mining, face of breast",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-08-20",
+   "Frank Jacavage",
+   "23",
+   "miner",
+   "glen-burn-colliery",
+   "Fall of slate, returning after shot, face of chamber",
+   "RA",
+   "Single. Listed at the Cameron Colliery"
+  ],
+  [
+   "1923-08-24",
+   "Anthony Benbich",
+   "29",
+   "laborer",
+   "glen-burn-colliery",
+   "Fall of roof, preparing to lay track, face of gangway",
+   "RA",
+   "Single. Listed at the Cameron Colliery. Register remarks: died Sept. 8"
+  ],
+  [
+   "1923-09-28",
+   "Mike Kolatie",
+   "41",
+   "laborer",
+   "buck-ridge-colliery",
+   "Fall of roof, timbering, gangway",
+   "RA",
+   "Married; 4 children"
+  ],
+  [
+   "1923-09-29",
+   "Max Schaal",
+   "58",
+   "carpenter",
+   "enterprise-colliery",
+   "Fall of person, repairing breaker, outside",
+   "RA",
+   "Widower"
+  ],
+  [
+   "1923-10-04",
+   "Charles E. Steff",
+   "37",
+   "miner",
+   "henry-clay-colliery",
+   "Explosion of gas, lighted match, face of chamber",
+   "RA",
+   "Married"
+  ],
+  [
+   "1923-10-10",
+   "Percy Williard",
+   "21",
+   "car loader",
+   "north-franklin-1-colliery",
+   "Crushed by runaway railroad car that collided with car he was standing on, breaker, outside",
+   "RA",
+   "Single. Register lists \"North Franklin\" and does not separate No. 1 from No. 2"
+  ],
+  [
+   "1923-11-08",
+   "John Janaskie",
+   "36",
+   "miner",
+   "enterprise-colliery",
+   "Fall of roof, preparing to stand prop, face of breast",
+   "RA",
+   "Married; 5 children"
+  ],
+  [
+   "1923-12-10",
+   "Anthony Kovelkoskie",
+   "49",
+   "footman",
+   "burnside-colliery",
+   "Kicked by mule, taking harness off, stable, inside",
+   "RA",
+   "Married; 4 children. Shaft footman"
+  ]
+ ],
+ "corrections": [
+  {
+   "existing": [
+    "1923-02",
+    "Paul Domer",
+    "26",
+    "laborer",
+    "scott-colliery",
+    "Caught under a fall of top rock; died in the hospital",
+    "NP",
+    "Of Kulpmont; Shamokin News-Dispatch, Feb. 7, 1923"
+   ],
+   "register": "Paul Domat, Scott, 1923-02-06, age 26, laborer, Hungarian, married, 2 children; cause \"Fall of slate face of pillar\"",
+   "image": 487
+  },
+  {
+   "existing": [
+    "1923-04-14",
+    "Charles McAndrew",
+    "35",
+    "",
+    "reliance-colliery",
+    "Crushed by the same fall of rock; died reaching the hospital",
+    "NP",
+    "Single; Evening Herald, April 16, 1923"
+   ],
+   "register": "Charles McAndrews, Reliance, 1923-04-14, age 30 (memorial has 35), laborer, American, single; cause \"Fall of rock on slope\" (ditto of Paternoster's row)",
+   "image": 487
+  },
+  {
+   "existing": [
+    "1923-04-14",
+    "Ernest Paltenosky",
+    "54",
+    "",
+    "reliance-colliery",
+    "Heavy fall of rock on the night shift",
+    "NP",
+    "Of Mount Carmel; Evening Herald, April 16, 1923"
+   ],
+   "register": "Ernest Paternoster, Reliance, 1923-04-14, age 54, miner, Tyrolean, widower, 1 child; cause \"Fall of rock on slope\"",
+   "image": 487
+  },
+  {
+   "existing": [
+    "1923-04-16",
+    "Emanuel Egozla",
+    "",
+    "miner",
+    "pennsylvania-colliery",
+    "Fall of rock",
+    "NP",
+    "A Spaniard living at Exchange; wife and family in Spain; Evening Herald, April 16, 1923"
+   ],
+   "register": "Emanuel Gonzale, Pennsylvania, 1923-04-16, age 26, miner, Spaniard, alien, married; cause \"Fall of slate face of gangway\"",
+   "image": 487
+  }
+ ],
+ "skipped": [
+  "Frank Murphy, Bast, 1923-04-27, 40, miner, married, 5 children, 'Fall of coal in breast' (image 482): already in memorial, matches",
+  "Peter Ewasko, Maple Hill, 1923-12-28, 65, laborer (image 472): marked X 'see note'; fell and struck knee against rail at boiler house, died of pneumonia 2/21/24; register remarks 'Not a mine accident'",
+  "John Koslick, Park No. 7 (LV), 1923-12-29, 34 (image 472): Park No. 7 not mapped",
+  "Anthony Wishnefskie, Raven Run (Hazle Brook Coal Co.), 1923-06-18, 18 (image 477): not on map",
+  "John Kruseck, Packer No. 3, 1923-07-20, 29 (image 477): not on map",
+  "Andrew Gamoskie, Packer No. 5, 1923-07-21, 56 (image 477): not on map",
+  "John Kletzey, Packer No. 5, 1923-09-20, 44 (image 477): not on map",
+  "John Morgan, Repplier Wash. (Repplier Coal Co.), 1923-01-31, 46 (image 482): not on map",
+  "Peter Lapinskie, Corbin (Excelsior Coal Co.), 1923-02-12, 34 (image 487): not on map",
+  "Walter Kowitskie, Corbin (Excelsior Coal Co.), 1923-04-09, 23 (image 487): not on map",
+  "William Honacher, Locust Spring, 1923-12-15 (image 487): duplicate of the Reid entry on image 482 (Reid's row is marked 'Belongs in 23rd Dist.'); one row kept",
+  "Paul Domat, Charles McAndrews, Ernest Paternoster, Emanuel Gonzale (image 487): already in memorial; see corrections"
+ ]
+}

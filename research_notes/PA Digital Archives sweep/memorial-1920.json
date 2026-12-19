@@ -1,0 +1,981 @@
+{
+ "rows": [
+  [
+   "1920-01-13",
+   "Joseph Strancofskie",
+   "34",
+   "miner",
+   "suffolk-colliery",
+   "Fall of coal at breast",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-02-24",
+   "Paul Washacofskie",
+   "37",
+   "miner",
+   "maple-hill-colliery",
+   "Fall of coal at breast",
+   "RA",
+   "Married; children in Europe"
+  ],
+  [
+   "1920-02-25",
+   "John Luckashunas",
+   "58",
+   "miner",
+   "maple-hill-colliery",
+   "Fall of coal at breast",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-02-25",
+   "Adam Wasko",
+   "28",
+   "driver",
+   "maple-hill-colliery",
+   "Caught between loaded and empty cars on slope",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1920-04-13",
+   "Toney Fortz",
+   "31",
+   "miner",
+   "primrose-colliery",
+   "Premature blast at breast",
+   "RA",
+   "Married. Register lists \"Primrose Park\" (Lehigh Valley Coal Co.)"
+  ],
+  [
+   "1920-04-20",
+   "Thomas Gillinski?",
+   "56",
+   "contract miner",
+   "suffolk-colliery",
+   "Fall of coal at skip",
+   "RA",
+   "Married; 4 children. Name partly illegible in the register"
+  ],
+  [
+   "1920-05-12",
+   "Vlady Pilochock",
+   "35",
+   "laborer",
+   "copley-colliery",
+   "Rush of coal in manway",
+   "RA",
+   "Married. Register lists the mine only as \"Park\" (Lehigh Valley Coal Co.)"
+  ],
+  [
+   "1920-06-11",
+   "Frank Stoshis",
+   "26",
+   "contract miner",
+   "st-nicholas-breaker",
+   "Fall of top coal",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1920-06-28",
+   "Anthony Samavitch?",
+   "44",
+   "miner",
+   "suffolk-colliery",
+   "Fall of slate in gangway",
+   "RA",
+   "Married; 3 children. Name partly illegible in the register"
+  ],
+  [
+   "1920-07-20",
+   "Jacob Luscavage",
+   "29",
+   "contract miner",
+   "maple-hill-colliery",
+   "Explosion of gas at breast, caused by sparks from fuse",
+   "RA",
+   "Married; 4 children"
+  ],
+  [
+   "1920-08-28",
+   "James Solowskie",
+   "21",
+   "laborer",
+   "ellangowan-colliery",
+   "Fall of rock in gangway",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-10-28",
+   "John Gedolick",
+   "33",
+   "miner",
+   "maple-hill-colliery",
+   "Explosion of gas at breast, by lighting match",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1920-11-10",
+   "Peter Dunsavage",
+   "36",
+   "loader",
+   "st-nicholas-breaker",
+   "Explosion of dynamite at chute",
+   "RA",
+   "Single. Register has \"Primrose\" struck out and \"St. Nicholas\" written in"
+  ],
+  [
+   "1920-11-18",
+   "John Shilcavage",
+   "65",
+   "laborer",
+   "ellangowan-colliery",
+   "Machinery of scraper line",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-11-18",
+   "Herman Witmer?",
+   "20",
+   "driver",
+   "mahanoy-city-colliery",
+   "Mine cars at hoist cage",
+   "RA",
+   "Single. Name partly illegible in the register"
+  ],
+  [
+   "1920-11-23",
+   "Mike Dubditus",
+   "46",
+   "miner",
+   "maple-hill-colliery",
+   "Fall of coal at chute",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-11-20",
+   "Daniel Bias",
+   "55",
+   "loader",
+   "mahanoy-city-colliery",
+   "Stepped on nail in yard",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1920-03-09",
+   "Pete Strencofskie",
+   "23",
+   "contract miner",
+   "indian-ridge-colliery",
+   "Fall of timber at slope",
+   "RA",
+   "Married; 1 child"
+  ],
+  [
+   "1920-03-18",
+   "Victor Scrupchinskie",
+   "38",
+   "timberman",
+   "west-shenandoah-colliery",
+   "Runaway car in slope",
+   "RA",
+   "Married; 8 children"
+  ],
+  [
+   "1920-04-09",
+   "John Vitkus",
+   "30",
+   "miner",
+   "turkey-run-colliery",
+   "Fall of rock followed by rush of coal",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-05-11",
+   "Joe Savitskie",
+   "51",
+   "bratticeman",
+   "packer-no-2-colliery",
+   "Burned by gas",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-05-20",
+   "Walter Witcofsky",
+   "44",
+   "contract miner",
+   "weston-colliery",
+   "Fall of top rock, face of breast",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-08-10",
+   "Joseph Scully",
+   "34",
+   "laborer",
+   "kehley-run-colliery",
+   "Rush of culm at bank",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-08-13",
+   "John Chernitski",
+   "46",
+   "miner",
+   "west-shenandoah-colliery",
+   "Explosion of gas",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-08-30",
+   "Louis Ross",
+   "27",
+   "steam driller",
+   "weston-colliery",
+   "By blast at stripping",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1920-10-02",
+   "Adam Sherzesky",
+   "47",
+   "miner",
+   "weston-colliery",
+   "Fall of top coal at chute",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1920-10-12",
+   "Mike Gemitskie",
+   "28",
+   "miner",
+   "shenandoah-city-colliery",
+   "Premature blast on road",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-12-16",
+   "Joe Custonnie?",
+   "39",
+   "dumpman",
+   "west-shenandoah-colliery",
+   "Knocked down by dumper and material fell on him at rock dump",
+   "RA",
+   "Single. Name partly illegible in the register"
+  ],
+  [
+   "1920-12-17",
+   "Charles Lewis",
+   "51",
+   "assistant foreman",
+   "kehley-run-colliery",
+   "Rush of coal at chute",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-12-23",
+   "John Gumshaskie",
+   "48",
+   "laborer",
+   "turkey-run-colliery",
+   "Run over by mine car at slope",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-01-13",
+   "John Crowley?",
+   "17",
+   "slate picker",
+   "bancroft-pioneer-colliery",
+   "By machinery in breaker",
+   "RA",
+   "Single. Name partly illegible in the register"
+  ],
+  [
+   "1920-02-14",
+   "Wally Russian",
+   "18",
+   "driver",
+   "locust-gap-colliery",
+   "Caught between cars",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-03-09",
+   "Harry Speidle",
+   "35",
+   "contractor",
+   "east-bear-ridge-colliery",
+   "Fall of roof in gangway",
+   "RA",
+   "Married; 9 children"
+  ],
+  [
+   "1920-03-12",
+   "Sam Whitmer",
+   "56",
+   "laborer",
+   "locust-spring-colliery",
+   "Mine cars on plane",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-03-31",
+   "William Doroth",
+   "35",
+   "driver",
+   "bast-colliery",
+   "Mule fell on him at door",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1920-04-03",
+   "James Clews",
+   "41",
+   "miner",
+   "continental-colliery",
+   "By fall of culm at bank",
+   "RA",
+   "Married. Register lists \"Continental Bank\" (Rhoads Contracting Co.)"
+  ],
+  [
+   "1920-04-07",
+   "George Brussington",
+   "26",
+   "carpenter",
+   "midvalley-colliery",
+   "Locomotive in drift",
+   "RA",
+   "Married; 2 children. Register lists \"Mid Valley No. 1\""
+  ],
+  [
+   "1920-04-28",
+   "Joseph Gurness",
+   "45",
+   "miner",
+   "bast-colliery",
+   "Fall of roof at chute",
+   "RA",
+   "Single. Register lists \"Preston Drift for Bast\""
+  ],
+  [
+   "1920-05-11",
+   "William Rice",
+   "38",
+   "miner",
+   "east-bear-ridge-colliery",
+   "Rush of coal at chute",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1920-06-15",
+   "Simon Colishion",
+   "35",
+   "miner",
+   "bast-colliery",
+   "Suffocated by gas at manway",
+   "RA",
+   "Married; 4 children"
+  ],
+  [
+   "1920-06-15",
+   "Alex Sebko",
+   "35",
+   "laborer",
+   "bast-colliery",
+   "Suffocated by gas at manway",
+   "RA",
+   "Widower; 2 children"
+  ],
+  [
+   "1920-07-15",
+   "Arthur Birmingham",
+   "18",
+   "driver",
+   "draper-colliery",
+   "Electrocuted coupling cars",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-08-04",
+   "John Grady",
+   "37",
+   "roadman",
+   "bast-colliery",
+   "Crushed against wall by locomotive",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-08-18",
+   "Fred Slawitter",
+   "33",
+   "miner",
+   "sayre-colliery",
+   "Fall of clod at face",
+   "RA",
+   "Married; 2 children. Register lists \"(Morris Ridge) Sayre\""
+  ],
+  [
+   "1920-08-19",
+   "Staney Stershack?",
+   "42",
+   "laborer",
+   "sayre-colliery",
+   "Fall of top rock on gangway",
+   "RA",
+   "Single. Name partly illegible in the register"
+  ],
+  [
+   "1920-08-21",
+   "John Jackofski",
+   "39",
+   "miner",
+   "sayre-colliery",
+   "Rush of coal in chute",
+   "RA",
+   "Married; 2 children"
+  ],
+  [
+   "1920-08-26",
+   "Anthony Gillis",
+   "36",
+   "miner",
+   "bast-colliery",
+   "Suffocated by gas in manway",
+   "RA",
+   "Married; 1 child"
+  ],
+  [
+   "1920-08-31",
+   "Adam Prechinsky?",
+   "27",
+   "miner",
+   "boston-run-colliery",
+   "Fall of coal from rib at battery",
+   "RA",
+   "Married; 3 children. Name partly illegible in the register"
+  ],
+  [
+   "1920-12-01",
+   "Walter Smith",
+   "22",
+   "repairman",
+   "boston-run-colliery",
+   "By machinery at scraper line",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-12-27",
+   "Calvin Weikle",
+   "19",
+   "topman",
+   "locust-spring-colliery",
+   "Crushed by mine cars at slope",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-01-01",
+   "William J. Moon",
+   "43",
+   "chargeman",
+   "pennsylvania-colliery",
+   "Fell down shaft while inspecting bell wires",
+   "RA",
+   "Married; 2 children. Register lists \"Penna. New Shaft\" (Walter Fitch, shaft contractor)"
+  ],
+  [
+   "1920-01-05",
+   "Andrew Clutko",
+   "39",
+   "miner",
+   "alaska-colliery",
+   "Fall of top slate at face of pillar",
+   "RA",
+   "Married; 5 children"
+  ],
+  [
+   "1920-03-03",
+   "Peter Dovak",
+   "40",
+   "stable boss",
+   "greenough-colliery",
+   "Kicked by mule",
+   "RA",
+   "Married; 6 children"
+  ],
+  [
+   "1920-03-30",
+   "Frank Lucas",
+   "30",
+   "miner",
+   "scott-colliery",
+   "Caught between cars on gangway",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-04-13",
+   "Anthony Sachovitz",
+   "18",
+   "laborer",
+   "scott-colliery",
+   "Caught between cars in yard",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-04-17",
+   "Cornelius? Troutman",
+   "21",
+   "car starter",
+   "enterprise-colliery",
+   "Caught between cars in yard",
+   "RA",
+   "Married; 2 children. Name partly illegible in the register"
+  ],
+  [
+   "1920-05-06",
+   "Peter Gillan",
+   "33",
+   "contract miner",
+   "alaska-colliery",
+   "By fall of top rock in chamber",
+   "RA",
+   "Married; 4 children"
+  ],
+  [
+   "1920-06-01",
+   "Eli Corak",
+   "28",
+   "foreman",
+   "pennsylvania-colliery",
+   "By falling down shaft",
+   "RA",
+   "Married; 1 child. Register lists \"Penna. Shaft\""
+  ],
+  [
+   "1920-07-27",
+   "Anthony Kalatskie",
+   "40",
+   "miner",
+   "scott-colliery",
+   "Fall of rock in gangway",
+   "RA",
+   "Married; 5 children"
+  ],
+  [
+   "1920-08-02",
+   "James Haggerty",
+   "39",
+   "laborer",
+   "pennsylvania-colliery",
+   "Crushed between cars",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-08-12",
+   "Leo Hall",
+   "21",
+   "laborer",
+   "alaska-colliery",
+   "Dragged by mule in tunnel",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-11-08",
+   "John Semock",
+   "36",
+   "loader",
+   "natalie-colliery",
+   "Run over by cars",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1920-12-07",
+   "Andrew Hester",
+   "33",
+   "laborer",
+   "richards-colliery",
+   "Fell down slope",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-12-09",
+   "John Bucko",
+   "55",
+   "miner",
+   "pennsylvania-colliery",
+   "Falling timber at slope",
+   "RA",
+   "Married; 1 child"
+  ],
+  [
+   "1920-12-11",
+   "Anthony Drogallis",
+   "50",
+   "loader",
+   "pennsylvania-colliery",
+   "Run over by mine car",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-12-14",
+   "John Petro",
+   "17",
+   "driver",
+   "natalie-colliery",
+   "Run over by mine car on slope",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-01-26",
+   "William Krigbaum?",
+   "62",
+   "trackman",
+   "glen-burn-colliery",
+   "Run over by loaded cars",
+   "RA",
+   "Married. Listed at the Cameron Colliery. Name partly illegible in the register"
+  ],
+  [
+   "1920-02-21",
+   "Carlos Klinger",
+   "20",
+   "driver",
+   "north-franklin-1-colliery",
+   "Caught by cars and timber in gangway",
+   "RA",
+   "Single. Register lists \"North Franklin\" and does not separate No. 1 from No. 2"
+  ],
+  [
+   "1920-02-03",
+   "John Tomcavage",
+   "47",
+   "miner",
+   "henry-clay-colliery",
+   "Fall of roof on heading",
+   "RA",
+   "Married; 6 children"
+  ],
+  [
+   "1920-02-27",
+   "Joseph Kodings?",
+   "46",
+   "",
+   "big-mountain-colliery",
+   "Run over by loaded mine cars",
+   "RA",
+   "Married; 3 children. Name partly illegible in the register"
+  ],
+  [
+   "1920-02-20",
+   "Fred Klinger",
+   "18",
+   "driver",
+   "glen-burn-colliery",
+   "Squeezed between car and rib",
+   "RA",
+   "Single. Listed at the Cameron Colliery"
+  ],
+  [
+   "1920-04-15",
+   "Dominic Giskowski",
+   "36",
+   "miner",
+   "north-franklin-1-colliery",
+   "Flying coal from blast in tunnel",
+   "RA",
+   "Married; 1 child. Register lists \"North Franklin\" and does not separate No. 1 from No. 2"
+  ],
+  [
+   "1920-04-21",
+   "Wallie Lukreskie?",
+   "34",
+   "miner",
+   "buck-ridge-colliery",
+   "By run of coal from breast",
+   "RA",
+   "Married; 3 children. Name partly illegible in the register"
+  ],
+  [
+   "1920-04-21",
+   "Joseph Kolitski",
+   "46",
+   "miner",
+   "henry-clay-colliery",
+   "Explosion of gas in chamber",
+   "RA",
+   "Married"
+  ],
+  [
+   "1920-07-10",
+   "John Puskka",
+   "37",
+   "miner",
+   "henry-clay-colliery",
+   "Starting battery, rush of coal",
+   "RA",
+   "Married; 1 child"
+  ],
+  [
+   "1920-07-12",
+   "Lester Nye",
+   "26",
+   "miner",
+   "north-franklin-1-colliery",
+   "Fall of top coal",
+   "RA",
+   "Married; 3 children. Register lists \"North Franklin\" and does not separate No. 1 from No. 2"
+  ],
+  [
+   "1920-10-21",
+   "Bert Badman",
+   "32",
+   "miner",
+   "buck-ridge-colliery",
+   "Suffocated by gas at battery",
+   "RA",
+   "Married; 3 children"
+  ],
+  [
+   "1920-10-21",
+   "William Evans",
+   "22",
+   "laborer",
+   "buck-ridge-colliery",
+   "Suffocated by gas at battery",
+   "RA",
+   "Single"
+  ],
+  [
+   "1920-10-23",
+   "David Wolfgang",
+   "24",
+   "miner",
+   "burnside-colliery",
+   "Fall of slate in drift",
+   "RA",
+   "Married"
+  ]
+ ],
+ "corrections": [
+  {
+   "existing": [
+    "1920-01-06",
+    "Martin Warculonis",
+    "52",
+    "contract miner",
+    "alaska-colliery",
+    "Fall of top rock while drilling a pillar",
+    "NP",
+    "Unmarried; Mount Carmel Item, Jan. 7, 1920"
+   ],
+   "register": "\"Martin Whichotus\", 52, Alaska (P&R), 1920-01-06, miner, Russian, single, fall of top slate at face of pillar. Same man; register spelling differs",
+   "image": 219
+  },
+  {
+   "existing": [
+    "1920-01-15",
+    "William Kervitskie",
+    "",
+    "miner",
+    "scott-colliery",
+    "Struck in the head by a rock thrown 175 feet by a shot; died that evening",
+    "NP",
+    "Of Kulpmont; Mount Carmel Item, Jan. 16, 1920"
+   ],
+   "register": "\"Wm. Krvitskie\", age 36, Scott (Susquehanna Coll. Co.), 1920-01-15, miner, Polish, married, 5 children, by blast in gangway",
+   "image": 219
+  },
+  {
+   "existing": [
+    "1920-02-21",
+    "Frank Adamavage",
+    "45",
+    "",
+    "gilberton-colliery",
+    "Buried under a fall of coal just as he reached his chamber; broke his back and died a few minutes after reaching the State Hospital",
+    "PNA",
+    "Widow and five children. Evening Public Ledger (Philadelphia), Feb. 21, 1920, p. 2; the scan reads \"Adaniavage\""
+   ],
+   "register": "\"Frk. Ambermavage?\", Gilberton (P&R), 1920-02-19, age 43, miner, Polish, single (ditto), fall of coal at rib. Probably the same man; date and age differ",
+   "image": 214
+  },
+  {
+   "existing": [
+    "1920-03",
+    "Stanney Morecavage",
+    "40",
+    "miner",
+    "luke-fidler-colliery",
+    "Caught under a heavy rock and thrown down a plane",
+    "NP",
+    "Of Shamokin, unmarried; Pottsville Republican, March 17, 1920"
+   ],
+   "register": "\"Stiney Morecavage\", Luke Fidler, 1920-03-16, age 40, miner, Polish, single, fall of top rock face of pillar. Gives the exact date",
+   "image": 222
+  },
+  {
+   "existing": [
+    "1920-05-05",
+    "Harry Snyder",
+    "",
+    "",
+    "bast-colliery",
+    "The cage tipped at the top of the shaft and threw the men down it",
+    "NP",
+    "Of Big Mine Run; Pottsville Republican, May 6, 1920. The Evening Public Ledger (Shenandoah dispatch, May 6, 1920) says the accident happened \"early this morning\", on the night turn, with a fall of 1,200 feet, and names the dead as Thomas Kilroy of Ashland, Harry Snyder of Big Mine Run and Patrick Murray of Homesville"
+   ],
+   "register": "Bast, 1920-05-05, age 41, miner, American, married, 4 children, thrown from cage to bottom of shaft",
+   "image": 214
+  },
+  {
+   "existing": [
+    "1920-05-05",
+    "Patrick Meary",
+    "",
+    "",
+    "bast-colliery",
+    "The cage tipped at the top of the shaft and threw the men down it",
+    "NP",
+    "Of Homesville; Pottsville Republican, May 6, 1920. The Evening Public Ledger of May 6, 1920 prints his name \"Patrick Murray\" and puts the accident early that morning"
+   ],
+   "register": "\"Pat Mary\", Bast, 1920-05-05, age 53, starter, married, thrown from cage to bottom of shaft",
+   "image": 214
+  },
+  {
+   "existing": [
+    "1920-05-05",
+    "Thomas Mulroy",
+    "",
+    "",
+    "bast-colliery",
+    "The cage tipped at the top of the shaft and threw the men down it",
+    "NP",
+    "Of Ashland; Pottsville Republican, May 6, 1920. The Evening Public Ledger of May 6, 1920 prints his name \"Thomas Kilroy\" and puts the accident early that morning"
+   ],
+   "register": "\"Thos. Kilroy\", Bast, 1920-05-05, age 45, loader, married, thrown from cage to bottom of shaft",
+   "image": 214
+  },
+  {
+   "existing": [
+    "1920-05-06",
+    "John Demni",
+    "36",
+    "laborer",
+    "maple-hill-colliery",
+    "Caught in a scraper line; the accident was found only when the body stopped the machinery",
+    "PNA",
+    "Married. Evening Public Ledger (Philadelphia), May 6, 1920, p. 3 (\"Maple Hill Mine\", \"this morning\")"
+   ],
+   "register": "\"John Demi\", Maple Hill (P&R), 1920-05-05, age 29, laborer, American, married, machinery, shaker cam",
+   "image": 206
+  },
+  {
+   "existing": [
+    "1920-08-10",
+    "Walter Lock",
+    "30",
+    "contract miner",
+    "packer-no-4-colliery",
+    "He and his partner fired a blast that loosened a body of water, which swept them down into the mine",
+    "PNA",
+    "Evening Public Ledger (Philadelphia), Aug. 10, 1920, p. 2 (\"today\"); \"Packer No. 4\" also in the Daily Banner (Cambridge, Md.), Aug. 11, 1920, p. 4. His partner William Goberick, 36, was reported fatally or severely injured; no death report for him was found"
+   ],
+   "register": "\"Walter Lacker\", Packer No. 4 (Lehigh Valley Coal Co.), 1920-08-09, age 30, contract miner, American, married, rush of water and slush down chute",
+   "image": 209
+  },
+  {
+   "existing": [
+    "1920-08-31",
+    "Joseph Billa",
+    "25",
+    "",
+    "william-penn-colliery",
+    "Buried beneath a fall of coal just as he entered the mine",
+    "PNA",
+    "Single. Evening Public Ledger (Philadelphia), Aug. 31, 1920, p. 13 (\"this morning\"); the machine-read text gives \"Ullla\""
+   ],
+   "register": "\"Joe Bella\", William Penn (Susq. Coll. Co.), 1920-08-30, age 31, contract miner, Lithuanian, married, fall of coal at chute",
+   "image": 209
+  },
+  {
+   "existing": [
+    "1920-10-06",
+    "David L. Muir",
+    "",
+    "inside mechanic foreman",
+    "luke-fidler-colliery",
+    "The head blew off a water and air tank",
+    "NP",
+    "Mount Carmel Item, Oct. 6, 1920; Republican and Herald, Oct. 7, 1920"
+   ],
+   "register": "\"David Muir\", Luke Fidler (Susq. Coll. Co.), 1920-10-06, age 50, mechanic (occupation partly struck), explosion of pressure tank",
+   "image": 222
+  },
+  {
+   "existing": [
+    "1920-11-23",
+    "Fred Statzer",
+    "33",
+    "",
+    "glen-burn-colliery",
+    "Fell 50 feet down a manway",
+    "NP",
+    "Volunteer fireman of Shamokin; listed at the Cameron Colliery; Mount Carmel Item, Nov. 24, 1920"
+   ],
+   "register": "\"Fred Spatzer\", Cameron (Susq. Coll. Co.), 1920-11-23, age 34",
+   "image": 222
+  }
+ ],
+ "skipped": [
+  "1920-06-07 Joseph Fobley, 38, \"Mahanoy\" (P&R), miner, fall of slate at breast (img 206): colliery name ambiguous (North Mahanoy or Mahanoy City?), not mapped",
+  "1920-06-08 Leon Anderson, 28, Park No. 4 (LV) (img 206): Park No. 4 skipped per rule",
+  "1920-11-12 Edward Aishman, 20, \"Saint Nicholas\" struck out and \"Park\" written in (LV), driver, struck chute while riding bumper (img 206): skipped per rule",
+  "1920-12-17 Joseph Shinton, 38, Springdale Washery (LV) (img 206): washery skipped per rule",
+  "1920-12-19 Joseph Rushor, 18, Springdale Washery (LV) (img 206): washery skipped per rule",
+  "1920-01-22 John Devanney, 51, Packer No. 5 (LV) (img 209): not on map",
+  "1920-02-18 Sam Matto, 43, Black Creek No. 1 (Harleigh-Brookwood) (img 209): not on map",
+  "1920-05-04 George Sawlor?, 38, Packer No. 3 (LV) (img 209): not on map",
+  "1920-11-06 John Crielen?, 35, Packer No. 5 (LV) (img 209): not on map",
+  "1920-01-03 Wallie Pauviconis, 24, Colbert (Shipman Coal Co.) (img 222): not on map",
+  "1920-02-07 Joseph Sinchko, 19, Katherine (Trevorton) (img 222): not on map",
+  "1920-06-05 James Dorsett, 56, Katherine (Trevorton Coll. Co.) (img 222): not on map",
+  "1920-08-04 William Martin, 23, Katherine (Trevorton Coll. Co.) (img 222): not on map",
+  "1920-08-08 Wm. James, 49, Colbert (Shipman Coal Co.) (img 222): not on map",
+  "Already in memorial.json (see corrections): Warculonis, Kervitskie, Adamavage, Morecavage, Snyder, Meary, Mulroy, Demni, Lock, Billa, Muir, Statzer"
+ ]
+}
