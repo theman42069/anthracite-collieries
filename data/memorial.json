@@ -70,7 +70,7 @@
                                  "url":  "https://oa-psa.libnova.com/view/535569/1918-continued-1924-roll-3588"
                              }
                 },
-    "years_searched":  "Every year from 1899 to 1972 is covered by the state accident registers. For 1919 to 1923 the names were read from the register scans on the PA Digital Archives in December 2026, and a few handwritten names are marked as partly illegible. For 1869 to 1898 the names come from the inspectors\u0027 yearly reports and genealogy transcriptions, which are complete for most Northumberland County years but have gaps elsewhere.",
+    "years_searched":  "Every year from 1899 to 1972 is covered by the state accident registers. For 1918 to 1923 the names were read from the register scans on the PA Digital Archives in December 2026, and a few handwritten names are marked as partly illegible. For 1869 to 1898 the names come from the inspectors\u0027 yearly reports and genealogy transcriptions, which are complete for most Northumberland County years but have gaps elsewhere.",
     "people":  [
                    [
                        "1844-07",
@@ -23973,6 +23973,16 @@
                        "Married"
                    ],
                    [
+                       "1918-01-02",
+                       "William Roman",
+                       "28",
+                       "miner",
+                       "draper-colliery",
+                       "Electrocuted on gangway",
+                       "RA",
+                       "Single"
+                   ],
+                   [
                        "1918-01-03",
                        "William Dugan",
                        "54",
@@ -23980,7 +23990,7 @@
                        "sayre-colliery",
                        "Struck by cars drawn by an electric locomotive",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) gives the colliery as \"Sioux No. 3\"."
                    ],
                    [
                        "1918-01-07",
@@ -23990,7 +24000,27 @@
                        "pennsylvania-colliery",
                        "Fall of slate",
                        "N",
-                       ""
+                       "The state accident register (Roll 3588, PA Digital Archives) lists him as \"Severino Gasperetti\", given name first, and dates his death Jan. 9, 1918."
+                   ],
+                   [
+                       "1918-01-09",
+                       "Charles Petruskie?",
+                       "45",
+                       "car loader",
+                       "west-shenandoah-colliery",
+                       "By railroad car under breaker",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-01-13",
+                       "Patrick McGuire",
+                       "30",
+                       "engineer",
+                       "lawrence-colliery",
+                       "Fell down mountain",
+                       "RA",
+                       "Married; 4 children"
                    ],
                    [
                        "1918-01-15",
@@ -24000,6 +24030,16 @@
                        "scott-colliery",
                        "Fall of coal off a pillar",
                        "N",
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) lists him as \"Joseph Machaski\", age 33."
+                   ],
+                   [
+                       "1918-01-17",
+                       "Louis Bollinger",
+                       "44",
+                       "coal inspector",
+                       "st-nicholas-breaker",
+                       "By railroad cars",
+                       "RA",
                        "Married"
                    ],
                    [
@@ -24010,7 +24050,57 @@
                        "locust-spring-colliery",
                        "Fell down the shaft",
                        "N",
-                       ""
+                       "The state accident register (Roll 3588, PA Digital Archives) calls him a laborer."
+                   ],
+                   [
+                       "1918-01-21",
+                       "Stiney Matulis?",
+                       "61",
+                       "miner",
+                       "mahanoy-city-colliery",
+                       "Fall of coal at face",
+                       "RA",
+                       "Married; 2 children. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-01-23",
+                       "John Bolist?",
+                       "40",
+                       "timberman",
+                       "tunnel-ridge-colliery",
+                       "Rush of debris on gangway",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-01-23",
+                       "John Sherlinski?",
+                       "30",
+                       "miner",
+                       "kehley-run-colliery",
+                       "Fall of top rock near pillar chute",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-01-25",
+                       "Joe Shuster",
+                       "51",
+                       "laborer",
+                       "locustdale-potts-colliery",
+                       "By cars on rock bank",
+                       "RA",
+                       "Widower"
+                   ],
+                   [
+                       "1918-01-26",
+                       "Charles Recuna?",
+                       "48",
+                       "miner",
+                       "packer-no-4-colliery",
+                       "Fall of top coal at face",
+                       "RA",
+                       "Married. Name partly illegible in the register"
                    ],
                    [
                        "1918-02-02",
@@ -24023,6 +24113,16 @@
                        ""
                    ],
                    [
+                       "1918-02-07",
+                       "George Chefonis?",
+                       "32",
+                       "miner",
+                       "maple-hill-colliery",
+                       "Explosion of gas at face",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
                        "1918-02-11",
                        "Peter Shriner",
                        "33",
@@ -24030,6 +24130,16 @@
                        "reliance-colliery",
                        "Premature blast",
                        "N",
+                       "Married"
+                   ],
+                   [
+                       "1918-02-11",
+                       "Frank Sutliff",
+                       "50",
+                       "miner",
+                       "natalie-colliery",
+                       "Fall of slate on gangway",
+                       "RA",
                        "Married"
                    ],
                    [
@@ -24050,7 +24160,17 @@
                        "sayre-colliery",
                        "Fall of rock",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) lists him as \"Joe Roscavage\" and dates his death March 16, 1918."
+                   ],
+                   [
+                       "1918-02-19",
+                       "James Monahan",
+                       "25",
+                       "laborer",
+                       "kehley-run-colliery",
+                       "Rush of culm on bank",
+                       "RA",
+                       "Single"
                    ],
                    [
                        "1918-02-21",
@@ -24060,7 +24180,37 @@
                        "pennsylvania-colliery",
                        "Burned when a trolley car hit his locomotive; died Feb. 28",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) calls him an outside timber boss."
+                   ],
+                   [
+                       "1918-03-02",
+                       "Theodore Dybecker?",
+                       "53",
+                       "miner",
+                       "north-mahanoy-colliery",
+                       "Fall of coal at face",
+                       "RA",
+                       "Married; 2 children. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-03-04",
+                       "Anthony Malefskie?",
+                       "48",
+                       "miner",
+                       "weston-colliery",
+                       "Rush of coal on manway",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-03-04",
+                       "John Mitchell",
+                       "47",
+                       "miner",
+                       "locustdale-potts-colliery",
+                       "Rush of debris down manway",
+                       "RA",
+                       "Married; 6 children"
                    ],
                    [
                        "1918-03-09",
@@ -24073,6 +24223,36 @@
                        "Married"
                    ],
                    [
+                       "1918-03-11",
+                       "Mike Nidak?",
+                       "45",
+                       "miner",
+                       "gilberton-colliery",
+                       "Fall of roof at face of breast",
+                       "RA",
+                       "Widower; 1 child. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-03-17",
+                       "Edward Augurtt?",
+                       "25",
+                       "laborer",
+                       "natalie-colliery",
+                       "Explosion of blast at face",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-03-19",
+                       "William Zuber",
+                       "",
+                       "switchman",
+                       "indian-ridge-colliery",
+                       "By cars",
+                       "RA",
+                       "Single"
+                   ],
+                   [
                        "1918-03-21",
                        "Coster Butzko",
                        "20",
@@ -24080,7 +24260,57 @@
                        "pennsylvania-colliery",
                        "Head caught between a car and the roof on the slope",
                        "N",
-                       ""
+                       "The state accident register (Roll 3588, PA Digital Archives) lists him as \"Costie Butzko\" and dates his death May 21, 1918."
+                   ],
+                   [
+                       "1918-03-21",
+                       "Thomas Vincinie?",
+                       "19",
+                       "conductor",
+                       "richards-colliery",
+                       "By dump cars",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-03-26",
+                       "Frank Yourcavage",
+                       "67",
+                       "miner",
+                       "richards-colliery",
+                       "Fall of slate at face",
+                       "RA",
+                       "Married"
+                   ],
+                   [
+                       "1918-03-29",
+                       "Charles Ravenis?",
+                       "28",
+                       "miner",
+                       "midvalley-colliery",
+                       "Rush of coal in chute",
+                       "RA",
+                       "Married; 3 children. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-04-10",
+                       "Joe Rapkoe?",
+                       "38",
+                       "miner",
+                       "turkey-run-colliery",
+                       "Fall of timber at face",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-04-10",
+                       "George Lapinskie",
+                       "19",
+                       "laborer",
+                       "turkey-run-colliery",
+                       "Fall of timber at face",
+                       "RA",
+                       "Single"
                    ],
                    [
                        "1918-04-13",
@@ -24090,7 +24320,7 @@
                        "alaska-colliery",
                        "Fall of slate; died May 6",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) lists him as \"John Vanvilla\"."
                    ],
                    [
                        "1918-04-15",
@@ -24113,6 +24343,56 @@
                        "Married"
                    ],
                    [
+                       "1918-04-25",
+                       "Patrick Mertney?",
+                       "46",
+                       "conveyor man",
+                       "centralia-colliery",
+                       "By machinery",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-05-01",
+                       "Mike Yohama?",
+                       "20",
+                       "laborer",
+                       "turkey-run-colliery",
+                       "By circular saw",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-05-03",
+                       "Andrew Polinko?",
+                       "49",
+                       "miner",
+                       "midvalley-colliery",
+                       "Fall of slate at pillar",
+                       "RA",
+                       "Married; 6 children. Name partly illegible in the register; Listed at Midvalley No. 2"
+                   ],
+                   [
+                       "1918-05-03",
+                       "Jake Lagovage?",
+                       "51",
+                       "driver",
+                       "richards-colliery",
+                       "Fall of slate on gangway",
+                       "RA",
+                       "Married; 3 children. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-05-10",
+                       "John Boyle",
+                       "57",
+                       "laborer",
+                       "copley-colliery",
+                       "By machinery",
+                       "RA",
+                       "Married; Register lists the mine only as \"Park\" (Lehigh Valley Coal Co.)"
+                   ],
+                   [
                        "1918-05-11",
                        "Wally Galinskie",
                        "33",
@@ -24120,7 +24400,7 @@
                        "luke-fidler-colliery",
                        "Fall of top rock; died Aug. 21",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) dates the accident May 11, 1918, and notes that he died Aug. 21, 1918."
                    ],
                    [
                        "1918-05-14",
@@ -24130,7 +24410,27 @@
                        "buck-ridge-colliery",
                        "Fall of rock",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) gives his age as 44."
+                   ],
+                   [
+                       "1918-05-18",
+                       "Wasil Mulick?",
+                       "50",
+                       "topman",
+                       "gilberton-colliery",
+                       "By mine car",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-05-21",
+                       "Sty. Malasavage?",
+                       "24",
+                       "miner",
+                       "maple-hill-colliery",
+                       "Explosion of gas at face",
+                       "RA",
+                       "Single. Name partly illegible in the register"
                    ],
                    [
                        "1918-06-11",
@@ -24140,7 +24440,57 @@
                        "reliance-colliery",
                        "Caught on the shaker shaft in the breaker",
                        "N",
-                       ""
+                       "The state accident register (Roll 3588, PA Digital Archives) lists him as \"Andrew Murman\"."
+                   ],
+                   [
+                       "1918-06-11",
+                       "Peter Zitkosky?",
+                       "26",
+                       "miner",
+                       "lawrence-colliery",
+                       "Fall of roof at face of breast",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-06-14",
+                       "Paul Cheslacofsky?",
+                       "34",
+                       "miner",
+                       "west-shenandoah-colliery",
+                       "By timber on heading",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-06-20",
+                       "Frank Subick?",
+                       "69",
+                       "laborer",
+                       "turkey-run-colliery",
+                       "By cars near breaker",
+                       "RA",
+                       "Married. Name partly illegible in the register; Listed as Cambridge (Turkey Run)"
+                   ],
+                   [
+                       "1918-06-25",
+                       "Joe Benoharis?",
+                       "37",
+                       "miner",
+                       "weston-colliery",
+                       "Fall of roof at face of gangway",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-07-01",
+                       "Peter Grikas?",
+                       "37",
+                       "laborer",
+                       "suffolk-colliery",
+                       "Fall of roof on gangway",
+                       "RA",
+                       "Married; 1 child. Name partly illegible in the register"
                    ],
                    [
                        "1918-07-06",
@@ -24150,7 +24500,7 @@
                        "pennsylvania-colliery",
                        "Fall of top slate",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) lists him as \"Raymond F. Penman\", assistant foreman."
                    ],
                    [
                        "1918-07-08",
@@ -24160,7 +24510,27 @@
                        "pennsylvania-colliery",
                        "Fall of slate; died July 10",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) lists him as \"Peter Allan\" and dates his death July 10, 1918."
+                   ],
+                   [
+                       "1918-07-10",
+                       "James Salasmas?",
+                       "36",
+                       "miner",
+                       "william-penn-colliery",
+                       "Rush of coal in chute",
+                       "RA",
+                       "Married; 4 children. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-07-11",
+                       "Joe Klicavage?",
+                       "48",
+                       "laborer",
+                       "turkey-run-colliery",
+                       "By machinery in fan house",
+                       "RA",
+                       "Married. Name partly illegible in the register"
                    ],
                    [
                        "1918-07-20",
@@ -24180,7 +24550,7 @@
                        "henry-clay-colliery",
                        "Gas ignited when a partner opened a safety lamp; died July 29",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) lists him as \"Michael Osavage\"."
                    ],
                    [
                        "1918-07-26",
@@ -24190,7 +24560,7 @@
                        "glen-burn-colliery",
                        "Fall of coal; died Aug. 5",
                        "N",
-                       "Listed at the Cameron Colliery"
+                       "Listed at the Cameron Colliery. The state accident register (Roll 3588, PA Digital Archives) lists him as \"Marco Secoda\"."
                    ],
                    [
                        "1918-07-29",
@@ -24200,7 +24570,37 @@
                        "locust-spring-colliery",
                        "Fall of roof",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) lists him as \"Joe Bartosavich\" and dates his death Aug. 27, 1918."
+                   ],
+                   [
+                       "1918-07-29",
+                       "William Cresskitz?",
+                       "39",
+                       "miner",
+                       "sayre-colliery",
+                       "Electrocuted",
+                       "RA",
+                       "Married; 7 children. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-08-01",
+                       "John Malefski?",
+                       "41",
+                       "miner",
+                       "kehley-run-colliery",
+                       "Fall of rock at pillar",
+                       "RA",
+                       "Married; 5 children. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-08-07",
+                       "Joe Machones",
+                       "36",
+                       "miner",
+                       "ellangowan-colliery",
+                       "Hit by piece of coal",
+                       "RA",
+                       "Married; 1 child"
                    ],
                    [
                        "1918-08-09",
@@ -24211,6 +24611,16 @@
                        "Crushed between a car and the gangway rib",
                        "N",
                        "Married"
+                   ],
+                   [
+                       "1918-08-19",
+                       "Leon Azaravage?",
+                       "45",
+                       "miner",
+                       "knickerbocker-colliery",
+                       "Fall of coal on gangway",
+                       "RA",
+                       "Married; 7 children. Name partly illegible in the register"
                    ],
                    [
                        "1918-08-27",
@@ -24233,6 +24643,76 @@
                        ""
                    ],
                    [
+                       "1918-08-29",
+                       "Morris Sayers?",
+                       "64",
+                       "miner",
+                       "indian-ridge-colliery",
+                       "Fall of rock on gangway",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-08-31",
+                       "John Krollick",
+                       "35",
+                       "miner",
+                       "lawrence-colliery",
+                       "Fall of rock at pillar",
+                       "RA",
+                       "Married; 6 children"
+                   ],
+                   [
+                       "1918-09-02",
+                       "Peter Namertovich?",
+                       "27",
+                       "miner",
+                       "mahanoy-city-colliery",
+                       "Explosion of gas at face",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-09-03",
+                       "John Sansheck?",
+                       "56",
+                       "watchman",
+                       "greenough-colliery",
+                       "By machinery",
+                       "RA",
+                       "Married; 1 child. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-09-04",
+                       "Michael Noon",
+                       "17",
+                       "laborer",
+                       "bast-colliery",
+                       "Struck by chain hoist",
+                       "RA",
+                       "Single"
+                   ],
+                   [
+                       "1918-09-06",
+                       "Carl Montee?",
+                       "30",
+                       "engineer",
+                       "shenandoah-city-colliery",
+                       "Fall of timber on gangway",
+                       "RA",
+                       "Married; 4 children. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-09-09",
+                       "John Maitus?",
+                       "34",
+                       "starter",
+                       "maple-hill-colliery",
+                       "Rush of coal in chute",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
                        "1918-09-16",
                        "Andrew Wier",
                        "14",
@@ -24240,7 +24720,7 @@
                        "pennsylvania-colliery",
                        "Caught on the jig shaft in the breaker",
                        "N",
-                       ""
+                       "The state accident register (Roll 3588, PA Digital Archives) lists him as \"Andrew Weir\" and dates his death Aug. 16, 1918."
                    ],
                    [
                        "1918-09-17",
@@ -24250,7 +24730,7 @@
                        "locust-spring-colliery",
                        "Premature blast",
                        "N",
-                       "Widowed"
+                       "Widowed. The state accident register (Roll 3588, PA Digital Archives) lists him as \"August Fetterolf\", at the Locust Gap colliery."
                    ],
                    [
                        "1918-09-24",
@@ -24260,7 +24740,7 @@
                        "reliance-colliery",
                        "Burned by an explosion of gas",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) lists him as \"Joseph Corbet\" and dates his death Aug. 24, 1918."
                    ],
                    [
                        "1918-09-24",
@@ -24280,7 +24760,27 @@
                        "scott-colliery",
                        "Fall of slate off a pillar",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) lists him as \"Benjamin Gessick\"."
+                   ],
+                   [
+                       "1918-09-27",
+                       "Frank Maus?",
+                       "44",
+                       "timberman",
+                       "glen-burn-colliery",
+                       "Struck by timber",
+                       "RA",
+                       "Married. Name partly illegible in the register; Listed at the Cameron Colliery"
+                   ],
+                   [
+                       "1918-10-05",
+                       "Ray Camp",
+                       "28",
+                       "engineer",
+                       "richards-colliery",
+                       "Scalded by steam",
+                       "RA",
+                       "Married; 1 child"
                    ],
                    [
                        "1918-10-10",
@@ -24300,7 +24800,17 @@
                        "luke-fidler-colliery",
                        "Caught at his door by a trip of cars",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) calls him a door tender."
+                   ],
+                   [
+                       "1918-10-11",
+                       "Angelo Mottes?",
+                       "30",
+                       "miner",
+                       "mahanoy-city-colliery",
+                       "Fall of coal on gangway",
+                       "RA",
+                       "Married. Name partly illegible in the register"
                    ],
                    [
                        "1918-10-12",
@@ -24310,7 +24820,47 @@
                        "sayre-colliery",
                        "Struck by cars pushed by an electric locomotive",
                        "N",
-                       "Married"
+                       "Married. The state accident register (Roll 3588, PA Digital Archives) dates his death Oct. 12 or 17, 1918 (hard to read)."
+                   ],
+                   [
+                       "1918-10-19",
+                       "Thomas Cummings",
+                       "47",
+                       "laborer",
+                       "turkey-run-colliery",
+                       "Caught between car and prop",
+                       "RA",
+                       "Single"
+                   ],
+                   [
+                       "1918-10-21",
+                       "Kene Brozozucky?",
+                       "17",
+                       "laborer",
+                       "kehley-run-colliery",
+                       "Killed in scraper line",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-10-30",
+                       "Louis Metz",
+                       "44",
+                       "bottom man",
+                       "bast-colliery",
+                       "Fell into shaft",
+                       "RA",
+                       "Married; 1 child"
+                   ],
+                   [
+                       "1918-10-31",
+                       "George Gillisa?",
+                       "17",
+                       "loader",
+                       "suffolk-colliery",
+                       "By cars on gangway",
+                       "RA",
+                       "Single. Name partly illegible in the register"
                    ],
                    [
                        "1918-11-05",
@@ -24333,6 +24883,46 @@
                        "Married"
                    ],
                    [
+                       "1918-12-03",
+                       "Bernard Gerrity?",
+                       "20",
+                       "laborer",
+                       "bast-colliery",
+                       "By cars on trestle",
+                       "RA",
+                       "Single. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-12-03",
+                       "Clyde Llewellyn",
+                       "19",
+                       "laborer",
+                       "bast-colliery",
+                       "By cars on trestle",
+                       "RA",
+                       "Single"
+                   ],
+                   [
+                       "1918-12-05",
+                       "Edward McClafferty",
+                       "24",
+                       "laborer",
+                       "north-mahanoy-colliery",
+                       "By cars on slope",
+                       "RA",
+                       "Married; 2 children"
+                   ],
+                   [
+                       "1918-12-07",
+                       "Robert Belfonti",
+                       "18",
+                       "coupler",
+                       "richards-colliery",
+                       "By cars",
+                       "RA",
+                       "Single"
+                   ],
+                   [
                        "1918-12-10",
                        "Joseph Patiskie",
                        "46",
@@ -24340,7 +24930,7 @@
                        "sterling-colliery",
                        "Fall of coal",
                        "N",
-                       ""
+                       "The state accident register (Roll 3588, PA Digital Archives) gives his age as 45."
                    ],
                    [
                        "1918-12-11",
@@ -24351,6 +24941,26 @@
                        "Smothered by gas while checking a breast",
                        "N",
                        ""
+                   ],
+                   [
+                       "1918-12-21",
+                       "William Drenlofski?",
+                       "33",
+                       "miner",
+                       "ellangowan-colliery",
+                       "Fall of coal at chute",
+                       "RA",
+                       "Married. Name partly illegible in the register"
+                   ],
+                   [
+                       "1918-12-30",
+                       "Mike Jucofsky?",
+                       "",
+                       "miner",
+                       "weston-colliery",
+                       "Fall of coal at face",
+                       "RA",
+                       "Married. Name partly illegible in the register"
                    ],
                    [
                        "1919-01-03",
@@ -28591,6 +29201,16 @@
                        "Run over by trip of cars, gangway",
                        "RA",
                        "Married"
+                   ],
+                   [
+                       "1923-09-21",
+                       "Stanley Zelinskie",
+                       "30",
+                       "miner",
+                       "locust-spring-colliery",
+                       "Rush of coal in chute, using pick at face of chute",
+                       "RA",
+                       "Married; 1 child. Reported missing on Sept. 21, 1923; his body was found in the Locust Spring Colliery on Mar. 11, 1924. The register enters him on its 1921 page (Reid district), with that note"
                    ],
                    [
                        "1923-09-28",

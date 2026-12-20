@@ -15,7 +15,11 @@ Detailed notes from each agent are in `research_notes/PA Digital Archives sweep/
 
 ## 1. Memorial: 1919-1923 accident register
 
-**Done (2026-12-19):** every fatal page was re-read in full, both halves. That added 402 names to `data/memorial.json` (1919: 103, 1920: 79, 1921: 92, 1922: 41, 1923: 87) under the new source key `RA`, and applied 40 corrections to existing rows. The newspaper spelling of each name is kept; the register's date, age, colliery and job (where blank) are used, and the register's spelling goes in the note. The per-year working files are `research_notes/PA Digital Archives sweep/memorial-19xx.json`, which also list the skipped entries. 46 names are marked "Name partly illegible in the register". Held back: Zelinskie (Locust Spring), whose entry is dated 1921 but whose register note says he went missing in 1923, and Peter Ewasko (1923), whom the register calls "Not a mine accident".
+**Done (2026-12-19):** every fatal page was re-read in full, both halves. That added 402 names to `data/memorial.json` (1919: 103, 1920: 79, 1921: 92, 1922: 41, 1923: 87) under the new source key `RA`, and applied 40 corrections to existing rows. The newspaper spelling of each name is kept; the register's date, age, colliery and job (where blank) are used, and the register's spelling goes in the note. The per-year working files are `research_notes/PA Digital Archives sweep/memorial-19xx.json`, which also list the skipped entries. 46 names are marked "Name partly illegible in the register". Peter Ewasko (1923) is left out because the register calls his death "Not a mine accident".
+
+**1918 (added the same day):** the 1918 fatal pages are at the start of the roll, not before image 119: Fenton image 10, Lamb 14, Reid 19, Evans 25, Friel 29. They added 61 names. The 37 people the memorial already had for 1918 come from the inspector's printed report, so their dates and details are kept, and 23 of them get a note where the register differs (a date, an age, a spelling, or Dugan's colliery, which the register gives as "Sioux No. 3"). Thomas Blass (Morea, 1918-04-15) is not on Fenton's fatal list; he may be in a district on Roll 3587. Image 15 (IIIF 800848) will not load.
+
+**Zelinskie:** his row is written at the foot of the 1921 Reid page, after December entries, with "See note" in place of a check mark. The only years in it are in the note: missing Sept. 21, 1923, body found in the Locust Spring Colliery Mar. 11, 1924. He is neither on the 1923 Reid page (image 482) nor on the 1924 Reid page (Roll 3589, image 43). He is entered under 1923-09-21. Roll 3589 (1924-1929) is https://oa-psa.libnova.com/view/536687, image N = IIIF 801953+(N-1).
 
 **Source:** Pennsylvania State Archives, RG-45 Department of Mines and Mineral Industries, Series 14, Registers of Mine Accidents for the Anthracite Districts, Roll 3588 "1918 (Continued)-1924", https://oa-psa.libnova.com/view/535569.
 
@@ -60,7 +64,7 @@ What is genuinely new. I checked against each colliery's full history text, not 
 - **Reliance:** "Mt. Carmel L. M. C. Co." is both operator and land owner in 1870. The project has Baumgardner from 1867, and the Locust Mountain Coal Co. as the inspector's 1871 operator. These need reconciling.
 - **Hazel Dell:** C. F. Norton & Co. was operator by 1870. The project says "Gorrell & Norton (by 1873)".
 - **Bancroft/Pioneer:** Ellringham & Patterson, with its tonnage counted in the Tunnel colliery's.
-- **Possible earlier names, to settle by finding the dots on the map:** "Thomas" may be Kehley Run (Thomas Coal Co. is already the project's operator there). "Miller & Maize" may be Stanton. "Girardville" with "Mt. Michael" ("now Agard & Moodie") may be Hammond.
+- **Earlier names, settled by finding the dots on the map (added to the entries):** "Thomas" (No. 39) is Kehley Run; "Miller & Maize" (No. 38) is Stanton; "Girardville" (No. 44, J. J. Conner & Son, "now Agard & Moodie") is the forerunner of Hammond, with an adjoining "Mc Michael" (No. 45); "Shenandoah" (No. 22, Knickerbocker Coal Co., 32,535 tons) is Knickerbocker. Preston Nos. 1-4 shipped 91,060 tons together. Boston Run's figure is 67,580. Bear Valley's is 41,19x, last digit probably 6, so it is left out. In all, 54 entries now carry the map's 1870 facts.
 - **Not new (the history text already has them):** Buck Ridge's May, Patterson; Luke Fidler's Burnside Coal Co.; Turkey Run's Haas (the project already cites Munsell: opened by Haas, Brennizer and Johnson); Big Mountain's Langdon.
 - **Collieries on the map sheet that are not in the project:** Eagle No. 2, A. S. Wolf, Coal Ridge No. 2, Lady Franklin, Ben Franklin, Green Ridge, Caledonia, Daniel Webster, Lambert, Royal Oak, Clinton, Franklin, Merriam, Hannum and others.
 
@@ -107,7 +111,7 @@ What is genuinely new. I checked against each colliery's full history text, not 
 
 ## 4. Other leads, not yet read
 
-- **RG-43 Coal Industry Environmental Studies, about 1943-64** (Roll 7751, https://oa-psa.libnova.com/view/2181915). Plant information cards from the Department of Health for Northumberland and Schuylkill breakers, with employee counts, owners and inspection dates. A breaker-name index is at the end of the roll. This could date late-era operators.
+- **RG-43 Coal Industry Environmental Studies, Roll 7751: read (2026-12-19).** The breaker cards (images 1404-1568, all inspected Oct.-Nov. 1964) and the Schuylkill and Northumberland dust surveys (1958-60) were read in full; see `research_notes/PA Digital Archives sweep/plant-cards.md`. Added to the map: St. Nicholas breaker work stopped by Nov. 1964; Glen Burn run by the Gap Anthracite Co. (Michael Farrell) in 1964, and about 560 men in 1959; Morea's 1964 breaker built around the older one; Maysville No. 1 and No. 2 head counts in 1959. The other counties' dust surveys (images 113-849) were not read.
 - **RG-30 State Police Troop C (Pottsville) reports, 1918-27** (e.g. /view/254139). Probably strike-duty accounts.
 - **RG-66 mine foreman certificate books, 1886-1968, and miners' certificate cards.**
 - **RG-14 Second Geological Survey working papers**, including the Ashburner notebooks.
