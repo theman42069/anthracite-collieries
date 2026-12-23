@@ -7,10 +7,10 @@
     "colliery": "glen-burn-colliery"
   },
   {
-    "question": "The Reliance Pit's expansion in 1958 destroyed which neighboring village?",
+    "question": "Which village next to Reliance Colliery was lost to strip mining in the 1960s?",
     "answer": "Alaska",
     "wrong": ["Ranshaw", "Atlas", "Kulpmont"],
-    "explain": "After Reliance's deep mines stopped in 1955, the Reading Anthracite Company strip-mined the site as the Reliance Pit, and its 1958 expansion destroyed the century-old village of Alaska.",
+    "explain": "A 1958 newspaper reported the village of Alaska falling to the coal industry. Its houses still stood in a June 1959 aerial photograph, but by October 1969 a strip pit covered the ground.",
     "colliery": "reliance-colliery"
   },
   {

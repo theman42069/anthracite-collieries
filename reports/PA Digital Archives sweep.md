@@ -117,6 +117,21 @@ What is genuinely new. I checked against each colliery's full history text, not 
 - **RG-14 Second Geological Survey working papers**, including the Ashburner notebooks.
 - Not on the site yet: the Reading Company and PRR records, aerial photographs, MG-281/218/219 photo collections, and the 1902 Strike Commission. PHMC says maps, photographs and negatives are being added over time, so a repeat sweep in a few months is worth doing.
 
+## Repeat check, 2026-12-20
+
+Ran 54 mining and town terms (colliery, breaker, coal mine, culm, slope, shaft, washery, mule, the coal companies, and every Western Middle town plus the other anthracite towns), with up to 600 results each: 2,582 items, 771 with a mining word in the title. Nothing new for the map's Western Middle field. The ~270 mining items not recorded above are all outside the map's area:
+
+- **Northern field (Scranton, Wilkes-Barre, Nanticoke, Pittston, Peckville):** about 40 breaker and mine cards, including Oxford, Bellevue, Mount Pleasant, Green Ridge, West End, Old Forge, Maltby, Hollenback No. 2, Prospect, Woodward, Truesdale, Nanticoke Nos. 5 and 7.
+- **Eastern Middle (Hazleton):** Hazleton Shaft, No. 40, Hazle Mines breaker.
+- **Southern field:** Pottsville (pay day, breaker boys, tunnel, mountain slope, setting props), Tamaqua (Breaker No. 5, dumping culm), New Philadelphia, Jim Thorpe, Lykens (Susquehanna Colliery shaft), Wiconisco (Short Mountain Slope), Williamstown (No. 2 Shaft).
+- **Records already listed as leads:** fatal accident reports 1938-1974, mine foreman and assistant foreman certificate books 1886-1923, miners' certificate cards.
+
+Shamokin's 13 town views not checked before (IIIF 1453936-1453981, 1459617) show no identifiable colliery; "South End" (1185767) has culm banks in the distance.
+
+**Added (2026-12-20):** the Locust Summit card (1186039) and the Locust Dale breaker card (1142622, on the Potts entry as "probably Potts") are on the map. The other 83 mining cards (Northern, Eastern Middle and Southern fields, plus Shamokin, Ashland, Shenandoah, Mahanoy City and Vulcan/Park Place scenes with no map colliery) are in the database only, through `anthracite-database/tools/extra_photos.json`, each linked to its town (GNIS place); the "Schuylkill County, Breaker" card has no town.
+
+**Image access:** `/iiif/manifest/<view id>` gives the image's IIIF v2 id; images are `/iiif/2/<id>/full/760,/0/default.jpg`.
+
 ## Searched, nothing new
 
 No hits that weren't already used, for any of these:

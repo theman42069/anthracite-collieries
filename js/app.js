@@ -1322,6 +1322,29 @@
     a.textContent = 'The records found so far name ' + n + (n === 1 ? ' person' : ' people') + ' who died here. See their names →';
   }
 
+  // Rail lines on the companion railroad map that served each colliery (data/rail-links.json,
+  // written by the railroad map's tools/export_rail_links.py). Loaded the first time a panel opens.
+  var railLinks = null;
+  var railLoading = false;
+
+  function showRailLinks() {
+    if (!railLinks) {
+      if (railLoading) return;
+      railLoading = true;
+      fetch('data/rail-links.json', { cache: 'no-cache' })
+        .then(function (r) { return r.json(); })
+        .catch(function () { return { collieries: {} }; })
+        .then(function (d) { railLinks = d; if (panelId) showRailLinks(); });
+      return;
+    }
+    var lines = (railLinks.collieries || {})[panelId] || [];
+    document.getElementById('panel-rail-wrap').hidden = !lines.length;
+    document.getElementById('panel-rail').innerHTML = lines.map(function (l) {
+      return '<li><a href="' + escapeHtml(railLinks.site + '#' + encodeURIComponent(l.id)) + '" target="_blank" rel="noopener">' +
+        escapeHtml(l.name) + '</a></li>';
+    }).join('');
+  }
+
   // ---------- Mining words (data/glossary.json) ----------
   // The first use of each glossary word in a history becomes a button that explains it.
 
@@ -1512,6 +1535,7 @@
 
     panelId = p.id;
     showMemorialLink();
+    showRailLinks();
     showAerials(item);
 
     var sources = listOf(p.sources);
