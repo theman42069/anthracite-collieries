@@ -1065,8 +1065,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.532,
-                                                              40.77865
+                                                              -76.5174,
+                                                              40.7807
                                                           ]
                                       },
                          "properties":  {
@@ -1089,8 +1089,13 @@
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Shamokin (Greenback Patch)",
                                             "photos":  [
+                                          {
+                                              "url": "photos/greenback-colliery-survey-map.webp",
+                                              "caption": "\"Greenback Colliery, P. \u0026 R. C. \u0026 I. Co. (Abandoned), Breaker torn down\" on the state\u0027s 1880s mine survey.",
+                                              "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                          },
                                                            {
-                                                               "url":  "photos/greenback-aerial-1959.webp",
+                                                               "url":  "photos/greenback-aerial-1959-site.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, June 8, 1959. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Pennsylvania Aerial Surveys, Inc.; frame northumberland_060859_aqo_2w_178. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_2w_178.jpg). Public domain (U.S. government work)."
                                                            }
@@ -1106,6 +1111,14 @@
                                             "photo_caption":  "",
                                             "photo_credit":  "",
                                             "sources":  [
+                                                            {
+                                                                "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                                                "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                                            },
+                                                            {
+                                                                "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet VI, October 1886 (Penn State University Libraries)",
+                                                                "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42990"
+                                                            },
                                                             {
                                                                 "title":  "United States Mine Rescue Association, Greenback/Buckridge Colliery Fire (1884), citing The New York Times, \"Eight Lives Lost at the Buckridge Colliery,\" August 22, 1884, and the 1884 Pennsylvania Mine Inspector\u0027s Annual Report",
                                                                 "url":  "https://usminedisasters.miningquiz.com/saxsewell/greenback.htm"
@@ -1132,7 +1145,7 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker. \"Breaker Ruins\" at the end of the railroad spur on BMSA_4966 and \"Ruins\" beside the same spur on BMSA_8190-002; the two maps disagree by about 100 m, so the pin is between them. Accuracy about 60 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.77831, -76.53128)."
+                                            "location_note":  "Pin is on the breaker drawn beside \"Greenback Colliery, P. \u0026 R. C. \u0026 I. Co. (Abandoned), Breaker torn down\" on the state\u0027s 1880s mine survey (IUPASG_10475 in the PA Mine Map Atlas; also Mine Sheet VI, October 1886). Accuracy about 50-75 m. Not field-verified. Moved Dec 2026 from 40.77865, -76.53200, about 1.2 km west: that pin marked unnamed \"Breaker Ruins\" on BMSA_4966 and BMSA_8190-002, and the 1886 survey shows the Buck Ridge breaker there."
                                         }
                      },
                      {
@@ -1719,6 +1732,9 @@
                                             "name":  "Sioux Colliery",
                                             "other_names":  [
                                                                 "Girard Colliery",
+                                                                "Ferndale Colliery",
+                                                                "Black Diamond Colliery",
+                                                                "Caledonia Colliery",
                                                                 "Sioux Mine"
                                                             ],
                                             "type":  "colliery",
@@ -1749,19 +1765,39 @@
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Pennsylvania Aerial Surveys, Inc.; frame northumberland_060859_aqo_2w_25. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_2w_25.jpg). Public domain (U.S. government work)."
                                                            }
                                                        ],
-                                            "operator":  "Unknown original operator (as \"Girard Colliery\"); Lehigh Valley Coal Company (took over and renamed it Sioux, date unknown); Black Diamond Mining Inc. (modern reclamation/strip operation, active as of 2009)",
-                                            "years_active":  "Opening date as Girard Colliery unknown; renamed Sioux Colliery under Lehigh Valley Coal Co. by 1901; deep mining ended c. 1930 (estimated). Already \"old\" (idle) by c. 1936-37, when the Stevens Coal Co. stripped it along with the adjoining Black Diamond Colliery for the new Cameron breaker. A \"Sioux Mine\" was still being worked/reclaimed as of 2009 (PA DEP records).",
-                                            "year_opened":  1901,
+                                            "operator":  "Schwenk \u0026 Co. and partners (as Caledonia and Black Diamond, 1870-1885); Llewellyn, Nagle \u0026 Co. (1888); Black Diamond Coal Co. and Phillips, Nagle \u0026 Co. (as Ferndale, from 1890); Girard Coal Co. (as Girard, from 1895); Lehigh Valley Coal Company (renamed it Sioux by 1901); Black Diamond Mining Inc. (modern reclamation/strip operation, active as of 2009)",
+                                            "years_active":  "Opened 1870 as the Caledonia; later the Black Diamond, the Ferndale (1890) and the Girard (1895); renamed Sioux Colliery under Lehigh Valley Coal Co. by 1901; deep mining ended c. 1930 (estimated). Already \"old\" (idle) by c. 1936-37, when the Stevens Coal Co. stripped the old Black Diamond and Sioux ground for the new Cameron breaker. A \"Sioux Mine\" was still being worked/reclaimed as of 2009 (PA DEP records).",
+                                            "year_opened":  1870,
                                             "year_closed":  1930,
                                             "closed_estimated":  true,
                                             "closed_estimate_note":  "Estimated c. 1930 for the end of deep mining. The Lehigh Valley Coal Company closed its deep mining operations across the Western Middle Field around 1930, as Depression-era coal prices fell (the same shutdown ended deep mining at its Sayre Colliery). Sioux was a Lehigh Valley colliery and is described as \"old\" and idle by the mid-1930s stripping. No record names Sioux\u0027s own closing date. Later strip and reclamation work is not counted here.",
                                             "status":  "Deep mine idle by the mid-1930s; portions strip-mined c. 1936-37 by the Stevens Coal Co. (coal prepared at the new Cameron breaker and the Trout Run washery); reworked again in modern times as a surface/reclamation operation",
-                                            "history":  "Originally operated as the Girard Colliery, working the No. 8 and No. 9 veins on the Saylor Estate tract near Atlas/Mount Carmel. By 1901 the Lehigh Valley Coal Company had taken over the property and renamed it the Sioux Colliery; contemporary 1901 newspaper coverage describes Lehigh Valley making extensive improvements after taking hold of it — new monkey rollers, a steam line, and a water line installed in one report, and a new hoisting rope placed in the South slope in another, which also states plainly that \"the Sioux\" colliery \"is what was formerly the Girard colliery.\" From 1906 coal from the Sioux No. 1 and No. 3 mines was hauled overland by two locomotives to the Lehigh Valley\u0027s new Sayre breaker, and in 1913 a power line from Sayre brought electricity for haulage at the No. 3 slope. Tunnels were driven between the Holmes, Mammoth, Seven Foot and Buck Mountain veins through 1918, the year a fire broke out in Sioux No. 1 and an open cut was started at the No. 9 slope to cut it off. By the mid-1930s Sioux was idle (\"old\"): a Shamokin News-Dispatch article, \"Huge Stripping To Start Monday,\" describes the Stevens Coal Company clearing culm banks near Exchange (coal prepared at the Trout Run Washery in Tharptown) ahead of large-scale stripping meant to reopen portions of the old Black Diamond and Sioux Collieries, with coal to be prepared at the new Cameron breaker and the Trout Run operation; Superintendent George Jones expected a peak workforce of 800. Since Glen Burn/Cameron\u0027s \"new\" breaker is independently dated to 1937 (built by the Stevens Coal Co. lessee), this stripping article is most likely from 1936 or 1937, though the clipping itself carries no date. No source found yet gives an exact opening date (as Girard) or a final closing date. A \"Sioux Mine\" operated by Black Diamond Mining Inc. (PA DEP permit 49990201) appears in 2009 Northumberland County anthracite refuse records — 124.8 surface acres, 55,058 tons produced that year, 4 employees — and its operator name closely echoes the 1930s-era \"Black Diamond Colliery\" worked alongside Sioux, suggesting continuity of the ground being reworked into the 21st century, though this isn\u0027t confirmed.",
-                                            "confidence":  "Medium. The Girard-to-Sioux renaming and Lehigh Valley operation (1901), and the mid-1930s stripping tied to the Cameron breaker, are directly stated in primary newspaper clippings — good contemporary evidence, though no corroborating published source (Wikipedia, Lykens Valley, coalcampusa, USGS) was found, so this colliery appears to be undocumented outside what Tom has found directly. Opening (as Girard) and final closing dates still not established; the 1936-37 date for the stripping article is inferred, not stated outright. Coordinates supplied by Tom; the identically-named \"Girard Colliery\" findable online is a different, unrelated site near Girardville in Schuylkill County and should not be confused with this one.",
+                                            "history":  "The Sioux is the last of five names for one colliery on Henry Saylor\u0027s land near Atlas and Mount Carmel. Schwenk \u0026 Company started it in 1870 as the Caledonia and soon renamed it the Black Diamond. Its breaker burned in March 1873 and was rebuilt that year. The lease of Schwenk, Robertson \u0026 Company ran out in December 1885 and the colliery stood idle for a time. Llewellyn, Nagle \u0026 Company leased it in 1888 and built a new breaker, and it mined 54,224 tons with 296 workers in 1889. In January 1890 Major E. J. Phillips bought control and the mine became the Ferndale. The 1895 state report names the \"Girard colliery, formerly Ferndale,\" with the old breaker torn down and a new one put up. In 1897 the Girard mined 82,367 tons with 340 workers from the No. 8 and No. 9 veins. By 1901 the Lehigh Valley Coal Company had taken over the property and renamed it the Sioux Colliery; contemporary 1901 newspaper coverage describes Lehigh Valley making extensive improvements after taking hold of it — new monkey rollers, a steam line, and a water line installed in one report, and a new hoisting rope placed in the South slope in another, which also states plainly that \"the Sioux\" colliery \"is what was formerly the Girard colliery.\" From 1906 coal from the Sioux No. 1 and No. 3 mines was hauled overland by two locomotives to the Lehigh Valley\u0027s new Sayre breaker, and in 1913 a power line from Sayre brought electricity for haulage at the No. 3 slope. Tunnels were driven between the Holmes, Mammoth, Seven Foot and Buck Mountain veins through 1918, the year a fire broke out in Sioux No. 1 and an open cut was started at the No. 9 slope to cut it off. By the mid-1930s Sioux was idle (\"old\"): a Shamokin News-Dispatch article, \"Huge Stripping To Start Monday,\" describes the Stevens Coal Company clearing culm banks near Exchange (coal prepared at the Trout Run Washery in Tharptown) ahead of large-scale stripping meant to reopen portions of the old Black Diamond and Sioux Collieries, with coal to be prepared at the new Cameron breaker and the Trout Run operation; Superintendent George Jones expected a peak workforce of 800. Since Glen Burn/Cameron\u0027s \"new\" breaker is independently dated to 1937 (built by the Stevens Coal Co. lessee), this stripping article is most likely from 1936 or 1937, though the clipping itself carries no date. No source found yet gives a final closing date. A \"Sioux Mine\" operated by Black Diamond Mining Inc. (PA DEP permit 49990201) appears in 2009 Northumberland County anthracite refuse records — 124.8 surface acres, 55,058 tons produced that year, 4 employees — and its operator name closely echoes the colliery\u0027s old Black Diamond name, suggesting continuity of the ground being reworked into the 21st century, though this isn\u0027t confirmed.",
+                                            "confidence":  "Medium. The Girard-to-Sioux renaming and Lehigh Valley operation (1901), and the mid-1930s stripping tied to the Cameron breaker, are directly stated in primary newspaper clippings — good contemporary evidence, though no corroborating published source (Wikipedia, Lykens Valley, coalcampusa, USGS) was found for the Sioux years. The 1870 opening and the earlier names come from Bell\u0027s 1891 county history and the state mine reports, added Dec 2026; the state\u0027s 1886 survey puts the Black Diamond breaker within about 75 m of the Sioux No. 1 slope. The final closing date is still not established; the 1936-37 date for the stripping article is inferred, not stated outright. Coordinates supplied by Tom; the identically-named \"Girard Colliery\" findable online is a different, unrelated site near Girardville in Schuylkill County and should not be confused with this one.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
                                             "sources":  [
+                                                            {
+                                                                "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 382, 384, 386 and 387 (Caledonia, Black Diamond and Ferndale)",
+                                                                "url": "https://archive.org/details/historyofnorthum00bell"
+                                                            },
+                                                            {
+                                                                "title": "Reports of the Inspectors of Mines of Pennsylvania, 1889 (Black Diamond, last listing)",
+                                                                "url": "https://archive.org/details/reportsofinspect1889penn/page/n250/mode/1up"
+                                                            },
+                                                            {
+                                                                "title": "Reports of the Inspectors of Mines of Pennsylvania, 1895 (\"Girard colliery, formerly Ferndale\", p. 225)",
+                                                                "url": "https://archive.org/details/reportsofinspect1895penn/page/n362/mode/1up"
+                                                            },
+                                                            {
+                                                                "title": "Report of the Bureau of Mines of Pennsylvania, 1897 (Girard Coal Co., pp. 196-198)",
+                                                                "url": "https://archive.org/details/reportofbureauof1897penn/page/n381/mode/1up"
+                                                            },
+                                                            {
+                                                                "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet V, July 1886 (Penn State University Libraries)",
+                                                                "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42989"
+                                                            },
                                                             "Historic mine map, label: \"Sioux Mine (Girard Mine Nos. 8 \u0026 9 Veins)\", Saylor Estate tract — supplied by Tom",
                                                             "Newspaper clipping, \"Improvements at the Sioux Colliery,\" 1901 — supplied by Tom",
                                                             "Newspaper clipping, \"A New Rope,\" 1901 — \"...the Sioux colliery. The Sioux...is what was formerly the Girard colliery.\" — supplied by Tom",
@@ -1779,9 +1815,7 @@
                                                                 "url":  "https://archive.org/details/reportofdepartme191801penn"
                                                             }
                                                         ],
-                                            "location_note":  "NO BREAKER: from 1906 Sioux coal was hauled to the Sayre breaker. Pin is on the \"Sioux No. 1 Slope\" on the Lehigh Valley \"Surface Map, Sioux \u0026 Sayre Collieries\" (BMSA_3037). Accuracy about 30-50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.80096, -76.43554).",
-                                            "opened_estimated":  true,
-                                            "opened_estimate_note":  "The year the Lehigh Valley Coal Co. took the old Girard Colliery over and renamed it Sioux; the Girard Colliery itself is older, but its opening date was not found."
+                                            "location_note":  "NO BREAKER: from 1906 Sioux coal was hauled to the Sayre breaker. Pin is on the \"Sioux No. 1 Slope\" on the Lehigh Valley \"Surface Map, Sioux \u0026 Sayre Collieries\" (BMSA_3037). Accuracy about 30-50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.80096, -76.43554). The older Black Diamond breaker stood about 60 m away on the state\u0027s July 1886 survey."
                                         }
                      },
                      {
@@ -8515,13 +8549,23 @@
                              "year_closed": 1873,
                              "closed_estimated": true,
                              "closed_estimate_note": "Estimated. The state mine inspectors still listed a Locust Summit colliery in their 1870 and 1872 tables. Its breaker burned in March 1871. No record found here gives the date work stopped.",
-                             "status": "Abandoned; the drift mouths are not marked on any surviving mine map, and the ground was later strip-mined",
+                             "status": "Abandoned; the drift mouths are marked on the state\u0027s 1886 survey, and the ground was later strip-mined",
                              "history": "One of the early collieries at Locust Gap, on the land of the Locust Mountain Summit Improvement Company west of Locust Creek, which gave it the name Locust Summit. Bell's county history records that in 1855 a breaker was built at the Locust Summit colliery and leased to Anthony, Lloyd & Rosser. In 1857, as Anthony & Lloyd's Locust Summit, it shipped 3,513 tons. It worked the Mammoth vein by drifts on the north dip, driven west from the creek: an upper drift about 3,800 feet long and a lower drift about 3,600 feet long at railroad level, with the colliery high above the railroad, opposite the old Locust Gap colliery. Its output over its life is put at about 400,000 tons. On March 31, 1871, incendiaries set fire to the Locust Summit breaker, which stood a short distance west of the Locust Gap breaker, and the fire spread and destroyed the Locust Gap breaker too. It was later remembered as the Old Diamond or Old Black Diamond colliery. The 1930s Locust Summit Central Breaker is a different operation that reused the name.",
                              "photo_url": "",
                              "photo_caption": "",
                              "photo_credit": "",
-                             "photos": [],
+                             "photos": [
+                                          {
+                                              "url": "photos/old-diamond-colliery-survey-map.webp",
+                                              "caption": "\"Black Diamond Colliery\" and its three drift mouths west of Locust Creek on the state mine survey of July 1886.",
+                                              "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (BMSA_4614-001), via PASDA. Public domain by age."
+                                          }
+                                      ],
                              "sources": [
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet V, July 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42989"
+                                 },
                                  {
                                      "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), \"Development of the Shamokin Coal Field\", pp. 374 (1855 breaker and lease), 383 (1871 fire) and 389 (1857 shipments)",
                                      "url": "https://archive.org/details/historyofnorthum00bell"
@@ -8539,8 +8583,8 @@
                                      "url": "https://www.minemaps.psu.edu/"
                                  }
                              ],
-                             "location_note": "Estimated, not mapped. No Atlas sheet names this colliery or marks its drifts. The pin is where the Mammoth vein outcrop (crop line No. 8 on BMSA_6496-022_A) leaves the creek valley on the west bank and runs southwest on the north dip, which matches the description of drifts driven west on the North Dip Mammoth. The land there was the Locust Mountain Summit Improvement Co. tract (BMSA_1741-001, BMSA_6479-003, BMSA_2973). A \"No. 10 Plane\" is drawn just west of the creek on IAL_JM-0107, which may have served it. Accuracy about 150 m; the two drift mouths may be up to about 100 m apart. Not field-verified. See research_notes/Old Diamond Colliery map search.md.",
-                             "confidence": "Medium-low for location (placed from the vein outcrop and land ownership, not a labeled opening). The opening year and the 1857 and 1871 events are from Bell (1891). The drift lengths and the 400,000-ton total came from earlier research whose source was not recorded; they still need a citation."
+                             "location_note": "Pin is beside the lowest of three drift mouths at \"Old Black Diamond Colliery\" on the state\u0027s July 1886 survey, west of Locust Creek (Mine Sheet V; the joined copy, BMSA_4614-001, prints \"Black Diamond Colliery\"). The three drifts, at elevations 1,088, 1,163 and 1,241 feet, climb the hillside to the south-southwest over about 190 m. The pin was first placed in 2026 from the Mammoth vein outcrop and land ownership, before the labeled survey was found; the labeled drift is 25 to 70 m from it, depending on how the sheet is fitted. Accuracy about 70 m. Not field-verified.",
+                             "confidence": "Good for location: the colliery is labeled, with its drift mouths, on the state\u0027s 1886 survey. The opening year and the 1857 and 1871 events are from Bell (1891). The drift lengths and the 400,000-ton total came from earlier research whose source was not recorded; they still need a citation."
                          },
                          "geometry": {
                              "type": "Point",
@@ -8725,6 +8769,1932 @@
                              "coordinates": [
                                  -76.4563,
                                  40.78353
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "molesevich-atlas-breaker",
+                             "name": "Molesevich Atlas Breaker",
+                             "type": "breaker",
+                             "operators": [
+                                 "D. Molesevich \u0026 Sons Construction Co."
+                             ],
+                             "status_tags": [
+                                 "structures standing"
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Atlas, Mount Carmel Township",
+                             "operator": "D. Molesevich \u0026 Sons Construction Co., Inc.",
+                             "year_opened": null,
+                             "year_closed": null,
+                             "status": "Standing in the 2024 aerial. The state listed its preparation plant permit as active in October 2026; whether it is running day to day has not been checked.",
+                             "history": "A present-day coal preparation plant at the south edge of Atlas, in a coal yard with a settling pond beside the plant. D. Molesevich \u0026 Sons Construction Co. of Mount Carmel holds the state permit (No. 49851602), which also lists Savitski Bros. Coal Co. The Molesevich company also owns Atlas Anthracite Coal Co., which The News-Item reported in 2023 had been selling coal in Atlas since 2006. State mine reports mention a Savitski breaker in 1969; whether it was this plant has not been established.",
+                             "photos": [
+                                 {
+                                     "url": "photos/molesevich-atlas-breaker-aerial.webp",
+                                     "caption": "The breaker (light roof, center, with a long conveyor) and its settling pond in 2021. The building was still standing in the 2024 aerial.",
+                                     "credit": "Pennsylvania state aerial imagery (PEMA), 2021, via PASDA."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "The News-Item (Shamokin), \"Atlas Anthracite: Providing residential and commercial coal sales\", April 25, 2023",
+                                     "url": "https://www.newsitem.com/news/business/br-atlas-anthracite-providing-residential-and-commercial-coal-sales/article_e08998ba-f2ec-5754-bff8-5fda60c89769.html"
+                                 },
+                                 {
+                                     "title": "Pennsylvania annual report on anthracite, 1969 (coal prepared at the Savitski breaker)",
+                                     "url": "https://www.northernfield.info/Documents/doc01/1969.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Active Anthracite Coal Mining Permits, August 2025",
+                                     "url": "https://files.dep.state.pa.us/mining/BureauOfMiningPrograms/BMPPortalFiles/Annual_Reports/AnthraciteAnnualReports/2025/2025AnthraciteOperatorsAddressInformation.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Coal Mining Operations map layer, October 2026 (via PASDA)",
+                                     "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer/6"
+                                 },
+                                 {
+                                     "title": "USDA NAIP aerial imagery, 2024 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/NAIP2024/MapServer"
+                                 },
+                                 {
+                                     "title": "Pennsylvania state aerial imagery (PEMA), 2021 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PEMAImagery2021/MapServer"
+                                 }
+                             ],
+                             "location_note": "Read off the 2024 aerial, on the main plant building inside the yard at the state\u0027s permit point. Accuracy about 15 m. Not field-verified.",
+                             "confidence": "High that the building stood in 2024 and for the location. No record of when it was built has been found."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.4246,
+                                 40.7984
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "split-vein-breaker",
+                             "name": "Split Vein Breaker",
+                             "other_names": [
+                                 "Paxinos Breaker (probably)"
+                             ],
+                             "type": "breaker",
+                             "operators": [
+                                 "Split Vein Coal Co.",
+                                 "PAC 23 Mining Co."
+                             ],
+                             "status_tags": [
+                                 "structures standing"
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Weigh Scales, Ralpho Township",
+                             "operator": "Split Vein Coal Co., Inc.; Mid Valley Coal Sales, Inc.; PAC 23 Mining Co., Inc.",
+                             "year_opened": null,
+                             "year_closed": null,
+                             "status": "Standing but idle: the buildings are up in the 2024 aerial, and the state listed the permit as \"approved cessation\" in October 2026.",
+                             "history": "A coal preparation plant on Route 61 beside Shamokin Creek. State mine reports of the 1960s list a Split Vein Breaker in this district, and list Split Vein among the plants at Weigh Scales; whether any of the present buildings date from then is not known. A federal court record says Split Vein Coal Co. ran two plants, the Henry Clay and Paxinos breakers, to process coal refuse, and that refuse from the Excelsior bank was run through its breaker in the years after a 1991 permit. The state permit (No. 49851603) passed from Mid Valley Coal Sales to PAC 23 Mining Co. in 2014.",
+                             "photos": [
+                                 {
+                                     "url": "photos/split-vein-breaker-aerial.webp",
+                                     "caption": "The Split Vein plant between Shamokin Creek (left) and Route 61 (right) in 2021. The buildings were still standing in the 2024 aerial.",
+                                     "credit": "Pennsylvania state aerial imagery (PEMA), 2021, via PASDA."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Gilberton Coal Co. v. Split Vein Coal Co., No. 4:10-CV-01947 (M.D. Pa., April 29, 2011)",
+                                     "url": "https://www.govinfo.gov/content/pkg/USCOURTS-pamd-4_10-cv-01947/pdf/USCOURTS-pamd-4_10-cv-01947-0.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania annual report on anthracite, 1969 (plants at Weigh Scales)",
+                                     "url": "https://www.northernfield.info/Documents/doc01/1969.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Active Anthracite Coal Mining Permits, August 2025",
+                                     "url": "https://files.dep.state.pa.us/mining/BureauOfMiningPrograms/BMPPortalFiles/Annual_Reports/AnthraciteAnnualReports/2025/2025AnthraciteOperatorsAddressInformation.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Coal Mining Operations map layer, October 2026 (via PASDA)",
+                                     "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer/6"
+                                 },
+                                 {
+                                     "title": "USDA NAIP aerial imagery, 2024 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/NAIP2024/MapServer"
+                                 },
+                                 {
+                                     "title": "Pennsylvania state aerial imagery (PEMA), 2021 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PEMAImagery2021/MapServer"
+                                 }
+                             ],
+                             "location_note": "Read off the 2024 aerial, on the main plant building inside the yard at the state\u0027s permit point. Accuracy about 15 m. Not field-verified.",
+                             "confidence": "High that the building stood in 2024 and for the location. That the court record\u0027s \"Paxinos\" breaker is this plant is likely, since the company\u0027s address was Paxinos, but not stated. No record of when it was built has been found."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.58414,
+                                 40.81793
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "black-creek-breaker",
+                             "name": "Black Creek Breaker",
+                             "type": "breaker",
+                             "operators": [
+                                 "Black Creek Breaker Co."
+                             ],
+                             "status_tags": [
+                                 "structures standing"
+                             ],
+                             "county": "Northumberland County",
+                             "nearest_town": "West Cameron Township",
+                             "operator": "Black Creek Breaker Co.",
+                             "year_opened": null,
+                             "year_closed": null,
+                             "status": "Standing in the 2024 aerial. The state listed its preparation plant permit as active in October 2026; whether it is running day to day has not been checked.",
+                             "history": "A small present-day coal preparation plant off Lower Road in West Cameron Township, south of the coal basin itself. The state permit (No. 49931601) is held by the Black Creek Breaker Co., and the federal mine safety agency lists the plant as an anthracite facility, mine ID 3608423.",
+                             "photos": [
+                                 {
+                                     "url": "photos/black-creek-breaker-aerial.webp",
+                                     "caption": "The breaker (white roof, center) and its coal yard in 2021. The building was still standing in the 2024 aerial.",
+                                     "credit": "Pennsylvania state aerial imagery (PEMA), 2021, via PASDA."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "U.S. Mine Safety and Health Administration, Black Creek Breaker (mine ID 3608423)",
+                                     "url": "https://www.msha.gov/data-reports/statistics/mines/pa/black-creek-breaker"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Active Anthracite Coal Mining Permits, August 2025",
+                                     "url": "https://files.dep.state.pa.us/mining/BureauOfMiningPrograms/BMPPortalFiles/Annual_Reports/AnthraciteAnnualReports/2025/2025AnthraciteOperatorsAddressInformation.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Coal Mining Operations map layer, October 2026 (via PASDA)",
+                                     "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer/6"
+                                 },
+                                 {
+                                     "title": "USDA NAIP aerial imagery, 2024 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/NAIP2024/MapServer"
+                                 },
+                                 {
+                                     "title": "Pennsylvania state aerial imagery (PEMA), 2021 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PEMAImagery2021/MapServer"
+                                 }
+                             ],
+                             "location_note": "Read off the 2024 aerial, on the main plant building inside the yard at the state\u0027s permit point. Accuracy about 15 m. Not field-verified.",
+                             "confidence": "High that the building stood in 2024 and for the location. No record of when it was built has been found. The mines that supply it have not been identified, so no coal field is given."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.6381,
+                                 40.748
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "lenig-kosmer-breaker",
+                             "name": "Lenig \u0026 Kosmer Coal Washery",
+                             "other_names": [
+                                 "Glenn Lenig Preparation Plant"
+                             ],
+                             "type": "breaker",
+                             "operators": [
+                                 "Lenig \u0026 Kosmer Coal Washery"
+                             ],
+                             "status_tags": [
+                                 "structures standing"
+                             ],
+                             "county": "Northumberland County",
+                             "nearest_town": "West Cameron Township",
+                             "operator": "Lenig \u0026 Kosmer Coal Washery",
+                             "year_opened": null,
+                             "year_closed": null,
+                             "status": "Standing in the 2024 aerial. The state listed its preparation plant permit as active in October 2026; whether it is running day to day has not been checked.",
+                             "history": "A small present-day coal washery on Lower Road beside Mahanoy Creek, outside the coal basin. The state permit (No. 49871602) lists it as the Glenn Lenig preparation plant.",
+                             "photos": [
+                                 {
+                                     "url": "photos/lenig-kosmer-breaker-aerial.webp",
+                                     "caption": "The washery buildings and coal yard between Lower Road (top) and Mahanoy Creek in 2021. The plant was still standing in the 2024 aerial.",
+                                     "credit": "Pennsylvania state aerial imagery (PEMA), 2021, via PASDA."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Pennsylvania DEP, Active Anthracite Coal Mining Permits, August 2025",
+                                     "url": "https://files.dep.state.pa.us/mining/BureauOfMiningPrograms/BMPPortalFiles/Annual_Reports/AnthraciteAnnualReports/2025/2025AnthraciteOperatorsAddressInformation.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Coal Mining Operations map layer, October 2026 (via PASDA)",
+                                     "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer/6"
+                                 },
+                                 {
+                                     "title": "USDA NAIP aerial imagery, 2024 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/NAIP2024/MapServer"
+                                 },
+                                 {
+                                     "title": "Pennsylvania state aerial imagery (PEMA), 2021 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PEMAImagery2021/MapServer"
+                                 }
+                             ],
+                             "location_note": "Read off the 2024 aerial, on the plant building beside the creek. It is about 150 m east of the state\u0027s general permit point and next to the state\u0027s points for the plant\u0027s storage tanks. Accuracy about 15 m. Not field-verified.",
+                             "confidence": "High that the building stood in 2024 and for the location. No record of when it was built has been found. The mines that supply it have not been identified, so no coal field is given."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.7018,
+                                 40.74758
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "calvin-lenig-breaker",
+                             "name": "Calvin V. Lenig Coal Preparation Plant",
+                             "type": "breaker",
+                             "operators": [
+                                 "Calvin V. Lenig Coal Prep \u0026 Sales"
+                             ],
+                             "status_tags": [
+                                 "structures standing"
+                             ],
+                             "county": "Northumberland County",
+                             "nearest_town": "Little Mahanoy Township",
+                             "operator": "Calvin V. Lenig Coal Prep \u0026 Sales, Inc.",
+                             "year_opened": null,
+                             "year_closed": null,
+                             "status": "Standing in the 2024 aerial. The state listed its preparation plant permit as active in October 2026; whether it is running day to day has not been checked.",
+                             "history": "A small present-day coal preparation and sales yard on Route 225 above Mahanoy Creek, outside the coal basin. In June 2026 the company applied to renew its state permit (No. 49871601), which covers 3.2 acres.",
+                             "photos": [
+                                 {
+                                     "url": "photos/calvin-lenig-breaker-aerial.webp",
+                                     "caption": "The long preparation plant and its settling ponds, with Route 225 at the top, in 2021. The building was still standing in the 2024 aerial.",
+                                     "credit": "Pennsylvania state aerial imagery (PEMA), 2021, via PASDA."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Pennsylvania Bulletin, vol. 56, no. 26 (2026), mining permit applications, No. 49871601",
+                                     "url": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-26/901a.html"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Active Anthracite Coal Mining Permits, August 2025",
+                                     "url": "https://files.dep.state.pa.us/mining/BureauOfMiningPrograms/BMPPortalFiles/Annual_Reports/AnthraciteAnnualReports/2025/2025AnthraciteOperatorsAddressInformation.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Coal Mining Operations map layer, October 2026 (via PASDA)",
+                                     "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer/6"
+                                 },
+                                 {
+                                     "title": "USDA NAIP aerial imagery, 2024 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/NAIP2024/MapServer"
+                                 },
+                                 {
+                                     "title": "Pennsylvania state aerial imagery (PEMA), 2021 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PEMAImagery2021/MapServer"
+                                 }
+                             ],
+                             "location_note": "Read off the 2024 aerial, on the long plant building in the only coal yard on this stretch of Route 225. The state\u0027s own permit point is rounded and falls about 1 km to the south-southwest. Accuracy about 15 m if the yard is correctly matched. Not field-verified.",
+                             "confidence": "High that the building stood in 2024 and for the location. No record of when it was built has been found. The mines that supply it have not been identified, so no coal field is given."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.75937,
+                                 40.75705
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "blaschak-breaker",
+                             "name": "Blaschak Breaker",
+                             "type": "breaker",
+                             "operators": [
+                                 "Blaschak Coal Corp."
+                             ],
+                             "status_tags": [
+                                 "structures standing",
+                                 "mining continues"
+                             ],
+                             "related": [
+                                 {
+                                     "id": "st-nicholas-breaker",
+                                     "note": "The Reading company\u0027s much larger breaker, about half a kilometer west-northwest. A separate plant, now gone."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Schuylkill County",
+                             "nearest_town": "St. Nicholas, Mahanoy Township",
+                             "operator": "Blaschak Coal Corp. (Blaschak Anthracite Corp. since 2021)",
+                             "years_active": "1955 - present",
+                             "year_opened": 1955,
+                             "year_closed": null,
+                             "status": "Standing and working: photographed loading coal trucks in March 2025.",
+                             "history": "Three Blaschak brothers, John, Anthony and Walter, started a coal trucking business in 1937 and took over a deep mine at St. Nicholas in 1945. By the company\u0027s account the breaker was built at St. Nicholas in 1955, when the company began preparing its own coal, and was upgraded in 1967 and 2002; a bagging plant was added in 1978. A state health inspection card records 12 employees at the plant under Anthony Blaschak. It stands about half a kilometer east-southeast of the site of the Reading company\u0027s giant St. Nicholas Breaker, which was demolished in 2018, and is a separate plant.",
+                             "photos": [
+                                 {
+                                     "url": "photos/blaschak-breaker-aerial.webp",
+                                     "caption": "The breaker (white roofs, center) between 2018 and 2020. It was still standing in the 2024 aerial.",
+                                     "credit": "Pennsylvania state aerial imagery (PEMA), 2018-2020, via PASDA."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Blaschak Anthracite, company history",
+                                     "url": "https://www.blaschakanthracite.com/about-us/"
+                                 },
+                                 {
+                                     "title": "coalcampusa.com, Western Middle Anthracite Coalfield Misc. (photographs, 2024-2026)",
+                                     "url": "https://coalcampusa.com/eastern-pennsylvania-anthracite/western-middle-anthracite-coalfield/western-middle-misc/western-middle-misc.htm"
+                                 },
+                                 {
+                                     "title": "Pennsylvania State Archives, RG-43, Roll 7751, plant information cards (image 1417, Blaschak Coal Co.)",
+                                     "url": "https://oa-psa.libnova.com/view/2181915"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Active Anthracite Coal Mining Permits, August 2025",
+                                     "url": "https://files.dep.state.pa.us/mining/BureauOfMiningPrograms/BMPPortalFiles/Annual_Reports/AnthraciteAnnualReports/2025/2025AnthraciteOperatorsAddressInformation.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Coal Mining Operations map layer, October 2026 (via PASDA)",
+                                     "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer/6"
+                                 },
+                                 {
+                                     "title": "USDA NAIP aerial imagery, 2024 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/NAIP2024/MapServer"
+                                 },
+                                 {
+                                     "title": "Pennsylvania state aerial imagery (PEMA), 2018-2020 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PEMAImagery2018_2020/MapServer"
+                                 }
+                             ],
+                             "location_note": "Read off the 2024 aerial, on the main plant building inside the yard at the state\u0027s permit point. Accuracy about 15 m. Not field-verified.",
+                             "confidence": "High that the building stood in 2024 and for the location. The building dates come from the company\u0027s own history page."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.17305,
+                                 40.80606
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "girard-breaker",
+                             "name": "Girard Breaker",
+                             "other_names": [
+                                 "Girardville Preparation Plant"
+                             ],
+                             "type": "breaker",
+                             "operators": [
+                                 "Girard Coal Co.",
+                                 "Reading Anthracite Company"
+                             ],
+                             "status_tags": [
+                                 "structures standing"
+                             ],
+                             "field": "Western Middle",
+                             "county": "Schuylkill County",
+                             "nearest_town": "Girardville, Butler Township",
+                             "operator": "Girard Coal Co. (1997 - about 2002); Reading Anthracite Co. (from 2003)",
+                             "years_active": "1997 - present",
+                             "year_opened": 1997,
+                             "year_closed": null,
+                             "status": "Standing: photographed in March 2026. The state listed its preparation plant permit as active in October 2026.",
+                             "history": "A modern breaker off Route 54 between Girardville and Lost Creek. The Shenandoah Sentinel reported that the Girard Estate built it in 1997 and that Reading Anthracite acquired it in 2003. A coal forum post adds that the Girard Coal Co. ran it until 2002, and that Reading then closed its older breaker and moved its coal processing here. The state permit (No. 54040201) calls it the Girardville preparation plant.",
+                             "photos": [
+                                 {
+                                     "url": "photos/girard-breaker-aerial.webp",
+                                     "caption": "The breaker with its conveyors and round thickener tank in 2021. It was still standing in the 2024 aerial.",
+                                     "credit": "Pennsylvania state aerial imagery (PEMA), 2021, via PASDA."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "The Shenandoah Sentinel, \"Progress on region\u0027s first new coal breaker since \u002797\"",
+                                     "url": "https://shensentinel.com/news/progress-on-regions-first-new-coal-breaker-since-97/"
+                                 },
+                                 {
+                                     "title": "Coal forum discussion, \"Breaker in Gilberton\"",
+                                     "url": "https://coalpail.com/coal-forum/viewtopic.php?t=24423"
+                                 },
+                                 {
+                                     "title": "coalcampusa.com, Western Middle Anthracite Coalfield Misc. (photographs, 2024-2026)",
+                                     "url": "https://coalcampusa.com/eastern-pennsylvania-anthracite/western-middle-anthracite-coalfield/western-middle-misc/western-middle-misc.htm"
+                                 },
+                                 {
+                                     "title": "U.S. Mine Safety and Health Administration, Girard Breaker (mine ID 3608581)",
+                                     "url": "https://www.msha.gov/data-reports/statistics/mines/pa/girard-breaker"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Active Anthracite Coal Mining Permits, August 2025",
+                                     "url": "https://files.dep.state.pa.us/mining/BureauOfMiningPrograms/BMPPortalFiles/Annual_Reports/AnthraciteAnnualReports/2025/2025AnthraciteOperatorsAddressInformation.pdf"
+                                 },
+                                 {
+                                     "title": "Pennsylvania DEP, Coal Mining Operations map layer, October 2026 (via PASDA)",
+                                     "url": "https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer/6"
+                                 },
+                                 {
+                                     "title": "USDA NAIP aerial imagery, 2024 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/NAIP2024/MapServer"
+                                 },
+                                 {
+                                     "title": "Pennsylvania state aerial imagery (PEMA), 2021 (via PASDA)",
+                                     "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PEMAImagery2021/MapServer"
+                                 }
+                             ],
+                             "location_note": "Read off the 2024 aerial, on the main plant building inside the yard at the state\u0027s permit point. Accuracy about 15 m. Not field-verified.",
+                             "confidence": "High that the building stood in 2024 and for the location. The 1997 and 2003 dates rest on one newspaper report, and the 2002 closing on a forum post; both were read as search extracts, not in full."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.2651,
+                                 40.80285
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "neilson-colliery",
+                             "name": "Neilson Colliery",
+                             "other_names": [
+                                 "Neilson Shaft"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "J. Langdon \u0026 Company",
+                                 "Shamokin Coal Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "shamokin-colliery",
+                                     "note": "An older, separate mine beside the later Neilson shaft."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Shamokin",
+                             "operator": "J. Langdon \u0026 Co. (1884-1900); P. S. Gardner (1923); Shamokin Coal Co. (mine maps of 1925 and 1928)",
+                             "years_active": "1884 - 1900; reopened in the 1920s",
+                             "year_opened": 1884,
+                             "year_closed": 1928,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated. The mine map of April 1928 is the last record found of the reopened colliery. Its first life ended in 1900.",
+                             "status": "Abandoned",
+                             "history": "J. Langdon \u0026 Company broke ground for the Neilson shaft at the south end of Shamokin in 1884 and sank it to 1,220 feet. The breaker, 173 feet high and built with more than a million feet of lumber, started on June 9, 1887. By 1889 the colliery employed 803 people and mined 113,543 tons. The breaker burned in May 1890, throwing about 800 people out of work. The state mine inspector gives the date as May 16; Bell\u0027s county history says May 19. A new breaker was built on a new site that year. On the morning of April 1, 1893, a can of oil exploded in the hands of a worker filling a torch at the bottom of the shaft, on the No. 10 vein level. The fire spread quickly through the dry timbers, and the smoke went up an airway and through a tunnel into the No. 11 vein, where it cut off and smothered ten men. The inspector called it the greatest loss of life in the history of mining in the district. The openings were sealed for a month, but the fire was still burning when the shaft was reopened, so a nearby creek was turned into the mine on May 6 and again later. Work resumed on November 6, 1893. Output reached 184,914 tons in 1895. The colliery mined 93,298 tons with 430 workers in 1900, and the state report for that year lists it as abandoned. Coal Age reported in 1923 that P. S. Gardner of New York had taken over the old Neilson, idle for a number of years, and mine maps dated 1925 and 1928 show it under the Shamokin Coal Company.",
+                             "photos": [
+                                 {
+                                     "url": "photos/neilson-colliery-survey-map.webp",
+                                     "caption": "The Neilson Colliery on the state\u0027s 1880s mine survey, with the shaft and the abandoned Shamokin Colliery beside it.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1893 (the Neilson disaster, pp. 223-224)",
+                                     "url": "https://archive.org/details/reportsofinspect1893penn/page/n316/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1890 (breaker fire, p. 238)",
+                                     "url": "https://archive.org/details/reportsofinspect1890penn/page/n273/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Bureau of Mines of Pennsylvania, 1900 (tonnage and abandonment, pp. 232-234)",
+                                     "url": "https://archive.org/details/reportofbureauof1900penn/page/n427/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1895 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1895penn/page/n369/mode/1up"
+                                 },
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 387-388 (shaft, breaker and fire)",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Report of the Department of Mines of Pennsylvania, list of accidents in which five or more persons were killed, 1847-1930, p. 20",
+                                     "url": "https://archive.org/details/minesdepart31penn/page/n23/mode/1up"
+                                 },
+                                 {
+                                     "title": "PA Mine Map Atlas, BMSA_2577 (Neilson Colliery, January 1895)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/DEP_Pottsville/PDF_Images/BMSA_2577.pdf"
+                                 },
+                                 {
+                                     "title": "PA Mine Map Atlas, BMSA_2538 (Outside Improvements at the Shamokin Coal Co. Colliery, October 1925)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/DEP_Pottsville/PDF_Images/BMSA_2538.pdf"
+                                 },
+                                 "Coal Age, vol. 23, 1923 (P. S. Gardner takes over the old Neilson colliery)"
+                             ],
+                             "location_note": "Pin is on the second breaker (1890), labeled \"Breaker\" on the company\u0027s January 1895 mine map (BMSA_2577); a 1925 plan (BMSA_2538) shows it in the same place. The shaft was about 100 m north, at 40.7830, -76.5609. The site of the first breaker (1887-1890) has not been found. Accuracy about 25 m. Not field-verified.",
+                             "confidence": "High for the location and for 1884-1900. The final closing date is not known, and the 1923 reopening rests on machine-read text of Coal Age."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.561,
+                                 40.7821
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "excelsior-corbin-collieries",
+                             "name": "Excelsior and Corbin Collieries",
+                             "other_names": [
+                                 "Excelsior Colliery",
+                                 "Corbin Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Excelsior Coal Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "enterprise-colliery",
+                                     "note": "The neighboring colliery, under a different company and lease."
+                                 },
+                                 {
+                                     "id": "brady-colliery",
+                                     "note": "The Corbin later reworked the old Brady ground."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Excelsior",
+                             "operator": "Excelsior Coal Mining Co., later the Excelsior Coal Co.; C. W. Kingsley \u0026 Co. (mid-1870s)",
+                             "years_active": "c. 1864 - c. 1930 (Excelsior to 1912; Corbin from 1888)",
+                             "year_opened": 1864,
+                             "year_closed": 1930,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated. The Excelsior Coal Company\u0027s last total found is for 1930. No closing notice was found, and a U.S. Geological Survey table gives 1935 for the Excelsior.",
+                             "status": "Abandoned",
+                             "history": "Two collieries of one company that stood side by side. The Excelsior Coal Mining Company opened the Excelsior on Fulton Coal Company land east of Shamokin. The state inspector said in 1870 that it had worked for six years; Bell\u0027s county history puts the opening and its large breaker in 1865. It mined 39,490 tons in 1870 and 188,115 tons in 1887. The company opened the Corbin on the Buck Mountain vein in 1888 and built its breaker the next year, naming it for the late president of the Reading railroad. Company mine maps draw the two breakers built against each other, on the same tracks. In 1890 the Excelsior mined 168,039 tons with 424 workers and the Corbin 58,574 tons with 158. In 1907 a new Corbin breaker was built that could handle 600 tons a day. The Corbin also reworked the ground of the old Brady colliery, with a locomotive hauling the coal to its breaker. The Excelsior is last listed on its own in 1912. The Corbin went on alone, mining 193,000 tons with 334 workers in 1920. It is last listed by name in 1922, and the Excelsior Coal Company still reported 242,700 tons in 1930.",
+                             "photos": [
+                                 {
+                                     "url": "photos/excelsior-corbin-collieries-survey-map.webp",
+                                     "caption": "The Excelsior Colliery and its breaker on the state\u0027s 1880s mine survey, before the Corbin was opened beside it.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 378 and 387",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (colliery description and tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn/page/n40/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1890 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1890penn/page/n288/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1887 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1887penn/page/n141/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Department of Mines of Pennsylvania, 1907 (new Corbin breaker, p. 467)",
+                                     "url": "https://archive.org/details/reportofdepartme190701penn/page/n522/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Department of Mines of Pennsylvania, 1912 (last separate Excelsior entry, p. 508)",
+                                     "url": "https://archive.org/details/reportofdepartme191201penn/page/n555/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Department of Mines of Pennsylvania, 1921-1922 (Corbin tonnage)",
+                                     "url": "https://archive.org/details/minesdepart25penn/page/n102/mode/1up"
+                                 },
+                                 {
+                                     "title": "Pennsylvania mine report, company totals to 1930 (Excelsior Coal Co.)",
+                                     "url": "https://archive.org/details/minesdepart31penn/page/n58/mode/1up"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 },
+                                 {
+                                     "title": "PA Mine Map Atlas, BMSA_0635 (Corbin Colliery, No. 5 vein)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/DEP_Pottsville/PDF_Images/BMSA_0635.pdf"
+                                 },
+                                 {
+                                     "title": "PA Mine Map Atlas, BMSA_0636 (Map of Corbin Colliery)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/DEP_Pottsville/PDF_Images/BMSA_0636.pdf"
+                                 }
+                             ],
+                             "location_note": "Pin is on the double breaker labeled \"Excelsior Breaker\" and \"Corbin Breaker\" on two company mine maps (BMSA_0635 and BMSA_0636). The 1880s state survey agrees within about 30 m. Accuracy about 50 m. Not field-verified.",
+                             "confidence": "High for the location and for the yearly figures, which were read from the state tables. The end date is an estimate."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.5013,
+                                 40.777
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "merriam-colliery",
+                             "name": "Merriam Colliery",
+                             "other_names": [
+                                 "Miriam Colliery",
+                                 "Mariam Colliery",
+                                 "Meriam Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Locust Dale Coal Company",
+                                 "Philadelphia and Reading Coal and Iron Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "locust-summit-central-breaker",
+                                     "note": "The 1930 central breaker was built on the old Merriam ground."
+                                 },
+                                 {
+                                     "id": "locustdale-potts-colliery",
+                                     "note": "A separate colliery about 3 km east, under the same company in 1870."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Locust Summit",
+                             "operator": "Locust Dale Coal Co. (to c. 1873); Philadelphia \u0026 Reading Coal and Iron Company",
+                             "years_active": "1867 - 1897",
+                             "year_opened": 1867,
+                             "year_closed": 1897,
+                             "status": "Abandoned March 31, 1897; the last of the breaker was torn down in April 1899",
+                             "history": "The Merriam, spelled Miriam or Mariam in many early records, stood at Locust Summit. The state inspector described it in December 1870 as three years in operation under the Locust Dale Coal Company, with a slope 133 yards deep on the south dip of the Mammoth vein, 200 workers and 17 mules. The Philadelphia \u0026 Reading Coal and Iron Company was running it by 1873. Its breaker burned in the spring of 1885, and a larger one started that November. The colliery\u0027s best year in the state tables was 1887, with 179,604 tons mined by 397 workers. In 1890 it mined 128,869 tons with 623 workers. Mining ended on March 31, 1897, after about 2.77 million tons in all, though a small crew is listed there until 1905. Newspapers reported the machinery being removed in September 1898 and the last of the breaker coming down in April 1899. In 1930 the Reading opened its giant Locust Summit central breaker on the old Merriam ground.",
+                             "photos": [
+                                 {
+                                     "url": "photos/merriam-colliery-survey-map.webp",
+                                     "caption": "The Merriam Colliery on the state mine survey of July 1886, with its breaker on the railroad sidings.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (BMSA_4614-001), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (colliery description, p. 222)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn/page/n233/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1887 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1887penn/page/n140/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1890 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1890penn/page/n287/mode/1up"
+                                 },
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 382 and 387",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Lykens Valley History, Merriam (Miriam) Colliery article",
+                                     "url": "https://www.lykensvalley.org/?p=54585"
+                                 },
+                                 {
+                                     "title": "Evening Herald (Shenandoah), April 13, 1899 (breaker razed)",
+                                     "url": "https://archive.org/details/per_the-evening-herald_the-evening-herald_1899-04-13_1"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet V, July 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42989"
+                                 },
+                                 {
+                                     "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
+                                     "url": "https://oa-psa.libnova.com/view/1102872"
+                                 }
+                             ],
+                             "location_note": "Pin is on the building labeled \"Merriam Coll\u0027y (abandoned)\" on BMSA_3388-001 in the PA Mine Map Atlas. The July 1886 state survey, a separate map, shows the colliery in the same place. Accuracy about 50-75 m. Not field-verified.",
+                             "confidence": "High. The location is on two separate maps and the yearly figures were read from the state tables. Bell gives 1870 for the opening, but the inspector\u0027s 1870 visit shows it was already working."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.4125,
+                                 40.7784
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "monitor-colliery",
+                             "name": "Monitor Colliery",
+                             "other_names": [
+                                 "Eagle No. 2 Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "George W. John \u0026 Brother",
+                                 "Philadelphia and Reading Coal and Iron Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "locust-gap-colliery",
+                                     "note": "A neighboring colliery, just over 1 km west."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Locust Gap",
+                             "operator": "Richard B. Douty; Heim, Beck \u0026 Ryer; George W. John \u0026 Bro. (from 1870); Philadelphia \u0026 Reading Coal and Iron Company",
+                             "years_active": "1869 - 1899",
+                             "year_opened": 1869,
+                             "year_closed": 1899,
+                             "status": "Abandoned; the breaker was reported dismantled in 1899",
+                             "history": "The Monitor stood east of Locust Gap. Richard B. Douty began it, and Heim, Beck \u0026 Ryer finished it in 1869-70. George W. and William John of St. Clair bought it in September 1870. The state\u0027s table for 1870 lists it as \"Eagle, No. 2, (Monitor,)\" with 8,968 tons. Its slope was then 110 yards deep on coal 16 to 20 feet thick. A local history says the first Locust Gap post office opened in the colliery store on February 4, 1870. The colliery mined 119,942 tons in 1880 and 139,111 tons in 1887. The state tables list the John firm to 1883 and the Philadelphia \u0026 Reading after that, although a local history puts the change at 1895. In December 1897 a newspaper reported that all work there, with 125 hands, had been ordered stopped, but the state tables still show 43,387 tons in 1899. The 1900 table marks it abandoned.",
+                             "photos": [
+                                 {
+                                     "url": "photos/monitor-colliery-survey-map.webp",
+                                     "caption": "The Monitor Colliery on the state mine survey of July 1886, with its engine house, slope and a building on the sidings that is probably the breaker.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (BMSA_4614-001), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (colliery description, p. 222, and tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn/page/n233/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1880 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1880penn/page/n107/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1887 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1887penn/page/n140/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Bureau of Mines of Pennsylvania, 1899 (last output)",
+                                     "url": "https://archive.org/details/reportofbureauof1899penn/page/n508/mode/1up"
+                                 },
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), p. 382",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "H. J. McCafferty, Locust Gap, Northumberland County, Pennsylvania: a history (Internet Archive)",
+                                     "url": "https://archive.org/details/locustgapnorthum00mcca"
+                                 },
+                                 {
+                                     "title": "The Columbian (Bloomsburg), December 2, 1897 (work ordered stopped)",
+                                     "url": "https://archive.org/details/per_the-columbian_1897-12-02_1"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet V, July 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42989"
+                                 },
+                                 {
+                                     "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
+                                     "url": "https://oa-psa.libnova.com/view/1102872"
+                                 }
+                             ],
+                             "location_note": "Pin is on the large building on the colliery sidings, beside the \"Monitor Colliery\" label on the July 1886 state survey (BMSA_4614-001 and Mine Sheet V). The map does not print \"breaker\"; the building was identified by its shape and tracks. Accuracy about 75 m. Not field-verified.",
+                             "confidence": "High that it was a separate colliery and for the dated table figures. The sources disagree on when the Reading took over and when work stopped."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.4294,
+                                 40.7719
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "royal-oak-colliery",
+                             "name": "Royal Oak Colliery",
+                             "other_names": [
+                                 "Alpha Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Tillett family",
+                                 "Royal Oak Coal Company",
+                                 "Llewellyn Mining Company"
+                             ],
+                             "status_tags": [],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Shamokin",
+                             "operator": "David Tillett \u0026 Co. and the Tillett family (1870 to 1880s); Royal Oak Coal Co. (by 1899); Llewellyn Mining Co. (1902-1907)",
+                             "years_active": "1870 - 1907",
+                             "year_opened": 1870,
+                             "year_closed": 1907,
+                             "status": "Abandoned",
+                             "history": "The Royal Oak began as a small Tillett family drift beside the Reading railroad in Shamokin, selling coal mostly to local people. The state credits David Tillett \u0026 Company with 280 tons in 1870, and in 1873 only five people worked there. The breaker was remodeled and enlarged in 1884. The state\u0027s October 1886 survey labels it \"Alpha Colliery, formerly Royal Oak.\" The state tables give no figures from 1889 to 1897. It then reopened on a larger scale under the old name. In 1900 the Royal Oak Coal Company mined 43,520 tons with 167 workers. The Llewellyn Mining Company had it by 1902 and reached the highest output, 69,631 tons, in 1905. On January 15, 1907, a court granted an injunction closing the colliery until its breaker was repaired. It worked 120 days that year and then disappears from the state reports.",
+                             "photos": [
+                                 {
+                                     "url": "photos/royal-oak-colliery-survey-map.webp",
+                                     "caption": "\"Alpha Colliery, formerly Royal Oak Colliery,\" on the state mine survey of October 1886.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (tonnage table, p. 29)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn/page/n40/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1873 (colliery description, p. 163)",
+                                     "url": "https://archive.org/details/reportsofinspect1873penn/page/n178/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1884 (breaker remodeled)",
+                                     "url": "https://archive.org/details/reportsofinspect1884penn/page/n73/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Bureau of Mines of Pennsylvania, 1900 (tonnage table, p. 241)",
+                                     "url": "https://archive.org/details/reportofbureauof1900penn/page/n426/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Department of Mines of Pennsylvania, 1906 (the 1907 injunction, p. 540)",
+                                     "url": "https://archive.org/details/reportofdepartme190601penn/page/n567/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Department of Mines of Pennsylvania, 1907 (last row)",
+                                     "url": "https://archive.org/details/reportofdepartme190701penn/page/n509/mode/1up"
+                                 },
+                                 {
+                                     "title": "PA Mine Map Atlas, BMSA_0396-001 (Buck Ridge Colliery sheet, with the Royal Oak breaker)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/DEP_Pottsville/PDF_Images/BMSA_0396-001.pdf"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet VI, October 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42990"
+                                 },
+                                 {
+                                     "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
+                                     "url": "https://oa-psa.libnova.com/view/1102872"
+                                 }
+                             ],
+                             "location_note": "Pin is on the building faintly labeled \"Royal Oak Breaker\" on BMSA_0396-001, just east of the railroad. BMSA_4966 also draws and labels the colliery there, and the 1886 state survey agrees within about 20 m. Accuracy about 40 m. Not field-verified.",
+                             "confidence": "High. The location is labeled on several maps and the yearly figures were read from the state tables."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.5485,
+                                 40.7863
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "colbert-colliery",
+                             "name": "Colbert Colliery",
+                             "other_names": [
+                                 "Lancaster Colliery",
+                                 "Lancaster No. 2 Colliery",
+                                 "Glenbrook Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Cochran, Peale \u0026 Company",
+                                 "Smith \u0026 Keiser",
+                                 "Shipman Koal Company"
+                             ],
+                             "status_tags": [],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Coal Run",
+                             "operator": "As Lancaster: Cochran, Peale \u0026 Co. (1854); John H. Gable (1869); William R. Smith (1873); Smith \u0026 Keiser. As Colbert: Shipman Koal Co. (by 1899)",
+                             "years_active": "1854 - c. 1929",
+                             "year_opened": 1854,
+                             "year_closed": 1929,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated. A U.S. Geological Survey table gives 1929 as the closing year; the last company tonnage found is for 1927.",
+                             "status": "Abandoned",
+                             "history": "The Lancaster Colliery at Coal Run was leased to Cochran, Peale \u0026 Company in 1854 and had a breaker 130 feet high. In September 1855 a large lump of its coal was shown at the New York state fair in Elmira, where a train of Lancaster coal had just arrived, and Governor Bigler stood on the lump to speak for Pennsylvania. John H. Gable built a new breaker on the old site in 1869, and Smith \u0026 Keiser followed him. In 1875 they mined 24,998 tons with 54 men and 16 boys. The Lancaster name stops in the state tables after 1889, and the Colbert appears in 1891, when its breaker burned early in the year and was rebuilt by September. No source found says outright that the Lancaster became the Colbert, but old maps put the two breakers within about 25 meters of each other. The Shipman Koal Company ran the Colbert by 1899. Output rose to 243,857 tons in 1915, and the largest workforce was 597, in 1914. In 1922 the state lists the company\u0027s mine as Glenbrook, which looks like another change of name. The company\u0027s last yearly total found is 203,028 tons in 1927.",
+                             "photos": [
+                                 {
+                                     "url": "photos/colbert-colliery-survey-map.webp",
+                                     "caption": "The Lancaster Colliery of Smith \u0026 Keiser on the state\u0027s 1880s mine survey. The later Colbert breaker stood on the same spot.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 374, 375 and 381 (Lancaster)",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1875 (Lancaster, p. 128)",
+                                     "url": "https://archive.org/details/reportsofinspect1875penn/page/n137/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1891 (Colbert breaker fire and tonnage)",
+                                     "url": "https://archive.org/details/reportsofinspect1891penn/page/n307/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Bureau of Mines of Pennsylvania, 1899 (Shipman Koal Co.)",
+                                     "url": "https://archive.org/details/reportofbureauof1899penn/page/n510/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Department of Mines of Pennsylvania, 1915 (highest output)",
+                                     "url": "https://archive.org/details/reportofdepartme191501penn/page/n451/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Department of Mines of Pennsylvania, 1921-1922 (Colbert, then Glenbrook)",
+                                     "url": "https://archive.org/details/minesdepart25penn/page/n103/mode/1up"
+                                 },
+                                 {
+                                     "title": "Pennsylvania mine report, company totals for 1927 (Shipman Koal Co.)",
+                                     "url": "https://archive.org/details/minesdep29penn/page/n54/mode/1up"
+                                 },
+                                 {
+                                     "title": "PA Mine Map Atlas, BMSA_3076 (property map labeling the Colbert Colliery and its abandoned breaker)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/DEP_Pottsville/PDF_Images/BMSA_3076.pdf"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 }
+                             ],
+                             "location_note": "Pin is on the building labeled \"Breaker (abandoned)\" at \"Colbert Colliery\" on BMSA_3076. The Lancaster breaker on the 1880s state survey is about 25 m away. Accuracy about 40 m. Not field-verified.",
+                             "confidence": "High for the location and for the Colbert years. That the Lancaster became the Colbert, and the Colbert the Glenbrook, is inferred from the sites, operator and dates; no source found states either change."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.5166,
+                                 40.7966
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "bellmore-colliery",
+                             "name": "Bellmore Colliery",
+                             "other_names": [
+                                 "Coal Ridge No. 2 Colliery",
+                                 "Bells Tunnel"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "S. P. Longstreet",
+                                 "Burton Brothers \u0026 Company",
+                                 "S. S. Bickel \u0026 Company",
+                                 "Lehigh Valley Coal Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "mount-carmel-colliery",
+                                     "note": "The nearest large colliery to the southwest."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Columbia County",
+                             "nearest_town": "East of Mount Carmel",
+                             "operator": "As Coal Ridge No. 2: Douty, Reed \u0026 Gable; S. P. Longstreet (from December 1869); Burton Bros. \u0026 Co. (c. 1870-1876). As Bellmore: S. S. Bickel \u0026 Co. (1882); Lehigh Valley Coal Co. (listed 1899-1902, abandoned)",
+                             "years_active": "1867 - 1876; 1882 - 1891",
+                             "year_opened": 1867,
+                             "year_closed": 1891,
+                             "status": "Abandoned",
+                             "history": "One colliery with two names, on the county line east of Mount Carmel. The Coal Ridge Improvement Company sank the slope and built the first breaker about 1867. As Coal Ridge No. 2 it shipped 51,302 tons in 1870 under S. P. Longstreet. Burton Brothers \u0026 Company of Erie took it over and spent heavily on improvements, but the slope flooded in 1873. They kept working above water level until they failed in 1876, and the colliery was abandoned. S. S. Bickel \u0026 Company reopened it in 1882 as the Bellmore, with a large new breaker under construction. It mined 97,634 tons in 1884 and reached its best year in 1888, with 105,135 tons and 397 workers. The 1890 state report calls it Bells Tunnel. The last coal in the tables is from 1891, when it worked about 20 days. By 1897 the state marked it abandoned.",
+                             "photos": [
+                                 {
+                                     "url": "photos/bellmore-colliery-survey-map.webp",
+                                     "caption": "\"Coal Ridge Colliery No. 2 or Bellmore Colliery\" on the state\u0027s 1882 mine survey, with the breaker beside the Lehigh Valley Railroad.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (BMSA_4614-001), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 379 and 382 (Coal Ridge No. 2)",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1882 (tonnage table, pp. 96-97)",
+                                     "url": "https://archive.org/details/reportsofinspect1882penn/page/n119/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1884 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1884penn/page/n104/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1888 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1888penn/page/n248/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1891 (last output)",
+                                     "url": "https://archive.org/details/reportsofinspect1891penn/page/n307/mode/1up"
+                                 },
+                                 {
+                                     "title": "Report of the Bureau of Mines of Pennsylvania, 1897 (marked abandoned)",
+                                     "url": "https://archive.org/details/reportofbureauof1897penn/page/n381/mode/1up"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet IV, December 1882 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42948"
+                                 },
+                                 {
+                                     "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
+                                     "url": "https://oa-psa.libnova.com/view/1102872"
+                                 }
+                             ],
+                             "location_note": "Pin is on the breaker drawn beside \"Coal Ridge Colliery No. 2 or Bellmore Colliery\" on the state\u0027s December 1882 mine sheet. Two separate fits of that sheet agree within about 100 m. Accuracy about 75 m. The map puts it just inside Columbia County, but some state reports list it under Northumberland. Not field-verified.",
+                             "confidence": "High for the two names and the yearly figures; medium for the exact spot, which rests on one survey."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.3952,
+                                 40.8061
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "coal-mountain-colliery",
+                             "name": "Coal Mountain Colliery",
+                             "other_names": [
+                                 "Rhoades Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Mears \u0026 Davis",
+                                 "Fahrion \u0026 Company",
+                                 "Hough \u0026 Hersh",
+                                 "Frank Rhoads \u0026 Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "morton-colliery",
+                                     "note": "Its upper drift later ran through the old Coal Mountain workings."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Mount Carmel",
+                             "operator": "Mears \u0026 Davis (1855-1857); Fahrion \u0026 Co. (1858-59); Hough \u0026 Hersh (from 1860); Frank Rhoads \u0026 Co.",
+                             "years_active": "1855 - c. 1872",
+                             "year_opened": 1855,
+                             "year_closed": 1872,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated. It is in the 1872 tonnage table, and the 1873 report calls it old workings.",
+                             "status": "Abandoned; marked so on the state\u0027s 1886 survey",
+                             "history": "One of the first collieries at Mount Carmel. The Susquehanna and Coal Mountain Improvement Company opened it under Colonel Hough and completed a breaker in 1855. Mears \u0026 Davis leased it until they failed in 1857. Fahrion \u0026 Company, Hough \u0026 Hersh and finally Captain Rhoads followed. The breaker burned in 1867. In 1870 the state inspector described a slope in two lifts, 300 and 252 feet deep, with gangways about 2,400 feet long to the east and west. It shipped 15,900 tons that year. It still appears in the 1872 tonnage table, but the 1873 report already speaks of \"the old workings of the Rhoades colliery.\"",
+                             "photos": [
+                                 {
+                                     "url": "photos/coal-mountain-colliery-survey-map.webp",
+                                     "caption": "The abandoned Coal Mountain Colliery on the state mine survey of July 1886, at the west end of Mount Carmel.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (BMSA_4614-001), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 373 and 379",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (colliery description, pp. 198-199)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1872 (county tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1872penn/page/n50/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1873 (old workings of the Rhoades colliery, p. 156)",
+                                     "url": "https://archive.org/details/reportsofinspect1873penn/page/n171/mode/1up"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet V, July 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42989"
+                                 },
+                                 {
+                                     "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
+                                     "url": "https://oa-psa.libnova.com/view/1102872"
+                                 }
+                             ],
+                             "location_note": "Pin is on the breaker drawn at \"Coal Mountain Colliery (Abandoned)\" on the July 1886 state survey, at the west end of Mount Carmel Avenue. Accuracy about 30 m. Not field-verified.",
+                             "confidence": "High for the location. Bell\u0027s county history is the main source for the early operators."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.4221,
+                                 40.7976
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "green-ridge-colliery",
+                             "name": "Green Ridge Colliery",
+                             "other_names": [
+                                 "Green Mountain Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Ayers, Lewis \u0026 Company",
+                                 "Montelius \u0026 Adams",
+                                 "Samuel John \u0026 Sons"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "pennsylvania-colliery",
+                                     "note": "Grew from an 1878 trial slope on the same Green Ridge tract."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Mount Carmel",
+                             "operator": "Ayers, Lewis \u0026 Co. (1854-1859); Montelius \u0026 Adams (1859-1861); Samuel John \u0026 Sons (c. 1863 to c. 1870)",
+                             "years_active": "1854 - c. 1870",
+                             "year_opened": 1854,
+                             "year_closed": 1870,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated. It was idle when the inspector called in December 1870, and Bell says it was not worked again under that lease.",
+                             "status": "Abandoned; marked so on the state\u0027s 1883 survey",
+                             "history": "The first colliery to ship coal from the Mount Carmel region. The Green Ridge Improvement Company opened four gangways and put up a breaker, leased to Ayers, Lewis \u0026 Company, who sent out a few cars of coal at the close of 1854. Montelius \u0026 Adams worked it from 1859 to 1861. It then stood idle until Samuel John \u0026 Sons leased it, in 1863 or 1864, and ran it for about six years as the Green Mountain colliery. The state inspector found it idle on December 17, 1870. The name lived on: in 1878 the Mineral Railroad and Mining Company was sinking a trial slope called Green Ridge about 1 km to the northwest, which became the Pennsylvania Colliery in 1879.",
+                             "photos": [
+                                 {
+                                     "url": "photos/green-ridge-colliery-survey-map.webp",
+                                     "caption": "\"Green Ridge Colliery, Abandoned\" on the state survey map of July 1883. The Black Diamond, later the Sioux, is at the top.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field, Topographical Sheet III, July 1883 (detail). Penn State University Libraries. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 372, 373 and 377",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (found idle, p. 224)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1878 (trial slope called Green Ridge, p. 76)",
+                                     "url": "https://archive.org/details/reportsofinspect1878penn/page/n89/mode/1up"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Topographical Sheet III, July 1883 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42951"
+                                 }
+                             ],
+                             "location_note": "Pin is on the breaker drawn at \"Green Ridge Colliery, Abandoned\" on the July 1883 state survey. Accuracy about 60 m. Not field-verified.",
+                             "confidence": "High that it existed and was separate from the later Pennsylvania Colliery; medium for the exact spot, which rests on one map."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.4348,
+                                 40.7937
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "brady-colliery",
+                             "name": "Brady Colliery",
+                             "type": "colliery",
+                             "operators": [
+                                 "John B. Douty",
+                                 "A. Guiterman \u0026 Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "greenback-colliery",
+                                     "note": "Brady coal was prepared at the Greenback breaker after the Brady breaker burned."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Excelsior",
+                             "operator": "John B. Douty (1863 to early 1870s); A. Guiterman \u0026 Co. (1873); Thomas Gorman (1875)",
+                             "years_active": "1863 - c. 1881",
+                             "year_opened": 1863,
+                             "year_closed": 1881,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated. The latest date on the mapped workings is December 1881.",
+                             "status": "Abandoned; the breaker burned and was not shown rebuilt on the state\u0027s 1880s survey",
+                             "history": "John B. Douty started the Brady in 1863, two and a half miles east of Shamokin on Fulton Coal Company land, and began shipping in 1865 when a breaker was put up. In 1870 it worked four drifts. The state report says the breaker burned on March 17, 1873; Bell\u0027s county history puts the fire in 1874. The coal was then prepared at the Greenback breaker nearby. Under A. Guiterman \u0026 Company in 1873 it had 89 workers, mined about 2,500 tons a month and owned 47 family houses. Thomas Gorman mined 20,377 tons in 1875 with 70 men and 25 boys. The state\u0027s survey labels it \"Abandoned, Breaker burned,\" with workings dated as late as December 1881. The Corbin colliery later went back into the old Brady ground.",
+                             "photos": [
+                                 {
+                                     "url": "photos/brady-colliery-survey-map.webp",
+                                     "caption": "\"Brady Colliery (Abandoned), Breaker burned\" on the state\u0027s 1880s mine survey.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 378 and 384",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (colliery description, p. 217)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn/page/n228/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1873 (breaker fire and workforce, p. 156)",
+                                     "url": "https://archive.org/details/reportsofinspect1873penn/page/n171/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1875 (output, p. 118)",
+                                     "url": "https://archive.org/details/reportsofinspect1875penn/page/n127/mode/1up"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet VI, October 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42990"
+                                 }
+                             ],
+                             "location_note": "Pin is on the burned breaker beside \"Brady Colliery (Abandoned)\" on the state\u0027s 1880s mine survey (IUPASG_10475 and Mine Sheet VI). Accuracy about 75 m. Not field-verified.",
+                             "confidence": "High for the location, name and 1870s facts. The end date is an estimate."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.5131,
+                                 40.7803
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "george-fales-colliery",
+                             "name": "George Fales Colliery",
+                             "type": "colliery",
+                             "operators": [
+                                 "Bear Valley Coal Company",
+                                 "Heim \u0026 Goodwill",
+                                 "Philadelphia and Reading Coal and Iron Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "bear-valley-colliery",
+                                     "note": "A separate colliery worked by the same operators."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Shamokin (Bear Valley)",
+                             "operator": "Bear Valley Coal Co., with A. A. Heim \u0026 Co. as contractors; Heim \u0026 Goodwill (1872-1877); Philadelphia \u0026 Reading Coal and Iron Company",
+                             "years_active": "1870 - c. 1882",
+                             "year_opened": 1870,
+                             "year_closed": 1882,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated from its last listing as a colliery in the state tables.",
+                             "status": "Abandoned",
+                             "history": "The George Fales breaker was finished on January 1, 1870, for the Bear Valley Coal Company by its contractors, A. A. Heim \u0026 Company, to work the red ash coal. Heim \u0026 Goodwill leased it with the Bear Valley colliery in 1872, after the Philadelphia \u0026 Reading bought the property. In 1873 it had a 210-yard slope, 62 workers and an output of about 2,700 tons a month. In 1875 it mined 32,576 tons with 95 workers. Heim \u0026 Goodwill sold out to the Reading in 1877. It appears in the state tables until 1882, and a washery of the same name is listed from 1894 to 1897.",
+                             "photos": [
+                                 {
+                                     "url": "photos/george-fales-colliery-survey-map.webp",
+                                     "caption": "The George Fales Colliery on the state\u0027s 1880s mine survey.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 382 and 384",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1873 (colliery description, p. 166)",
+                                     "url": "https://archive.org/details/reportsofinspect1873penn/page/n181/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1875 (output, p. 119)",
+                                     "url": "https://archive.org/details/reportsofinspect1875penn/page/n128/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1882 (last colliery listing)",
+                                     "url": "https://archive.org/details/reportsofinspect1882penn"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 },
+                                 {
+                                     "title": "PA Mine Map Atlas, IUPASG_12531 (state mine survey copy labeling the George Fales Colliery)",
+                                     "url": "https://www.minemaps.psu.edu/"
+                                 }
+                             ],
+                             "location_note": "Pin is on the building at the end of the siding beside the \"George Fales Colliery\" label on the state\u0027s 1880s mine survey. The map does not print \"breaker\"; it was identified by its shape and tracks. The main slope is about 200 m southeast. Accuracy about 100 m. Not field-verified.",
+                             "confidence": "High that it was separate from Bear Valley, which the same reports list on its own. The building is identified by shape."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.5813,
+                                 40.7707
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "lambert-colliery",
+                             "name": "Lambert Colliery",
+                             "type": "colliery",
+                             "operators": [
+                                 "Ammerman, Zuern \u0026 Wetzel",
+                                 "William Brown"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "luke-fidler-colliery",
+                                     "note": "Later worked the old Lambert ground."
+                                 },
+                                 {
+                                     "id": "daniel-webster-colliery",
+                                     "note": "A Lambert gangway broke into this mine by 1873."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Shamokin",
+                             "operator": "Ammerman, Zuern \u0026 Wetzel (1855); William Brown (by 1870)",
+                             "years_active": "c. 1854 - c. 1875",
+                             "year_opened": 1854,
+                             "year_closed": 1875,
+                             "opened_estimated": true,
+                             "opened_estimate_note": "From the 1870 inspector\u0027s \"16 years in operation\"; Bell mentions a new breaker in 1855.",
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated from its last listing in the state reports.",
+                             "status": "Abandoned",
+                             "history": "An early colliery east of Shamokin. Bell\u0027s county history notes a new breaker there in 1855, leased to Ammerman, Zuern \u0026 Wetzel. In December 1870 the state inspector called it 16 years in operation under William Brown, with a 100-yard slope on the No. 11 vein and a new lift being sunk. It shipped 6,429 tons that year and is credited with 13,627 tons in 1872. By 1873 the slope was down 163 yards, 35 people worked there, and one of its gangways had opened into the Daniel Webster mine. The last listing found is from 1875. The Luke Fidler colliery later took in the ground, and a fan was put up over the old Lambert drift in 1911.",
+                             "photos": [
+                                 {
+                                     "url": "photos/lambert-colliery-survey-map.webp",
+                                     "caption": "The Lambert Colliery slope on the state\u0027s 1880s mine survey.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), p. 374 (1855 breaker)",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (colliery description, p. 221)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn/page/n232/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1872 (county tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1872penn/page/n50/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1873 (colliery No. 13)",
+                                     "url": "https://archive.org/details/reportsofinspect1873penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1875 (last listing)",
+                                     "url": "https://archive.org/details/reportsofinspect1875penn"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet VI, October 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42990"
+                                 },
+                                 {
+                                     "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
+                                     "url": "https://oa-psa.libnova.com/view/1102872"
+                                 }
+                             ],
+                             "location_note": "Pin is on the slope mouth beside the \"Lambert Colliery\" label on the state\u0027s 1880s mine survey (IUPASG_10475). No breaker is drawn. Accuracy about 75 m. Not field-verified.",
+                             "confidence": "High for the location and the 1870 description. Some 1870s figures were read from machine text."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.532,
+                                 40.7929
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "daniel-webster-colliery",
+                             "name": "Daniel Webster Colliery",
+                             "other_names": [
+                                 "Fiery Slope"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Pennington, Douty \u0026 Company",
+                                 "J. B. Henry \u0026 Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "franklin-colliery-shamokin",
+                                     "note": "Began in 1868 as Daniel Webster No. 2."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Shamokin",
+                             "operator": "Pennington, Douty \u0026 Co. (1864); J. B. Henry \u0026 Co.",
+                             "years_active": "1864 - c. 1875",
+                             "year_opened": 1864,
+                             "year_closed": 1875,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated from its last listing in the state reports.",
+                             "status": "Abandoned",
+                             "history": "Pennington, Douty \u0026 Company sank a slope on the red ash vein in Shamokin in 1864, south of Bittenbender\u0027s iron works, and put up a breaker they called the Daniel Webster. Miners came to know it as the \"fiery slope.\" J. B. Henry \u0026 Company worked it afterward. In September 1870 the state inspector described a 576-foot slope, six years in operation. It shipped 17,419 tons that year and is credited with 14,843 tons in 1872. The last listing found is from 1875.",
+                             "photos": [
+                                 {
+                                     "url": "photos/daniel-webster-colliery-survey-map.webp",
+                                     "caption": "The Daniel Webster Colliery slope among the streets of Shamokin, on the state\u0027s 1880s mine survey.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 377-378",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (colliery description, p. 196)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1872 (county tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1872penn/page/n50/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1875 (last listing)",
+                                     "url": "https://archive.org/details/reportsofinspect1875penn"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet VI, October 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42990"
+                                 },
+                                 {
+                                     "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
+                                     "url": "https://oa-psa.libnova.com/view/1102872"
+                                 }
+                             ],
+                             "location_note": "Pin is on the slope mouth beside the \"Daniel Webster Colliery\" label on the state\u0027s 1880s mine survey (IUPASG_10475), moved about 55 m north to correct a shift in that sheet measured at the Neilson shaft. No breaker is drawn. Accuracy about 75 m. Not field-verified.",
+                             "confidence": "High for the location, name and opening. The end date is an estimate."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.5484,
+                                 40.7912
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "franklin-colliery-shamokin",
+                             "name": "Franklin Colliery (Shamokin)",
+                             "other_names": [
+                                 "Daniel Webster No. 2 Colliery",
+                                 "Kangaroo Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Cruikshank \u0026 Brother",
+                                 "Bechtel, Kulp \u0026 Company",
+                                 "Lovell \u0026 Booth"
+                             ],
+                             "status_tags": [],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Shamokin",
+                             "operator": "Cruikshank \u0026 Bro. (1868); Jonas Tillet \u0026 Co.; Reyer \u0026 Bro.; Bechtel, Kulp \u0026 Co. (1869); William Brown (1873); McArthur \u0026 Roth; Lovell \u0026 Booth",
+                             "years_active": "1868 - c. 1879",
+                             "year_opened": 1868,
+                             "year_closed": 1879,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated from its last listing in the state tables.",
+                             "status": "Abandoned",
+                             "history": "Cruikshank \u0026 Brother started this small colliery in 1868 at the south end of Shamokin and called it Daniel Webster No. 2. It passed to Jonas Tillet \u0026 Company and then Reyer \u0026 Brother before Bechtel, Kulp \u0026 Company took it in 1869 and renamed it the Franklin. The 1873 state report calls it \"Franklin Colliery, (Kangaroo),\" under William Brown, with 31 workers and about 800 tons a month. Lovell, Booth \u0026 Company mined 10,000 tons in 1875. The 1878 report describes a drift driven 500 yards east on the Big Diamond vein, with 18 people inside and 14 outside. It is not the North Franklin at Trevorton or the Ben Franklin at Doutyville.",
+                             "photos": [
+                                 {
+                                     "url": "photos/franklin-colliery-shamokin-survey-map.webp",
+                                     "caption": "\"Franklin or Daniel Webster No. 2 Colliery\" on the state\u0027s 1880s mine survey, with the Clinton Colliery just north.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), p. 381",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1873 (Franklin (Kangaroo), p. 162)",
+                                     "url": "https://archive.org/details/reportsofinspect1873penn/page/n177/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1875 (output, p. 119)",
+                                     "url": "https://archive.org/details/reportsofinspect1875penn/page/n128/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1878 (Franklin No. 1, pp. 62-63)",
+                                     "url": "https://archive.org/details/reportsofinspect1878penn"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet VI, October 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42990"
+                                 }
+                             ],
+                             "location_note": "Pin is on the drift mouth at the label \"Franklin or Daniel Webster No. 2 Colliery\" on the state\u0027s 1880s mine survey. No breaker is drawn. Accuracy about 50 m. Not field-verified.",
+                             "confidence": "High for the location and names. Bell says Lovell \u0026 Booth had given it up by about 1876, but the state tables list it to 1879."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.5476,
+                                 40.7833
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "frank-gowen-colliery",
+                             "name": "Frank Gowen Colliery (No. 1)",
+                             "other_names": [
+                                 "Frank Gowen No. 1 Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Boughner, Shipp \u0026 Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "marshall-colliery",
+                                     "note": "Frank Gowen No. 2, on the Marshall estate."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Shamokin",
+                             "operator": "Boughner, Shipp \u0026 Co.",
+                             "years_active": "1869 - c. 1872",
+                             "year_opened": 1869,
+                             "year_closed": 1872,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated. The 1873 report lists it as abandoned.",
+                             "status": "Abandoned",
+                             "history": "Boughner, Shipp \u0026 Company opened this colliery in 1869 on the Bellas tract at the south side of Shamokin and named it for Franklin B. Gowen, president of the Reading railroad. In 1870 No. 1 had two drifts and sent out 35 cars a day; a second opening on the Marshall estate, No. 2, sent out 15. The colliery shipped 32,409 tons that year. The 1873 state report already lists it as abandoned.",
+                             "photos": [
+                                 {
+                                     "url": "photos/frank-gowen-colliery-survey-map.webp",
+                                     "caption": "The Frank Gowen No. 1 Colliery on the state\u0027s 1880s mine survey.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), p. 381",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (colliery description, p. 199)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1873 (list of abandoned collieries)",
+                                     "url": "https://archive.org/details/reportsofinspect1873penn"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet VI, October 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42990"
+                                 },
+                                 {
+                                     "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
+                                     "url": "https://oa-psa.libnova.com/view/1102872"
+                                 }
+                             ],
+                             "location_note": "Pin is on the drift mouth above the \"Frank Gowen No. 1 Colliery\" label on the state\u0027s 1880s mine survey (IUPASG_10475), moved about 55 m north to correct a shift in that sheet measured at the Neilson shaft. No breaker is drawn. Accuracy about 75 m. Not field-verified.",
+                             "confidence": "High for the location and opening. Its working life was short and little else has been found."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.552,
+                                 40.7834
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "marshall-colliery",
+                             "name": "Marshall Colliery",
+                             "other_names": [
+                                 "Frank Gowen No. 2 Colliery"
+                             ],
+                             "type": "colliery",
+                             "operators": [
+                                 "Boughner, Shipp \u0026 Company",
+                                 "Reese \u0026 Brothers",
+                                 "Roup \u0026 Shields"
+                             ],
+                             "status_tags": [],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Shamokin",
+                             "operator": "Boughner, Shipp \u0026 Co. (as Frank Gowen No. 2, 1870); Reese \u0026 Bros. (1873); Roup \u0026 Shields (1876)",
+                             "years_active": "c. 1868 - c. 1877",
+                             "year_opened": 1868,
+                             "year_closed": 1877,
+                             "opened_estimated": true,
+                             "opened_estimate_note": "From the 1873 report, which calls it five years in operation.",
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated from its last listing in the state reports.",
+                             "status": "Abandoned",
+                             "history": "A small colliery on William H. Marshall\u0027s land at the southern edge of Shamokin. In 1870 Boughner, Shipp \u0026 Company ran a drift here as their Frank Gowen No. 2. The 1873 state report lists it as the Marshall, under Reese \u0026 Brothers, five years in operation, with a 66-yard slope on the Diamond vein, 20 workers and about 400 tons a month. The original mine was worked out by 1876, when Roup \u0026 Shields opened a new drift and used the old breaker. The last listing found is from 1877.",
+                             "photos": [
+                                 {
+                                     "url": "photos/marshall-colliery-survey-map.webp",
+                                     "caption": "\"Marshall or Frank Gowen No. 2 Colliery\" on the state\u0027s 1880s mine survey.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (Frank Gowen No. 2, p. 199)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1873 (Marshall Colliery, p. 166)",
+                                     "url": "https://archive.org/details/reportsofinspect1873penn/page/n181/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1876 (worked out; new drift opened)",
+                                     "url": "https://archive.org/details/reportsofinspect1876penn"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1877 (last listing)",
+                                     "url": "https://archive.org/details/reportsofinspect1877penn"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet VI, October 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42990"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 }
+                             ],
+                             "location_note": "Pin is on the drift mouth beside the label \"Marshall or Frank Gowen No. 2 Colliery\" on the October 1886 state survey. No breaker is drawn. Accuracy about 50 m. Not field-verified.",
+                             "confidence": "High for the location and the two names. The dates come from the state reports, some read as machine text."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.5527,
+                                 40.785
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "shamokin-colliery",
+                             "name": "Shamokin Colliery",
+                             "type": "colliery",
+                             "operators": [
+                                 "Aucker \u0026 Bower",
+                                 "Weaver \u0026 Martin",
+                                 "Diamond Vein Coal Company"
+                             ],
+                             "status_tags": [],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Shamokin",
+                             "operator": "Aucker \u0026 Bower (1869); Weaver \u0026 Martin; Diamond Vein Coal Co.",
+                             "years_active": "1869 - 1876",
+                             "year_opened": 1869,
+                             "year_closed": 1876,
+                             "status": "Abandoned after its breaker burned in 1876",
+                             "history": "Aucker \u0026 Bower started this small colliery in 1869 on Hays \u0026 Keller land at the south end of Shamokin, close to where the Neilson shaft was sunk 15 years later. Weaver \u0026 Martin soon followed them. In October 1870 the state inspector found one drift on the Diamond vein, a new breaker and four workers. The Diamond Vein Coal Company is credited with 1,383 tons for that year. The breaker burned in the spring of 1876 and work did not resume. The state\u0027s survey labels it \"Shamokin Colliery (Abandoned)\" beside the Neilson. It is not the Cameron colliery, which became the Glen Burn.",
+                             "photos": [
+                                 {
+                                     "url": "photos/shamokin-colliery-survey-map.webp",
+                                     "caption": "\"Shamokin Colliery (Abandoned)\" beside the Neilson Colliery on the state\u0027s 1880s mine survey.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), p. 381",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (colliery description, p. 204)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn/page/n215/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1876 (breaker burned, p. 12)",
+                                     "url": "https://archive.org/details/reportsofinspect1876penn"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet VII, 1880s (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42991"
+                                 },
+                                 {
+                                     "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
+                                     "url": "https://oa-psa.libnova.com/view/1102872"
+                                 }
+                             ],
+                             "location_note": "Pin is at the \"Shamokin Colliery (Abandoned)\" label and workings on the state\u0027s 1880s mine survey. No breaker or opening is marked, so the exact spot is approximate. Accuracy about 100 m. Not field-verified.",
+                             "confidence": "High that it was a separate colliery; medium for the exact spot."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.5601,
+                                 40.783
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "morton-colliery",
+                             "name": "Morton Colliery",
+                             "type": "colliery",
+                             "operators": [
+                                 "Morton, Davis \u0026 Company",
+                                 "Morton \u0026 Company"
+                             ],
+                             "status_tags": [],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Atlas, Mount Carmel Township",
+                             "operator": "Morton, Davis \u0026 Co. (1870); Morton \u0026 Co.",
+                             "years_active": "1870 - c. 1877",
+                             "year_opened": 1870,
+                             "year_closed": 1877,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated from its last listing in the state reports.",
+                             "status": "Abandoned",
+                             "history": "Morton, Davis \u0026 Company started this small colliery in 1870 on Northern Central Railway land west of Mount Carmel. A. Morton is credited with 12,897 tons in 1872. In 1873 Morton \u0026 Company had two drifts, the upper one partly through the old Coal Mountain workings, with 49 workers, about 2,200 tons a month and a 10-horsepower breaker. John Blair was killed there by falling coal on June 23, 1876, when loaded cars he was running jumped the track and knocked out timbers. The 1876 state report lists the colliery as suspended, and the last listing found is from 1877.",
+                             "photos": [
+                                 {
+                                     "url": "photos/morton-colliery-survey-map.webp",
+                                     "caption": "The \"Murray and Mortan Drifts (Abandoned)\" on the state mine survey of July 1886, just west of the Coal Mountain breaker.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (BMSA_4614-001), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), p. 382",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1872 (county tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1872penn/page/n50/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1873 (colliery description, p. 156)",
+                                     "url": "https://archive.org/details/reportsofinspect1873penn/page/n171/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1876 (suspended; death of John Blair)",
+                                     "url": "https://archive.org/details/reportsofinspect1876penn"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet V, July 1886 (Penn State University Libraries)",
+                                     "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42989"
+                                 }
+                             ],
+                             "location_note": "Pin is on the lower of the two drifts labeled \"Murray and Mortan Drifts (Abandoned)\" on the July 1886 state survey. That these are the Morton colliery\u0027s drifts is inferred from the name, the number of drifts and the old workings next to them. Accuracy about 30 m. Not field-verified.",
+                             "confidence": "Medium-high. The name and position fit well, but no source says outright that the labeled drifts were the Morton colliery."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.424,
+                                 40.7973
+                             ]
+                         }
+                     },
+                     {
+                         "type": "Feature",
+                         "properties": {
+                             "id": "margie-franklin-colliery",
+                             "name": "Margie Franklin Colliery",
+                             "type": "colliery",
+                             "operators": [
+                                 "Enterprise Coal Company"
+                             ],
+                             "status_tags": [],
+                             "related": [
+                                 {
+                                     "id": "enterprise-colliery",
+                                     "note": "The same company\u0027s main colliery."
+                                 }
+                             ],
+                             "field": "Western Middle",
+                             "county": "Northumberland County",
+                             "nearest_town": "Excelsior",
+                             "operator": "Enterprise Coal Co. (Thomas Baumgardner and partners)",
+                             "years_active": "c. 1869 - c. 1872",
+                             "year_opened": 1869,
+                             "year_closed": 1872,
+                             "closed_estimated": true,
+                             "closed_estimate_note": "Estimated from its last mention in the state tables. It was abandoned by the mid-1880s.",
+                             "status": "Abandoned; marked so on the state\u0027s 1880s survey",
+                             "history": "A small colliery of the Enterprise Coal Company, south of the Enterprise on the Mahanoy Mountain. The company opened the Lykens Valley veins there and put up a breaker in 1869; Bell\u0027s county history also mentions a start soon after 1865. The state credits it with 1,388 tons in 1870. When the breaker burned, apparently in 1871, it was rebuilt in only 33 days, which Bell called \"a most remarkable feat in breaker building.\" It is still named in the 1872 state tables. The state\u0027s 1880s survey shows two drifts and marks the colliery abandoned.",
+                             "photos": [
+                                 {
+                                     "url": "photos/margie-franklin-colliery-survey-map.webp",
+                                     "caption": "\"Margie Franklin Colliery (Abandoned)\" and its two drifts on the state\u0027s 1880s mine survey.",
+                                     "credit": "Second Geological Survey of Pennsylvania, Western Middle Field mine sheets, 1882-1886 (detail). Scan from the PA Mine Map Atlas (IUPASG_10475), via PASDA. Public domain by age."
+                                 }
+                             ],
+                             "sources": [
+                                 {
+                                     "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), pp. 378, 381 and 384",
+                                     "url": "https://archive.org/details/historyofnorthum00bell"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870 (tonnage table, p. 29)",
+                                     "url": "https://archive.org/details/reportsofinspect1870penn/page/n40/mode/1up"
+                                 },
+                                 {
+                                     "title": "Reports of the Inspectors of Mines of Pennsylvania, 1872 (tonnage table)",
+                                     "url": "https://archive.org/details/reportsofinspect1872penn"
+                                 },
+                                 {
+                                     "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
+                                     "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
+                                 }
+                             ],
+                             "location_note": "Pin is on the two drift mouths beside \"Margie Franklin Colliery (Abandoned)\" on the state\u0027s 1880s mine survey (IUPASG_10475). The breaker\u0027s site is not known. Accuracy about 75 m. Not field-verified.",
+                             "confidence": "High for the location. The history is thin, and the year of the breaker fire is inferred from its place in Bell\u0027s account."
+                         },
+                         "geometry": {
+                             "type": "Point",
+                             "coordinates": [
+                                 -76.498,
+                                 40.7635
                              ]
                          }
                      }
