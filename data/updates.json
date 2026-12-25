@@ -1,6 +1,23 @@
 {
   "updates": [
     {
+      "date": "2026-12-25T08:49:08-05:00",
+      "title": "41 names that were hidden in the registers",
+      "items": [
+        { "text": "35 people killed at Natalie from 1927 to 1943 are now in the memorial. The state registers list them under Colonial, the breaker that replaced the old one at Natalie.", "link": "index.html#natalie-colliery" },
+        { "text": "Two more were found for the St. Nicholas breaker, and four for Big Mountain, Burnside, Glen Burn and Locustdale who were marked as injured but later died.", "link": "memorial.html" }
+      ]
+    },
+    {
+      "date": "2026-12-25T08:45:52-05:00",
+      "title": "178 more names in the memorial",
+      "items": [
+        { "text": "96 people were found in the state accident registers under misspelled or older mine names, such as \"Mahoney City\" and Packer No. 3. Weston and Mahanoy City gained the most.", "link": "memorial.html" },
+        { "text": "82 people from the state reports whose names or dates differ from one table to another have been checked and added. Where the difference matters, a note gives the other version." },
+        { "text": "Stray marks were cleaned out of the descriptions of about 90 older entries." }
+      ]
+    },
+    {
       "date": "2026-12-25T08:32:48-05:00",
       "title": "2,121 more names in the memorial",
       "items": [
