@@ -457,14 +457,34 @@
                                                            },
                                                            {
                                                                "url":  "photos/scott-panorama.jpg",
-                                                               "caption":  "Panoramic view of the colliery with the town beyond.",
-                                                               "credit":  "Newspaper halftone; the newspaper is not identified. Original source unknown."
+                                                               "caption":  "Panoramic view of the colliery with the town beyond, 1915.",
+                                                               "credit":  "Coal Age, Nov. 20, 1915, p. 842, via Internet Archive (https://archive.org/details/coalage8191unse/page/n859). Public domain (published in the US before 1931)."
                                                            },
                                                            {
                                                                "url":  "photos/scott-sanborn-1920.webp",
                                                                "caption":  "Sanborn fire-insurance map of the Scott Colliery plant, September 1920: the breaker building with its pump and engine house, the boiler house, mine hoists, fan house, lamp house, wash house (\"Bath Ho.\"), emergency hospital, office and supply house, and the \"Scott Br.\" railroad, with the waste dump to the east.",
                                                                "credit":  "Sanborn Map Company, \"Kulpmont, Northumberland County, Pennsylvania,\" September 1920, sheet 4 (cropped). Library of Congress, Geography and Map Division (https://www.loc.gov/item/sanborn07751_001/). Public domain."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/scott-colliery-coal-age-1921-1.webp",
+                                              "caption": "Scott Colliery breaker at Kulpmont, 1921.",
+                                              "credit": "Coal Age, July 28, 1921, p. 127, via Internet Archive (https://archive.org/details/coalage2019unse/page/n138). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/scott-colliery-coal-age-1921-2.webp",
+                                              "caption": "Box chutes inside the Scott breaker, 1921.",
+                                              "credit": "Coal Age, July 28, 1921, p. 128, via Internet Archive (https://archive.org/details/sim_coal-age_1921-07-28_20_4/page/n3). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/scott-colliery-coal-age-1921-3.webp",
+                                              "caption": "Conveyor lowering chestnut coal inside the Scott breaker, 1921.",
+                                              "credit": "Coal Age, July 28, 1921, p. 129, via Internet Archive (https://archive.org/details/sim_coal-age_1921-07-28_20_4/page/n4). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/scott-colliery-coal-age-1915-panorama-joined-4.webp",
+                                              "caption": "The same 1915 panorama in a clearer copy, joined from two facing pages. The page fold hides one smokestack.",
+                                              "credit": "Coal Age, Nov. 20, 1915, p. 842, via Internet Archive (https://archive.org/details/coalage8191unse/page/n859). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "operator":  "Susquehanna Coal Company (1894–1917); Susquehanna Collieries Company (1917–1922); Susquehanna Collieries Co., M.A. Hanna subsidiary (1922–1928)",
                                             "years_active":  "1898–1928",
@@ -545,14 +565,24 @@
                                                                "url":  "photos/sayre-sayre-colliery-36.webp",
                                                                "caption":  "Sayre Colliery, 1926",
                                                                "credit":  "Photograph, 1926. Original source unknown. Via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sayre_colliery.jpg). Marked public domain."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/sayre-colliery-emj-1908-1.webp",
+                                              "caption": "The surface plant of Sayre Colliery, 1908.",
+                                              "credit": "Engineering and Mining Journal, March 28, 1908, via Internet Archive (https://archive.org/details/sim_engineering-and-mining-journal_1908-03-28_85_13/page/n75). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/sayre-colliery-coal-age-1920-1.webp",
+                                              "caption": "Oven built at Sayre Colliery to dry electric motors after the 1920 flood.",
+                                              "credit": "Coal Age, Sept. 9, 1920, p. 540, via Internet Archive (https://archive.org/details/sim_coal-age_1920-09-09_18_11/page/n17). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "operator":  "Lehigh Valley Coal Company",
                                             "years_active":  "c. 1905–1931 (deep mining; last listed in the 1931 state table)",
                                             "year_opened":  1905,
                                             "year_closed":  1931,
                                             "status":  "Partly redeveloped (Den-Mar Gardens, Route 61 commercial sites); surface mining continues as Mallard Contracting Sayre Mine",
-                                            "history":  "Named for Lehigh Valley Railroad vice president and chief engineer Robert H. Sayre, the colliery was developed by the Lehigh Valley Coal Company to replace the neighboring Mount Carmel (Stuartville) Colliery, which was abandoned in 1905. A deep vertical shaft sunk north of the old workings opened new sections of the Mammoth Vein, and the Lehigh Valley Railroad carried its coal to eastern markets. In 1906 the state inspector reported that the new Sayre breaker could prepare 1,800 tons in a nine-hour day, using 32 Lehigh Valley jigs. In 1913 the company ran a power line from Sayre to the Sioux No. 3 slope to drive its underground haulage, and in 1917 it finished a tunnel from the north-dip Mammoth to the south-dip Skidmore vein to mine the Skidmore under old Stuartsville. Deep mining ended around 1930–31 (the state table last lists the Lehigh Valley's Sayre colliery in 1931, with 140,068 tons, and after that only \"Sayre Banks\" in 1933 and 1935 and a \"Sayre Strip\" in 1938), when the company shut its Western Middle Field operations as Depression-era prices fell and pumping costs mounted. In the 1960s Robert Kerris Sr. and Ed Helfrick acquired the property for strip mining. Parts of the land later became the Den-Mar Gardens neighborhood and commercial sites along Route 61.",
+                                            "history":  "Named for Lehigh Valley Railroad vice president and chief engineer Robert H. Sayre, the colliery was developed by the Lehigh Valley Coal Company to replace the neighboring Mount Carmel (Stuartville) Colliery, which was abandoned in 1905. A deep vertical shaft sunk north of the old workings opened new sections of the Mammoth Vein, and the Lehigh Valley Railroad carried its coal to eastern markets. The shaft was begun in November 1903 and finished in January 1907, and the new breaker replaced those at Mount Carmel, Sioux and Bellmore. In 1906 the state inspector reported that the new Sayre breaker could prepare 1,800 tons in a nine-hour day, using 32 Lehigh Valley jigs. In 1913 the company ran a power line from Sayre to the Sioux No. 3 slope to drive its underground haulage, and in 1917 it finished a tunnel from the north-dip Mammoth to the south-dip Skidmore vein to mine the Skidmore under old Stuartsville. Deep mining ended around 1930–31 (the state table last lists the Lehigh Valley\u0027s Sayre colliery in 1931, with 140,068 tons, and after that only \"Sayre Banks\" in 1933 and 1935 and a \"Sayre Strip\" in 1938), when the company shut its Western Middle Field operations as Depression-era prices fell and pumping costs mounted. In the 1960s Robert Kerris Sr. and Ed Helfrick acquired the property for strip mining. Parts of the land later became the Den-Mar Gardens neighborhood and commercial sites along Route 61.",
                                             "photo_url":  "https://en.wikipedia.org/wiki/Special:FilePath/Sayre_colliery.jpg",
                                             "photo_caption":  "",
                                             "photo_credit":  "Unknown photographer, 1926, via Wikipedia (File:Sayre_colliery.jpg). Public domain in the United States (published before 1931).",
@@ -580,7 +610,11 @@
                                                             {
                                                                 "title":  "Pennsylvania Department of Mines, Anthracite Division, Annual Reports 1931-1945 (bound volume), 1931 and 1932, District 22",
                                                                 "url":  "https://archive.org/details/paanthdvrpts193145_images/page/n27/mode/1up"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Engineering and Mining Journal, March 28, 1908 (Sayre Colliery)",
+                                              "url": "https://archive.org/details/sim_engineering-and-mining-journal_1908-03-28_85_13/page/n77"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker. \"Breaker\" drawn east of the shaft under \"Abandoned Sayre Colliery\" on property map BMSA_1057-001_A; the same sheet puts the shaft within 30 m of the earlier shaft pin. Accuracy about 30-50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.80352, -76.40203)."
                                         }
@@ -612,6 +646,16 @@
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Mount Carmel (Mount Carmel Township, on Locust Mountain south of the borough)",
                                             "photos":  [
+                                          {
+                                              "url": "photos/reliance-colliery-bpl-leventhal-1884-1.webp",
+                                              "caption": "Reliance Colliery in 1884, with its breaker, railroad sidings and company houses.",
+                                              "credit": "Detail from \"Mt. Carmel, Pennsylvania,\" O. H. Bailey \u0026 Co., Boston, 1884. Norman B. Leventhal Map \u0026 Education Center, Boston Public Library (https://collections.leventhalmap.org/search/commonwealth:wd3768779). Public domain by age."
+                                          },
+                                          {
+                                              "url": "photos/reliance-colliery-colliery-engineer-1914-stripping-2.webp",
+                                              "caption": "Strip mining at Reliance Colliery, 1914, with a steam shovel, drillers and a small locomotive.",
+                                              "credit": "The Colliery Engineer, June 1914, p. 655, via Internet Archive (https://archive.org/details/collieryengineer34londuoft/page/n696). Public domain (published in the US before 1931)."
+                                          },
                                                            {
                                                                "url":  "photos/reliance-reliance-breaker-35.webp",
                                                                "caption":  "Reliance breaker, drawn on a county map published in 1875.",
@@ -778,8 +822,8 @@
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-gap-engraving.jpg",
-                                                               "caption":  "\"Gap Colliery \u0026 Breaker\" (engraving). The Gap was the site\u0027s earliest name.",
-                                                               "credit":  "19th-century engraving; the book or atlas it came from is not identified. Original source unknown. Public domain in the U.S. by age."
+                                                               "caption":  "\"Gap Colliery \u0026 Breaker\" (engraving, 1858). The Gap was the site\u0027s earliest name.",
+                                                               "credit":  "J. A. J. Cummings, map of Northumberland County, 1858. Pennsylvania State Archives, MG-11, Map 78 (https://www.phmc.state.pa.us/Bah/DAM/mg/di/m011/Map0078Interface.html). Public domain by age."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-breaker-culm-bank.jpg",
@@ -809,12 +853,12 @@
                                                            {
                                                                "url":  "photos/glen-burn-mine-car.jpg",
                                                                "caption":  "Miners in a mine car at the mouth of the slope.",
-                                                               "credit":  "Photograph print. Original source unknown."
+                                                               "credit":  "Photograph print. Also at the Shamokin Online Museum (https://shamokinhistory.org/cameron-colliery-photos/). Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-locomotive.jpg",
-                                                               "caption":  "Miners on an underground mine locomotive.",
-                                                               "credit":  "Photograph print. Original source unknown."
+                                                               "caption":  "Miners on an underground mine locomotive. The Shamokin Online Museum captions it \"Glen Burn Colliery #12 Tunnel.\"",
+                                                               "credit":  "Photograph print. Also at the Shamokin Online Museum (https://shamokinhistory.org/cameron-colliery-photos/). Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-coal-face.jpg",
@@ -829,7 +873,7 @@
                                                            {
                                                                "url":  "photos/glen-burn-mine-tour.jpg",
                                                                "caption":  "Visitors in hard hats on the public mine tour car, under a sign reading \"Glen Burn Mine: World\u0027s 1st Tour of a Working Anthracite Mine.\"",
-                                                               "credit":  "Press-style photograph print, 1960s. Original source unknown."
+                                                               "credit":  "Press-style photograph print, 1960s. Also at the Shamokin Online Museum (https://shamokinhistory.org/photos-of-the-glen-burn-mine-tour/). Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/glen-burn-0126a-20.webp",
@@ -845,7 +889,17 @@
                                                                "url":  "photos/glen-burn-the-old-and-new-at-cameron-colliery-old-and-n-1937.webp",
                                                                "caption":  "The Old and New at Cameron Colliery: old and new breakers side by side, 1937",
                                                                "credit":  "Coal Age, April 1937, cover. Via Internet Archive (https://archive.org/details/sim_coal-age_1937-04_42_4/page/n0). Photographer not named; copyright status not confirmed (1937 magazine, likely not renewed)."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/glen-burn-colliery-coal-age-1914-cameron-panorama-joined-3.webp",
+                                              "caption": "Cameron Colliery, later Glen Burn, in 1914.",
+                                              "credit": "Coal Age, March 28, 1914, pp. 526-527, via Internet Archive (https://archive.org/details/coalage5191unse/page/n497). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/glen-burn-colliery-colliery-engineer-1913-cameron-bath-house-4.webp",
+                                              "caption": "The miners\u0027 bath house at Cameron Colliery, built in 1912.",
+                                              "credit": "The Colliery Engineer, July 1913, p. 679, via Internet Archive (https://archive.org/details/collieryengineer33londuoft/page/n694). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "operator":  "Mineral Railroad \u0026 Mining Co. (Pennsylvania Railroad / Northern Central), to 1917; Susquehanna Coal Co., to 1917; Susquehanna Collieries Co., 1917–1930s; Stevens Coal Co. (lessee), 1930s–1940; Susquehanna, 1940–1966; Kerris \u0026 Helfrick Inc., 1966–c.1970; independent operator (unconfirmed), late 1980s–c.1995",
                                             "years_active":  "c. 1836/37–1970 (deep mining); known as Cameron Colliery 1862/64–1940, Glen Burn from 1940",
@@ -1105,7 +1159,7 @@
                                             "year_opened":  1867,
                                             "year_closed":  1889,
                                             "status":  "Abandoned by Philadelphia \u0026 Reading shortly after a May 31, 1889 gas explosion; site later used as a smallpox isolation center around the turn of the century; the Greenback Patch community has entirely disappeared",
-                                            "history":  "Robertson, Guiterman & Company leased the Brady tract, two and a half miles east of Shamokin, and started the Greenback colliery in 1867. A later local reminiscence says the colliery and its \"mine patch\" were named after the Greenback Party, then a rising political movement. In 1870 the Greenback colliery, on the Brady Coal Company estate three miles east of Shamokin, was described as four years in operation, with a slope 65 yards deep on the Mammoth vein pitching 47 degrees; Colter & Gorman were the operators in 1871. In 1882 the slope was sunk another 73-yard lift and tunnels were driven south to the Skidmore and Buck Mountain veins, and a 12-foot fan and a 60-horsepower hoisting engine followed. A fire in the No. 9 vein water-level gangway in 1890 was put out by turning water into the mine for several days. In size it compared with the Benjamin Franklin, Buck Ridge, and Garfield collieries. It was considered hazardous from the start because of free gas, with frequent gas explosions caused by open-flame lighting. Early settlers were German Catholics who later resettled in Shamokin; in the late 1880s some of the area's first Ukrainian immigrants settled there instead. At its height the patch held about 10 two-family wooden-frame homes and a public school (no churches; union religious services were held in the schoolhouse), and two passenger trains stopped there daily besides the local miners' trains. The Philadelphia & Reading Coal and Iron Company had purchased the colliery shortly before August 21, 1884, when a gas explosion/asphyxiation disaster killed eight men while crews worked to flood the adjoining, burning Buck Ridge mine — the two collieries' underground workings connected. On May 31, 1889, the day of the Johnstown Flood, a second gas explosion in the Greenback Slope injured 22 men; Philadelphia & Reading abandoned the Greenback mine shortly afterward, around 1889. The same account states Buck Ridge Colliery was abandoned at the same time, for the same reason — see the note on Buck Ridge's entry, since this conflicts with another source's claim of a c. 1900 Buck Ridge abandonment. The miners who lost work slowly moved elsewhere, and the patch was later used as an isolation center during a smallpox epidemic around the turn of the century. Nothing of Greenback remains today. The state mine inspectors' tonnage table for 1872 credits it with 25,537 tons mined that year, with Guiterman & Gorman as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Greenback under Guiterman, Gorman \u0026 Co., with 18,966 tons shipped in 1870.",
+                                            "history":  "Robertson, Guiterman \u0026 Company leased the Brady tract, two and a half miles east of Shamokin, and started the Greenback colliery in 1867. A later local reminiscence says the colliery and its \"mine patch\" were named after the Greenback Party, then a rising political movement. In 1870 the Greenback colliery, on the Brady Coal Company estate three miles east of Shamokin, was described as four years in operation, with a slope 65 yards deep on the Mammoth vein pitching 47 degrees; Colter \u0026 Gorman were the operators in 1871. In 1882 the slope was sunk another 73-yard lift and tunnels were driven south to the Skidmore and Buck Mountain veins, and a 12-foot fan and a 60-horsepower hoisting engine followed. A fire in the No. 9 vein water-level gangway in 1890 was put out by turning water into the mine for several days. In size it compared with the Benjamin Franklin, Buck Ridge, and Garfield collieries. It was considered hazardous from the start because of free gas, with frequent gas explosions caused by open-flame lighting. Early settlers were German Catholics who later resettled in Shamokin; in the late 1880s some of the area\u0027s first Ukrainian immigrants settled there instead. At its height the patch held about 10 two-family wooden-frame homes and a public school (no churches; union religious services were held in the schoolhouse), and two passenger trains stopped there daily besides the local miners\u0027 trains. The Philadelphia \u0026 Reading Coal and Iron Company had purchased the colliery shortly before August 21, 1884, when a gas explosion/asphyxiation disaster killed eight men while crews worked to flood the adjoining, burning Buck Ridge mine — the two collieries\u0027 underground workings connected. On May 31, 1889, the day of the Johnstown Flood, a second gas explosion in the Greenback Slope injured 22 men; Philadelphia \u0026 Reading abandoned the Greenback mine shortly afterward, around 1889. The same account states Buck Ridge Colliery was abandoned at the same time, for the same reason — see the note on Buck Ridge\u0027s entry, since this conflicts with another source\u0027s claim of a c. 1900 Buck Ridge abandonment. The miners who lost work slowly moved elsewhere, and the patch was later used as an isolation center during a smallpox epidemic around the turn of the century. In 1928 its old bank of 500,000 tons was being shipped to Ashland for cleaning. Nothing of Greenback remains today. The state mine inspectors\u0027 tonnage table for 1872 credits it with 25,537 tons mined that year, with Guiterman \u0026 Gorman as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Greenback under Guiterman, Gorman \u0026 Co., with 18,966 tons shipped in 1870.",
                                             "confidence":  "Medium. The 1884 disaster is well-documented (contemporary NYT report + state annual report). The 1867 start is from Bell's 1891 county history and fits the 1870 inspector's \"four years in operation\". The rest — naming, demographics, the 1889 explosion and abandonment, and the smallpox-isolation use — comes from a single reader-submitted reminiscence published decades after the fact in a local-history newspaper column. It's detailed and specific (a dated event, a named contributor), which is worth more than an anonymous claim, but it is still one uncorroborated secondary account, not a contemporary record. Treat the 1889 closure as credible but not certain.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -1143,7 +1197,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Anthracite Culm and Silt (Pennsylvania state report, 1928), p. 111 (Greenback bank)",
+                                              "url": "https://archive.org/details/anthraciteculmsi0000vari/page/n114"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn beside \"Greenback Colliery, P. \u0026 R. C. \u0026 I. Co. (Abandoned), Breaker torn down\" on the state\u0027s 1880s mine survey (IUPASG_10475 in the PA Mine Map Atlas; also Mine Sheet VI, October 1886). Accuracy about 50-75 m. Not field-verified. Moved Dec 2026 from 40.77865, -76.53200, about 1.2 km west: that pin marked unnamed \"Breaker Ruins\" on BMSA_4966 and BMSA_8190-002, and the 1886 survey shows the Buck Ridge breaker there."
                                         }
@@ -1186,18 +1244,68 @@
                                                            {
                                                                "url":  "photos/burnside-lawn-sign.jpg",
                                                                "caption":  "\"Burnside Colliery\" spelled out on the hillside lawn, with railroad boxcars and mules in the foreground.",
-                                                               "credit":  "Photograph print, about 1910s–20s (one of a set of three Burnside views). Original source unknown."
+                                                               "credit":  "One of three neighboring frames of a panorama printed in Coal Age, Feb. 19, 1920, pp. 340-341, via Internet Archive (https://archive.org/details/sim_coal-age_1920-02-19_17_8/page/n1). Matched by eye. Public domain (published in the US before 1931)."
                                                            },
                                                            {
                                                                "url":  "photos/burnside-headframe.jpg",
                                                                "caption":  "Headframe with mine cars, railroad boxcars and steam pipes in the foreground.",
-                                                               "credit":  "Photograph print, about 1910s–20s (one of a set of three Burnside views). Original source unknown."
+                                                               "credit":  "One of three neighboring frames of a panorama printed in Coal Age, Feb. 19, 1920, pp. 340-341, via Internet Archive (https://archive.org/details/sim_coal-age_1920-02-19_17_8/page/n1). Matched by eye. Public domain (published in the US before 1931)."
                                                            },
                                                            {
                                                                "url":  "photos/burnside-buildings.jpg",
                                                                "caption":  "Colliery buildings and steam pipes along the wooded hillside.",
-                                                               "credit":  "Photograph print, about 1910s–20s (one of a set of three Burnside views). Original source unknown."
-                                                           }
+                                                               "credit":  "One of three neighboring frames of a panorama printed in Coal Age, Feb. 19, 1920, pp. 340-341, via Internet Archive (https://archive.org/details/sim_coal-age_1920-02-19_17_8/page/n1). Matched by eye. Public domain (published in the US before 1931)."
+                                                           },
+                                          {
+                                              "url": "photos/burnside-colliery-coalage1917-1.webp",
+                                              "caption": "The breaker at Burnside Colliery, 1917.",
+                                              "credit": "Coal Age, March 31, 1917, p. 560, via Internet Archive (https://archive.org/details/sim_coal-age_1917-03-31_11_13/page/n17). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/burnside-colliery-coalage1912-1.webp",
+                                              "caption": "The new car haul at the Burnside breaker, 1912.",
+                                              "credit": "Coal Age, Feb. 17, 1912, p. 605, via Internet Archive (https://archive.org/details/sim_coal-age_1912-02-17_1_19/page/n8). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/burnside-colliery-coalage1912-2.webp",
+                                              "caption": "The Burnside breaker with its older parallel tracks, printed 1912.",
+                                              "credit": "Coal Age, Feb. 17, 1912, p. 606, via Internet Archive (https://archive.org/details/sim_coal-age_1912-02-17_1_19/page/n9). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/burnside-colliery-mines-and-minerals-1911-1.webp",
+                                              "caption": "Burnside Colliery, 1911.",
+                                              "credit": "Mines and Minerals, April 1911, p. 537, via Internet Archive (https://archive.org/details/collieryengineer31scrauoft/page/n552). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/burnside-colliery-coalage1920-1a.webp",
+                                              "caption": "Panorama of the Burnside surface plant, 1920 (left half).",
+                                              "credit": "Coal Age, Feb. 19, 1920, pp. 340-341, via Internet Archive (https://archive.org/details/sim_coal-age_1920-02-19_17_8/page/n1). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/burnside-colliery-coalage1920-1b.webp",
+                                              "caption": "Panorama of the Burnside surface plant, 1920 (right half).",
+                                              "credit": "Coal Age, Feb. 19, 1920, pp. 340-341, via Internet Archive (https://archive.org/details/sim_coal-age_1920-02-19_17_8/page/n2). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/burnside-colliery-coalage1920-10.webp",
+                                              "caption": "The Burnside breaker and car hoist, 1920.",
+                                              "credit": "Coal Age, Feb. 19, 1920, p. 346, via Internet Archive (https://archive.org/details/sim_coal-age_1920-02-19_17_8/page/n7). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/burnside-colliery-coalage1920-3.webp",
+                                              "caption": "The mine hospital at Burnside, cut in solid rock, 1920.",
+                                              "credit": "Coal Age, Feb. 19, 1920, p. 341, via Internet Archive (https://archive.org/details/sim_coal-age_1920-02-19_17_8/page/n2). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/burnside-colliery-coalage1920-4.webp",
+                                              "caption": "Concrete arches on the bottom level at Burnside, 1920.",
+                                              "credit": "Coal Age, Feb. 19, 1920, p. 342, via Internet Archive (https://archive.org/details/sim_coal-age_1920-02-19_17_8/page/n3). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/burnside-colliery-coalage1920-7.webp",
+                                              "caption": "The underground mule stable at Burnside, 1920.",
+                                              "credit": "Coal Age, Feb. 19, 1920, p. 344, via Internet Archive (https://archive.org/details/sim_coal-age_1920-02-19_17_8/page/n5). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "operator":  "Stephen Bittenbender Son \u0026 Co. (1863–1871); Isaac May \u0026 Co. (1871–1878); Philadelphia \u0026 Reading Coal and Iron Co. (1878–1933)",
                                             "years_active":  "1863–1933",
@@ -1264,14 +1372,24 @@
                                                            },
                                                            {
                                                                "url":  "photos/bear-valley-breaker-boys.webp",
-                                                               "caption":  "Workers posed with a sign reading \"Bear Valley Breaker Boys, 100% Goggles.\"",
-                                                               "credit":  "Photograph print. Original source unknown."
+                                                               "caption":  "Workers posed with a sign reading \"Bear Valley Breaker Boys, 100% Goggles,\" likely early 1920s.",
+                                                               "credit":  "Photograph print; printed in the Pottsville Republican Herald. Date estimated by the Pennsylvania Department of Environmental Protection (https://files.dep.state.pa.us/Mining/Abandoned%20Mine%20Reclamation/AbandonedMinePortalFiles/Award2022/2022Nomination.pdf). Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/bear-valley-lumber-yard.jpg",
                                                                "caption":  "Mine timber stacked in the yard below the breaker, with a Pennsylvania Railroad car in the foreground.",
                                                                "credit":  "Photograph print. Original source unknown."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/bear-valley-colliery-colliery-engineer-1914-stripping-1.webp",
+                                              "caption": "Old chambers uncovered by strip mining at Bear Valley, 1914.",
+                                              "credit": "The Colliery Engineer, June 1914, p. 658, via Internet Archive (https://archive.org/details/collieryengineer34londuoft/page/n699). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/bear-valley-colliery-colliery-engineer-1914-dumping-car-2.webp",
+                                              "caption": "A 20-ton electric rock car at Bear Valley, 1914.",
+                                              "credit": "The Colliery Engineer, July 1914, p. 765, via Internet Archive (https://archive.org/details/collieryengineer34londuoft/page/n808). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "operator":  "Shamokin and Bear Valley Coal Co. (1863–1870, lessees Booth, Loeb \u0026 Foltz then Heim/Goodwill \u0026 Co.); Philadelphia \u0026 Reading Coal and Iron Co. (1873/1878–1938); Bear Valley Coal Co. (1938–1939)",
                                             "years_active":  "1863–1939 (deep mining); surface stripping resumed during WWII",
@@ -1355,7 +1473,12 @@
                                                                "url":  "photos/buck-ridge-drift-mouth-stereoview.webp",
                                                                "caption":  "\"1221. Drift Mouth, Buck Ridge Breaker.\" Mules hauling loaded coal cars out of the drift entrance, with men riding the cars. Stereoview on an \"American Scenery\" mount (title printed on the card).",
                                                                "credit":  "Stereoview, publisher not printed on the card. Robert N. Dennis collection of stereoscopic views, New York Public Library, digital ID G91F316_012F (https://digitalcollections.nypl.org). Public domain."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/buck-ridge-colliery-flickr-peachhead-1.webp",
+                                              "caption": "\"Coal Shutes, Buck Ridge Breaker,\" probably 1870s (stereoview no. 1208).",
+                                              "credit": "C. W. Woodward, publisher, Rochester, N.Y. Via peachhead on Flickr (https://www.flickr.com/photos/peachhead/969431713). Public domain by age."
+                                          }
                                                        ],
                                             "operator":  "Operator before 1884 not established; Philadelphia \u0026 Reading Coal and Iron Co. owned it through at least 1884, abandoned it either c. 1889 (per one source) or c. 1900 (per another, conflicting source); Buck Ridge Coal Mining Co. (1903–mid-1920s, incorporated 1911, bought the property 1923); later Puritan Coal Mining Co.; Junior Coal Co. (1931–32)",
                                             "years_active":  "1864 – 1931/32 (abandoned by the Philadelphia & Reading in 1900; reopened in 1903)",
@@ -1456,8 +1579,8 @@
                                                            },
                                                            {
                                                                "url":  "photos/luke-fidler-postcard.jpg",
-                                                               "caption":  "\"Luke Fidler Colliery, Shamokin, Pa.\" (hand-colored postcard).",
-                                                               "credit":  "Hand-colored postcard; publisher not shown. Original source unknown."
+                                                               "caption":  "\"Luke Fidler Colliery, Shamokin, Pa.\" (hand-colored postcard, made from Myron Thomas\u0027s 1905 card).",
+                                                               "credit":  "Hand-colored version of the 1905 postcard published by Myron Thomas, Shamokin (https://www.loc.gov/item/2025675026/); publisher of the colored card not shown."
                                                            },
                                                            {
                                                                "url":  "photos/luke-fidler-overview.jpg",
@@ -1478,7 +1601,22 @@
                                                                "url":  "photos/luke-fidler-silt-bank-at-susquehanna-collieries-company-29.webp",
                                                                "caption":  "Silt bank at Luke Fidler Colliery, Susquehanna Collieries Company",
                                                                "credit":  "Photograph, Summer 1926. Pennsylvania Geological Survey, via POWER Library PA Photos and Documents (https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aspgsl-photo_1820). Rights not stated; check with the Pennsylvania Geological Survey before reuse."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/luke-fidler-colliery-nypl-1.webp",
+                                              "caption": "\"Dirt heap at Luke Fidler Breaker,\" probably 1870s (stereoview no. 1217).",
+                                              "credit": "C. W. Woodward series. Robert N. Dennis collection of stereoscopic views, New York Public Library (https://digitalcollections.nypl.org/items/510d47e0-9fa7-a3d9-e040-e00a18064a99). Public domain by age."
+                                          },
+                                          {
+                                              "url": "photos/luke-fidler-colliery-coalage1915-1.webp",
+                                              "caption": "The Luke Fidler ambulance and first-aid men at Edgewood Park, September 25, 1915.",
+                                              "credit": "Coal Age, Oct. 9, 1915, p. 598, via Internet Archive (https://archive.org/details/sim_coal-age_1915-10-09_8_15/page/n19). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/luke-fidler-colliery-loc-1.webp",
+                                              "caption": "\"Shamokin, Pa. Luke Fidler, Colliery\" (postcard), 1905. The hand-colored card above was made from this view.",
+                                              "credit": "Postcard published by Myron Thomas, Shamokin, 1905. Library of Congress Prints and Photographs Division (https://www.loc.gov/item/2025675026/). No known restrictions on publication."
+                                          }
                                                        ],
                                             "operator":  "Susquehanna Coal Company (one of seven mines it ran in the county, through 1917); Susquehanna Collieries Company (1917–December 1928)",
                                             "years_active":  "1850 – December 1928",
@@ -1585,7 +1723,22 @@
                                                                "url":  "photos/henry-clay-general-view-1905.webp",
                                                                "caption":  "\"General view of the Henry Clay Colliery, Shamokin, Pa.\" The colliery in its valley, seen from the hillside (postcard no. 5791).",
                                                                "credit":  "The Rotograph Co., copyright 1905. Library of Congress Prints and Photographs Division, LC-DIG-pcrd-1a13074 (https://www.loc.gov/item/2025675025/). No known restrictions on publication."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/henry-clay-colliery-coal-age-1913-boiler-explosion-1.webp",
+                                              "caption": "Crowds in the wreckage after the Henry Clay boiler explosion of October 11, 1894.",
+                                              "credit": "Coal Age, Nov. 22, 1913, p. 766, via Internet Archive (https://archive.org/details/coalage4191unse/page/n847). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/henry-clay-colliery-locomotive1894-1.webp",
+                                              "caption": "Men standing among the burst boilers at Henry Clay, October 1894.",
+                                              "credit": "The Locomotive, December 1894, p. 177, via Internet Archive (https://archive.org/details/locomotive15hart/page/n184). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/henry-clay-colliery-locomotive1894-2.webp",
+                                              "caption": "General view of the ruins at Henry Clay, October 1894.",
+                                              "credit": "The Locomotive, December 1894, p. 179, via Internet Archive (https://archive.org/details/locomotive15hart/page/n186). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "operator":  "John Douty \u0026 Son (1849–1852); Bird Douty \u0026 Company (1852–1855, failed); Douty \u0026 Baumgartner (leased 1856, breaker built 1859); Fulton Coal Company / Hass \u0026 Bower (1860–1862); Robert Ammerman \u0026 Company (1862–1868, J.B. Douty as agent); Robertson, Gutterman \u0026 Company (1868–1873); J. Langdon, Fulton \u0026 Company (1873–1885); Philadelphia \u0026 Reading Coal and Iron Company (1885–1933)",
                                             "years_active":  "1849–1939 (breaker dismantled); breaker operated 1886–1932, mine pumping stopped November 1933",
@@ -1662,7 +1815,7 @@
                                             "closed_estimated":  true,
                                             "closed_estimate_note":  "Estimated 1933. Sterling\u0027s coal went through the Henry Clay breaker from 1887, and its workings were reached through the Henry Clay mine. Philadelphia \u0026 Reading stopped pumping and abandoned the Henry Clay operation in November 1933. Sterling\u0027s workings were still being protected from Burnside\u0027s water earlier that year, so it most likely closed with Henry Clay. No record names Sterling\u0027s own closing date.",
                                             "status":  "Adjoined the Burnside Colliery workings; in 1933 a drainage tunnel was driven to keep Burnside\u0027s water from flowing into Sterling\u0027s workings",
-                                            "history":  "The state mine inspector listed the Sterling (also spelled Stirling) Colliery as a new colliery in 1876: a double-track slope at Burnside, sunk through the western workings of the Henry Clay Colliery and carried 120 yards below the Henry Clay gangway level. Its working gangways ran east and west, and it took over the western end of Henry Clay\u0027s workings. By 1878 it was run by Kendrick \u0026 Fulton on Philadelphia \u0026 Reading Coal \u0026 Iron Company land at Carbon Run, about a mile south of Shamokin. In 1879 a new 100-yard lift was sunk on the north dip of the No. 9 (Twin) vein. From November 22, 1886, its coal went to the rebuilt Henry Clay breaker, along with coal from Big Mountain and Peerless. Later improvements included an 18-foot suction fan and a new pump room (1889), a rebuilt pumping plant (1891), and an air shaft sunk in 1893, during which pumpman Thomas Jenkins was killed by a gas explosion. Under the Philadelphia \u0026 Reading the work went deeper: a fourth lift, a 686-foot slope in the No. 5 vein (1912), and a 738-foot underground slope worked by an electric hoist (1914). A 1907 generator lit both Burnside and Stirling, and the inspectors kept reporting Stirling as its own colliery through at least 1918. When Burnside\u0027s pumps were stopped in 1933, a drainage tunnel was driven to keep Burnside\u0027s water out of the adjoining Sterling workings.",
+                                            "history":  "The state mine inspector listed the Sterling (also spelled Stirling) Colliery as a new colliery in 1876: a double-track slope at Burnside, sunk through the western workings of the Henry Clay Colliery and carried 120 yards below the Henry Clay gangway level. Its working gangways ran east and west, and it took over the western end of Henry Clay\u0027s workings. By 1878 it was run by Kendrick \u0026 Fulton on Philadelphia \u0026 Reading Coal \u0026 Iron Company land at Carbon Run, about a mile south of Shamokin. In 1879 a new 100-yard lift was sunk on the north dip of the No. 9 (Twin) vein. From November 22, 1886, its coal went to the rebuilt Henry Clay breaker, along with coal from Big Mountain and Peerless. Later improvements included an 18-foot suction fan and a new pump room (1889), a rebuilt pumping plant (1891), and an air shaft sunk in 1893, during which pumpman Thomas Jenkins was killed by a gas explosion. Under the Philadelphia \u0026 Reading the work went deeper: a fourth lift, a 686-foot slope in the No. 5 vein (1912), and a 738-foot underground slope worked by an electric hoist (1914). By 1912 the Stirling slope was also sending 250 cars of coal a day to the Burnside breaker. A 1907 generator lit both Burnside and Stirling, and the inspectors kept reporting Stirling as its own colliery through at least 1918. When Burnside\u0027s pumps were stopped in 1933, a drainage tunnel was driven to keep Burnside\u0027s water out of the adjoining Sterling workings.",
                                             "confidence":  "Low-medium. Existence and adjacency to Henry Clay/Burnside are confirmed by two independent mentions, but no exact open or close date has been found — only that it was active by 1886 and still had workings worth protecting in 1933. Coordinates supplied by Tom, consistent with the nearby USGS-named monitoring point.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -1670,8 +1823,8 @@
                                             "photos":  [
                                                            {
                                                                "url":  "photos/sterling-engraving-fulton-kendricks.jpg",
-                                                               "caption":  "\"Stirling Colliery, Fulton \u0026 Kendricks, Proprietors. Coal Tp., North\u0027d Co., Pa.\" (19th-century engraving)",
-                                                               "credit":  "1870s lithograph with the owners\u0027 Philadelphia and New York office addresses, of the kind printed in county atlases; the publication is not identified. Original source unknown. Public domain in the U.S. by age."
+                                                               "caption":  "\"Stirling Colliery, Fulton \u0026 Kendricks, Proprietors. Coal Tp., North\u0027d Co., Pa.\" (engraving, 1876)",
+                                                               "credit":  "Plate X, History of Northumberland Co., Pennsylvania, 1876, via Internet Archive (https://archive.org/details/historyofnorthum00phil/page/n73). Public domain by age."
                                                            },
                                                            {
                                                                "url":  "photos/sterling-slope-portal-1934.jpg",
@@ -1713,7 +1866,11 @@
                                                             {
                                                                 "title":  "Report of the Department of Mines of Pennsylvania, Anthracite, 1912 and 1914 (Stirling Colliery improvements)",
                                                                 "url":  "https://archive.org/details/reportofdepartme191201penn"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Coal Age, Feb. 17, 1912 (Burnside breaker; Stirling slope coal)",
+                                              "url": "https://archive.org/details/sim_coal-age_1912-02-17_1_19/page/n10"
+                                          }
                                                         ],
                                             "location_note":  "NO BREAKER: from 1886 Sterling\u0027s coal went to the Henry Clay breaker. Head of the \"Stirling Main Slope\" on property map BMSA_1251-001_A; BMSA_0189-001 puts the \"Stirling Colliery\" label about 100 m north of it. NOTE: about 600 m from the earlier user-supplied pin. Accuracy about 50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.77726, -76.56810)."
                                         }
@@ -1910,7 +2067,12 @@
                                                                "url":  "photos/pennsylvania-slope-head-house-1914.jpg",
                                                                "caption":  "\"Susquehanna Coal Co. Pennsylvania Colly. Mt. Carmel, PA. Interior Accommodation Slope Head House protecting workmen and floor from icy winter weather.\" Dated 9-11-14 (Sept. 11, 1914). Caption printed on the photo.",
                                                                "credit":  "Susquehanna Coal Co. company photograph, September 11, 1914 (caption written on the negative). Original source unknown. Public domain in the U.S. by age."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/pennsylvania-colliery-coal-age-1921-panorama-joined-1.webp",
+                                              "caption": "Pennsylvania Colliery breaker and village, 1921.",
+                                              "credit": "Coal Age, April 7, 1921, pp. 618-619, via Internet Archive (https://archive.org/details/coalage19newy/page/n633). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "opened_estimated":  true,
                                             "opened_estimate_note":  "First found in the 1880 inspector\u0027s report, which lists a new fan, boilers and saw-mill there; when it actually opened was not found."
@@ -2028,11 +2190,6 @@
                                                                "url":  "photos/locust-spring-breaker.jpg",
                                                                "caption":  "Original Locust Spring Breaker.",
                                                                "credit":  "Newspaper clipping; credit line printed under the photo: \"Photo courtesy of Reading Anthracite Co. Historical [Library]\". Original source unknown."
-                                                           },
-                                                           {
-                                                               "url":  "photos/locust-spring-headframe.jpg",
-                                                               "caption":  "Shaft headframe, with loaded mine cars on the incline beside the building.",
-                                                               "credit":  "Halftone print. Original source unknown."
                                                            },
                                                            {
                                                                "url":  "photos/locust-spring-portal-of-the-drainage-tunnel-for-locust-spri-1930.webp",
@@ -3548,7 +3705,12 @@
                                                                "url":  "photos/hickory-swamp-1937-warning.jpg",
                                                                "caption":  "Susquehanna Collieries Co. warning notice: on May 14, 1937, the Northumberland County court barred anyone from mining or removing coal from the Hickory Ridge and Hickory Swamp collieries without permission.",
                                                                "credit":  "Susquehanna Collieries Co. printed notice, 1937. Original source unknown."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/hickory-swamp-colliery-coal-age-cover-1913-first-aid-1.webp",
+                                              "caption": "The Hickory Swamp outside first-aid team at Cameron Colliery, 1913.",
+                                              "credit": "Coal Age, Sept. 27, 1913, cover, via Internet Archive (https://archive.org/details/coalage4191unse/page/n496). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "sources":  [
                                                             {
@@ -3641,7 +3803,12 @@
                                                                "url":  "photos/locust-gap-breaker.jpg",
                                                                "caption":  "Locust Gap Colliery: the wooden breaker on the hillside, with loaded mine cars on the tracks below.",
                                                                "credit":  "Photographed book page; the book is not identified. Original source unknown."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/locust-spring-headframe.jpg",
+                                              "caption": "Loaded mine cars going up the car haul at the \"new Locust Gap cleaning plant\" (undated).",
+                                              "credit": "Pottsville Republican and Herald, 1997, via Lykens Valley: History \u0026 Genealogy (https://www.lykensvalley.org/?p=54621). Original source unknown."
+                                          }
                                                        ],
                                             "sources":  [
                                                             {
@@ -3728,7 +3895,7 @@
                                             "status":  "Replaced by the Sayre Colliery, whose shaft was sunk just north of it; the site was later strip-mined",
                                             "confidence":  "Medium for location (breaker identified by shape on an atlas geologic map, consistent with the 1894 USGS map and the 1904 inspector report). Opening about 1858 per the 1870 report (Bell's 1891 county history says about 1860); closing 1905 per the Sayre history.",
                                             "location_note":  "Pin is on the breaker: the shaded building beside the rail yard under the \"Mt. Carmel Colliery\" label (operator \"Thomas M. Righter \u0026 Co.\") on PA Mine Map Atlas geologic map BMSA_4614-001. The sheet does not label it \"breaker\"; it is identified by its shape. The 1894 USGS Catawissa map shows a large colliery building about 160 m north-north-east, within that map\u0027s precision. About 570 m south of the Sayre shaft, which the 1904 inspector report says was sunk \"north of the colliery\". Accuracy about 60 m; not field-verified.",
-                                            "history":  "William Montelius's Stewartsville colliery, at the east end of Mount Carmel on the Locust Mountain Coal & Iron Company estate, had been working about twelve years in 1870, through a slope down the south dip of the Mammoth vein. Bell's 1891 county history says Colonel Z. P. Boyer opened the colliery about 1860 and shipped a small quantity of coal, and that William Montelius became the lessee in 1861. In 1879 a rock slope was driven through to the Skidmore vein, with a new air shaft, hoisting engines and a 12-foot fan. Its breaker burned and a new one was built in 1880. By 1891 it was working the Mammoth and Skidmore veins from a No. 5 slope, hauling the coal overland to the breaker. In 1904 the Lehigh Valley Coal Company began sinking the eight-compartment Sayre shaft just north of the colliery to replace it, and the old Mount Carmel colliery was abandoned in 1905. The ground was later strip-mined. The state mine inspectors' tonnage table for 1872 credits it with 91,560 tons mined that year, with William Montelius as operator (listed as \"Stuartville\"). The Strauch \u0026 Cochran colliery map of 1871 lists \"Stuartville\" under Wm. Montelius, with 69,846 tons shipped in 1870.",
+                                            "history":  "William Montelius\u0027s Stewartsville colliery, at the east end of Mount Carmel on the Locust Mountain Coal \u0026 Iron Company estate, had been working about twelve years in 1870, through a slope down the south dip of the Mammoth vein. Bell\u0027s 1891 county history says Colonel Z. P. Boyer opened the colliery about 1860 and shipped a small quantity of coal, and that William Montelius became the lessee in 1861. In 1879 a rock slope was driven through to the Skidmore vein, with a new air shaft, hoisting engines and a 12-foot fan. Its breaker burned and a new one was built in 1880. By 1891 it was working the Mammoth and Skidmore veins from a No. 5 slope, hauling the coal overland to the breaker. In November 1903 the Lehigh Valley Coal Company began sinking the eight-compartment Sayre shaft just north of the colliery to replace it, and the old Mount Carmel colliery was abandoned in 1905. The ground was later strip-mined. The state mine inspectors\u0027 tonnage table for 1872 credits it with 91,560 tons mined that year, with William Montelius as operator (listed as \"Stuartville\"). The Strauch \u0026 Cochran colliery map of 1871 lists \"Stuartville\" under Wm. Montelius, with 69,846 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -3737,7 +3904,12 @@
                                                                "url":  "photos/mount-carmel-coal-breaker-postcard.webp",
                                                                "caption":  "Coal Breaker, Mt. Carmel, Pa. (postcard). The card names the town, not the colliery, so this may be another Mount Carmel breaker.",
                                                                "credit":  "Postcard, postmarked January 21, 1907. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185631). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/mount-carmel-colliery-bpl-leventhal-1884-1.webp",
+                                              "caption": "Mount Carmel Colliery in 1884, run by Montelius, Righter \u0026 Co.",
+                                              "credit": "Detail from \"Mt. Carmel, Pennsylvania,\" O. H. Bailey \u0026 Co., Boston, 1884. Norman B. Leventhal Map \u0026 Education Center, Boston Public Library (https://collections.leventhalmap.org/search/commonwealth:wd3768779). Public domain by age."
+                                          }
                                                        ],
                                             "sources":  [
                                                             {
@@ -3771,7 +3943,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Engineering and Mining Journal, March 28, 1908 (Sayre Colliery)",
+                                              "url": "https://archive.org/details/sim_engineering-and-mining-journal_1908-03-28_85_13/page/n77"
+                                          }
                                                         ]
                                         }
                      },
@@ -3845,7 +4021,12 @@
                                                                "url":  "photos/richards-1907-powder-house.jpg",
                                                                "caption":  "\"X showing where powder house stood, Richards explosion, March 5th 07.\" Caption written on the photo.",
                                                                "credit":  "Glass-plate negative scan, March 1907 (caption scratched on the negative). Original source unknown. Public domain in the U.S. by age."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/richards-colliery-coal-age-1916-first-aid-team-1.webp",
+                                              "caption": "The Richards outside first-aid team, 1916.",
+                                              "credit": "Coal Age, 1916, vol. 10, p. 604, via Internet Archive (https://archive.org/details/coalage1019unse/page/n621). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "sources":  [
                                                             {
@@ -3908,7 +4089,7 @@
                                             "status":  "Former colliery beside the patch village of Natalie",
                                             "confidence":  "Medium-high for location (breaker labeled on one company map; a second map marks the colliery about 140 m away). The breaker was begun in 1890 (Bell); closing year not found; deaths are recorded from 1895 to 1947.",
                                             "location_note":  "Pin is on the breaker: \"Breaker\" labeled beside the railroad just west of Natalie village on PA Mine Map Atlas sheet BMSA_0602; the \"Natalie Colly.\" symbol on IAL_JM-0109 is about 140 m north-west. Accuracy about 50–80 m; not field-verified.",
-                                            "history":  "The Natalie colliery and its company village stood in the hills north-west of Mount Carmel, reached by the Mount Carmel & Natalie railroad. Bell's 1891 county history says work on the foundations of its large breaker began on July 16, 1890, and that it was expected to start shipping coal at the beginning of the next year. In February 1895, while a slope was being sunk, laborer Steve Barross was killed when a wagon ran down it after the safety blocks failed on a cold morning. In 1897 newspapers described the Natalie plant as worth about $2,000,000 and long tied up in litigation, with plans to put it back in operation. Company maps show the breaker beside the railroad at the west end of the village, with No. 1 slope and No. 1 Lykens slope nearby. In 1915 a new steel boiler house and a 7,500-foot water line were built. The state registers record deaths there until 1947.",
+                                            "history":  "The Natalie colliery and its company village stood in the hills north-west of Mount Carmel, reached by the Mount Carmel \u0026 Natalie railroad. Bell\u0027s 1891 county history says work on the foundations of its large breaker began on July 16, 1890, and that it was expected to start shipping coal at the beginning of the next year. In February 1895, while a slope was being sunk, laborer Steve Barross was killed when a wagon ran down it after the safety blocks failed on a cold morning. In 1897 newspapers described the Natalie plant as worth about $2,000,000 and long tied up in litigation, with plans to put it back in operation. Company maps show the breaker beside the railroad at the west end of the village, with No. 1 slope and No. 1 Lykens slope nearby. In 1915 a new steel boiler house and a 7,500-foot water line were built. The state registers record deaths there until 1947. By May 1927 the old Natalie breaker was marked abandoned, replaced by the new Colonial breaker.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -3922,7 +4103,27 @@
                                                                "url":  "photos/natalie-breaker-of-colonial-collieries-co-natalie-pa-1922.webp",
                                                                "caption":  "Breaker of Colonial Collieries Co., Natalie, Pa., 1922",
                                                                "credit":  "Coal Age, Sept. 7, 1922, p. 359. Via Internet Archive (https://archive.org/details/sim_coal-age_1922-09-07_22_10/page/n10). Public domain (published in the US before 1931)."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/natalie-colliery-mining-congress-journal-1927-1.webp",
+                                              "caption": "The new Colonial breaker at Natalie, 1927.",
+                                              "credit": "Mining Congress Journal, June 1927, p. 412, via Internet Archive (https://archive.org/details/sim_amc-journal_1927-06_13_6/page/n63). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/natalie-colliery-coal-age-1921-village-1.webp",
+                                              "caption": "Natalie before and after rebuilding, 1921.",
+                                              "credit": "Coal Age, July 21, 1921, p. 92, via Internet Archive (https://archive.org/details/coalage2019unse/page/n103). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/natalie-colliery-coal-age-1921-1.webp",
+                                              "caption": "The Natalie club house, built for mine employees, 1921.",
+                                              "credit": "Coal Age, July 21, 1921, p. 87, via Internet Archive (https://archive.org/details/sim_coal-age_1921-07-21_20_3/page/n2). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/natalie-colliery-coal-age-1914-breaker-engine-2.webp",
+                                              "caption": "Main engine drive of the Natalie breaker, 1914.",
+                                              "credit": "Coal Age, July 18, 1914, p. 97, via Internet Archive (https://archive.org/details/sim_coal-age_1914-07-18_6_3/page/n4). Public domain (published in the US before 1931)."
+                                          }
                                                        ],
                                             "sources":  [
                                                             {
@@ -3948,7 +4149,11 @@
                                                             {
                                                                 "title":  "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), p. 388",
                                                                 "url":  "https://archive.org/details/historyofnorthum00bell/page/n391/mode/1up"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Coal Age, May 19, 1927, p. 719 (Colonial breaker; plan marking the Greenough and old Natalie breakers abandoned)",
+                                              "url": "https://archive.org/details/sim_coal-age_1927-05-19_31_20/page/n6"
+                                          }
                                                         ],
                                             "opened_estimated":  true,
                                             "opened_estimate_note":  "A slope was being sunk at Natalie in February 1895, the first record found; the colliery may have started a little earlier."
@@ -4157,7 +4362,12 @@
                                                                "url":  "photos/enterprise-colliery-postcard-1905.webp",
                                                                "caption":  "Shamokin, Pa. Enterprise Colliery (postcard), about 1905",
                                                                "credit":  "Postcard published by Myron Thomas, Shamokin; Raphael Tuck & Sons' Post Card Series 2186, 1905. Library of Congress Prints and Photographs Division (https://www.loc.gov/item/2025675024/). No known restrictions on publication."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/enterprise-colliery-cummings-map-1875-1.webp",
+                                              "caption": "Enterprise Colliery coal breaker near Shamokin, Thos. Baumgardner \u0026 Co., drawn on a county map published in 1875.",
+                                              "credit": "J. A. J. Cummings, \"Map of Northumberland County,\" 1875. Pennsylvania State Archives, MG-11, Map 79 (https://www.phmc.state.pa.us/Bah/DAM/mg/di/m011/Map0079Interface.html). Public domain by age."
+                                          }
                                                        ],
                                             "operator":  "C. F. Norton \u0026 Thomas Baumgardner (1864–1865); R. A. Ammerman, agent (to 1867); Enterprise Coal Co.; Northumberland Mining Co. (1920s–1935)",
                                             "years_active":  "1864 – October 1935",
@@ -4801,7 +5011,7 @@
                                             "year_closed":  1943,
                                             "status":  "Breaker abandoned and gone",
                                             "confidence":  "Good for location (\"Breaker (abandoned)\" labeled on two company maps). Opening year confirmed by the 1900 state mine report. Closing year 1943 as given by a local history; the USGS (citing Reed and others, 1987) lists Greenough as closed in 1926, which may be when it was folded into the Colonial operation.",
-                                            "history":  "Greenough Colliery was built in 1899 on the site of the old Marion Colliery, just south of Marion Heights, and was named for Eben and Mary Greenough, the founders of the town. The state mine inspector reported the next year that the Greenough Red Ash Coal Co. had opened a new colliery: a shaft sunk 220 feet to the Buck Mountain (No. 4) vein, a tunnel driven to the Skidmore, and a breaker able to handle 400 tons a day. The company, with offices in Frackville, ran it through the 1910s, shipping 244,603 tons in 1912 and 193,438 in 1918. By 1925 the state accident registers list Greenough under the Colonial Collieries Co., which worked the neighboring Colonial colliery. Greenough closed in 1943, along with Colonial and the Richards tunnel.",
+                                            "history":  "Greenough Colliery was built in 1899 on the site of the old Marion Colliery, just south of Marion Heights, and was named for Eben and Mary Greenough, the founders of the town. The state mine inspector reported the next year that the Greenough Red Ash Coal Co. had opened a new colliery: a shaft sunk 220 feet to the Buck Mountain (No. 4) vein, a tunnel driven to the Skidmore, and a breaker able to handle 400 tons a day. The company, with offices in Frackville, ran it through the 1910s, shipping 244,603 tons in 1912 and 193,438 in 1918. By 1925 the state accident registers list Greenough under the Colonial Collieries Co., which worked the neighboring Colonial colliery. By May 1927 its breaker was marked abandoned, replaced by the new Colonial breaker. Greenough closed in 1943, along with Colonial and the Richards tunnel.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -4825,7 +5035,11 @@
                                                             {
                                                                 "title":  "PA Mine Map Atlas, BMSA_1057-001_A and BMSA_3076 (Greenough breaker)",
                                                                 "url":  "https://www.minemaps.psu.edu/"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Coal Age, May 19, 1927, p. 719 (Colonial breaker; plan marking the Greenough and old Natalie breakers abandoned)",
+                                              "url": "https://archive.org/details/sim_coal-age_1927-05-19_31_20/page/n6"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker: \"Breaker (abandoned)\" drawn under the \"Greenough Colliery\" label, with the shaft just north, on Susquehanna Collieries property maps BMSA_1057-001_A and BMSA_3076 (agree within 15 m); average. Accuracy about 30 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified.",
                                             "photos":  [
@@ -5913,11 +6127,26 @@
                                             "county":  "Northumberland County",
                                             "nearest_town":  "Trevorton (Zerbe Township), at the mouth of Zerbe Gap southwest of town",
                                             "photos":  [
+                                          {
+                                              "url": "photos/north-franklin-1-colliery-coal-age-1913-1.webp",
+                                              "caption": "Breaker of the Trevorton mine, working the North Franklin seam, 1913. The printed caption does not say whether it is North Franklin No. 1 or No. 2.",
+                                              "credit": "Coal Age, Nov. 22, 1913, p. 766, via Internet Archive (https://archive.org/details/coalage4191unse/page/n847). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/north-franklin-1-colliery-coal-age-1915-fan-room-2.webp",
+                                              "caption": "Fan-engine room at North Franklin Colliery, Trevorton, 1915. The source does not say No. 1 or No. 2.",
+                                              "credit": "Coal Age, May 1915, p. 802, via Internet Archive (https://archive.org/details/coalage7191unse/page/n847). Public domain (published in the US before 1931)."
+                                          },
                                                            {
                                                                "url":  "photos/north-franklin-1-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, June 8, 1959. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Pennsylvania Aerial Surveys, Inc.; frame northumberland_060859_aqo_3w_114. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/northumberland_1959/northumberland_1959_photos_jpg_400/northumberland_060859_aqo_3w_114.jpg). Public domain (U.S. government work)."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/north-franklin-1-colliery-commons-jakec-1.webp",
+                                              "caption": "Coal waste bank west of Trevorton.",
+                                              "credit": "Jakec, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Coal_waste_pile_west_of_Trevorton,_Pennsylvania_far_shot_2.JPG). CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Resized."
+                                          }
                                                        ],
                                             "operator":  "J. E. Rathbun \u0026 Co. (c. 1870–1873); Philadelphia \u0026 Reading Coal and Iron Co. (1873–1929); the site was later worked by the Stevens Coal Co. (1940s) and the Reading Anthracite Co. (1960s)",
                                             "years_active":  "c. 1870 – 1929",
@@ -9244,7 +9473,8 @@
                              "type": "colliery",
                              "operators": [
                                  "J. Langdon \u0026 Company",
-                                 "Shamokin Coal Company"
+                                 "Shamokin Coal Company",
+                                 "Merriam Coal Mining Company"
                              ],
                              "status_tags": [],
                              "related": [
@@ -9256,15 +9486,40 @@
                              "field": "Western Middle",
                              "county": "Northumberland County",
                              "nearest_town": "Shamokin",
-                             "operator": "J. Langdon \u0026 Co. (1884-1900); P. S. Gardner (1923); Shamokin Coal Co. (mine maps of 1925 and 1928)",
-                             "years_active": "1884 - 1900; reopened in the 1920s",
+                             "operator": "J. Langdon \u0026 Co. (1884-1900); P. S. Gardner (1923); Shamokin Coal Co. (by 1925, to at least 1928); Merriam Coal Mining Co. (by 1937, to 1938)",
+                             "years_active": "1884 - 1900; reopened from 1924, breaker burned February 1, 1938",
                              "year_opened": 1884,
-                             "year_closed": 1928,
+                             "year_closed": 1938,
                              "closed_estimated": true,
-                             "closed_estimate_note": "Estimated. The mine map of April 1928 is the last record found of the reopened colliery. Its first life ended in 1900.",
+                             "closed_estimate_note": "1938 is when the breaker burned. When underground mining stopped is not known. The colliery\u0027s first life ended in 1900.",
                              "status": "Abandoned",
-                             "history": "J. Langdon \u0026 Company broke ground for the Neilson shaft at the south end of Shamokin in 1884 and sank it to 1,220 feet. The breaker, 173 feet high and built with more than a million feet of lumber, started on June 9, 1887. By 1889 the colliery employed 803 people and mined 113,543 tons. The breaker burned in May 1890, throwing about 800 people out of work. The state mine inspector gives the date as May 16; Bell\u0027s county history says May 19. A new breaker was built on a new site that year. On the morning of April 1, 1893, a can of oil exploded in the hands of a worker filling a torch at the bottom of the shaft, on the No. 10 vein level. The fire spread quickly through the dry timbers, and the smoke went up an airway and through a tunnel into the No. 11 vein, where it cut off and smothered ten men. The inspector called it the greatest loss of life in the history of mining in the district. The openings were sealed for a month, but the fire was still burning when the shaft was reopened, so a nearby creek was turned into the mine on May 6 and again later. Work resumed on November 6, 1893. Output reached 184,914 tons in 1895. The colliery mined 93,298 tons with 430 workers in 1900, and the state report for that year lists it as abandoned. Coal Age reported in 1923 that P. S. Gardner of New York had taken over the old Neilson, idle for a number of years, and mine maps dated 1925 and 1928 show it under the Shamokin Coal Company.",
+                             "history": "J. Langdon \u0026 Company broke ground for the Neilson shaft at the south end of Shamokin in 1884 and sank it to 1,220 feet. The breaker, 173 feet high and built with more than a million feet of lumber, started on June 9, 1887. By 1889 the colliery employed 803 people and mined 113,543 tons. The breaker burned in May 1890, throwing about 800 people out of work. The state mine inspector gives the date as May 16; Bell\u0027s county history says May 19. A new breaker was built on a new site that year. On the morning of April 1, 1893, a can of oil exploded in the hands of a worker filling a torch at the bottom of the shaft, on the No. 10 vein level. The fire spread quickly through the dry timbers, and the smoke went up an airway and through a tunnel into the No. 11 vein, where it cut off and smothered ten men. The inspector called it the greatest loss of life in the history of mining in the district. The openings were sealed for a month, but the fire was still burning when the shaft was reopened, so a nearby creek was turned into the mine on May 6 and again later. Work resumed on November 6, 1893. Output reached 184,914 tons in 1895. The colliery mined 93,298 tons with 430 workers in 1900, and the state report for that year lists it as abandoned. Coal Age reported in 1923 that P. S. Gardner of New York had taken over the old Neilson, idle for a number of years, and mine maps dated 1925 and 1928 show it under the Shamokin Coal Company. The shaft was flooded nearly to the top. Pumping began on November 9, 1924, and had raised about 335 million gallons by February 19, 1925. A new coal-washing plant started in the breaker on September 1, 1927. By 1937 the Merriam Coal Mining Company had the breaker and was using it to clean coal from its Merriam strip pit near Mount Carmel. The breaker burned on the night of February 1, 1938, with a loss of about $350,000. It had been closed that day for repairs.",
                              "photos": [
+                                          {
+                                              "url": "photos/neilson-colliery-mining-congress-journal-1928-1.webp",
+                                              "caption": "The Neilson breaker of the Shamokin Coal Company, 1928.",
+                                              "credit": "Mining Congress Journal, July 1928, p. 549, via Internet Archive (https://archive.org/details/sim_amc-journal_1928-07_14_7/page/n104). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/neilson-colliery-mining-congress-journal-feb-1928-3.webp",
+                                              "caption": "The Neilson breaker in a coal-washer advertisement, February 1928.",
+                                              "credit": "Mining Congress Journal, February 1928, p. 14, via Internet Archive (https://archive.org/details/sim_amc-journal_1928-02_14_2/page/n13). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/neilson-colliery-coal-age-1925-air-lift-shaft-head-2.webp",
+                                              "caption": "Water pouring from the flooded Neilson shaft while the mine was being reopened, 1924-25.",
+                                              "credit": "Coal Age, July 30, 1925, p. 143, via Internet Archive (https://archive.org/details/coalage2819unse/page/n160). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/neilson-colliery-coal-age-1925-shaft-clamps-3.webp",
+                                              "caption": "Clamps holding the pump pipes over the Neilson shaft, 1924-25.",
+                                              "credit": "Coal Age, July 30, 1925, via Internet Archive (https://archive.org/details/coalage2819unse/page/n162). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/neilson-colliery-coal-age-1925-compressors-4.webp",
+                                              "caption": "Air compressors used to pump out the Neilson mine, 1924-25.",
+                                              "credit": "Coal Age, July 30, 1925, via Internet Archive (https://archive.org/details/coalage2819unse/page/n162). Public domain (published in the US before 1931)."
+                                          },
                                  {
                                      "url": "photos/neilson-colliery-survey-map.webp",
                                      "caption": "The Neilson Colliery on the state\u0027s 1880s mine survey, with the shaft and the abandoned Shamokin Colliery beside it.",
@@ -9304,10 +9559,26 @@
                                      "title": "PA Mine Map Atlas, BMSA_2538 (Outside Improvements at the Shamokin Coal Co. Colliery, October 1925)",
                                      "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/DEP_Pottsville/PDF_Images/BMSA_2538.pdf"
                                  },
-                                 "Coal Age, vol. 23, 1923 (P. S. Gardner takes over the old Neilson colliery)"
+                                 "Coal Age, vol. 23, 1923 (P. S. Gardner takes over the old Neilson colliery)",
+                                          {
+                                              "title": "Coal Age, March 1938, p. 98 (Neilson breaker destroyed by fire on the night of February 1)",
+                                              "url": "https://archive.org/details/sim_coal-age_1938-03_43_3/page/n57"
+                                          },
+                                          {
+                                              "title": "Coal Age, June 1937, pp. 242-244 (Merriam stripping, Neilson breaker, Bellmore bank)",
+                                              "url": "https://archive.org/details/sim_coal-age_1937-06_42_6/page/n7"
+                                          },
+                                          {
+                                              "title": "Coal Age, July 30, 1925 (pumping out the Neilson shaft)",
+                                              "url": "https://archive.org/details/coalage2819unse/page/n162"
+                                          },
+                                          {
+                                              "title": "Mining Congress Journal, July 1928, p. 549 (Neilson breaker and washing plant)",
+                                              "url": "https://archive.org/details/sim_amc-journal_1928-07_14_7/page/n104"
+                                          }
                              ],
                              "location_note": "Pin is on the second breaker (1890), labeled \"Breaker\" on the company\u0027s January 1895 mine map (BMSA_2577); a 1925 plan (BMSA_2538) shows it in the same place. The shaft was about 100 m north, at 40.7830, -76.5609. The site of the first breaker (1887-1890) has not been found. Accuracy about 25 m. Not field-verified.",
-                             "confidence": "High for the location and for 1884-1900. The final closing date is not known, and the 1923 reopening rests on machine-read text of Coal Age."
+                             "confidence": "High for the location and for 1884-1900. The 1938 fire, the pumping dates and the 1927 washing plant are from trade magazines of the time. When underground mining stopped is not known, and the 1923 takeover rests on machine-read text of Coal Age."
                          },
                          "geometry": {
                              "type": "Point",
@@ -9695,7 +9966,7 @@
                              "closed_estimated": true,
                              "closed_estimate_note": "Estimated. A U.S. Geological Survey table gives 1929 as the closing year; the last company tonnage found is for 1927.",
                              "status": "Abandoned",
-                             "history": "The Lancaster Colliery at Coal Run was leased to Cochran, Peale \u0026 Company in 1854 and had a breaker 130 feet high. In September 1855 a large lump of its coal was shown at the New York state fair in Elmira, where a train of Lancaster coal had just arrived, and Governor Bigler stood on the lump to speak for Pennsylvania. John H. Gable built a new breaker on the old site in 1869, and Smith \u0026 Keiser followed him. In 1875 they mined 24,998 tons with 54 men and 16 boys. The Lancaster name stops in the state tables after 1889, and the Colbert appears in 1891, when its breaker burned early in the year and was rebuilt by September. No source found says outright that the Lancaster became the Colbert, but old maps put the two breakers within about 25 meters of each other. The Shipman Koal Company ran the Colbert by 1899. Output rose to 243,857 tons in 1915, and the largest workforce was 597, in 1914. In 1922 the state lists the company\u0027s mine as Glenbrook, which looks like another change of name. The company\u0027s last yearly total found is 203,028 tons in 1927.",
+                             "history": "The Lancaster Colliery at Coal Run was leased to Cochran, Peale \u0026 Company in 1854 and had a breaker 130 feet high. In September 1855 a large lump of its coal was shown at the New York state fair in Elmira, where a train of Lancaster coal had just arrived, and Governor Bigler stood on the lump to speak for Pennsylvania. John H. Gable built a new breaker on the old site in 1869, and Smith \u0026 Keiser followed him. In 1875 they mined 24,998 tons with 54 men and 16 boys. The Lancaster name stops in the state tables after 1889, and the Colbert appears in 1891, when its breaker burned early in the year and was rebuilt by September. An 1899 railroad history says it outright, \"Lancaster Breaker, now \u0027Colbert Breaker,\u0027\" and old maps put the two breakers within about 25 meters of each other. The Shipman Koal Company ran the Colbert by 1899. Output rose to 243,857 tons in 1915, and the largest workforce was 597, in 1914. In 1922 the state lists the company\u0027s mine as Glenbrook, which looks like another change of name. A 1928 state report puts the Shipman company\u0027s Glenbrook one mile north of Ranshaw, draining into Coal Run. The company\u0027s last yearly total found is 203,028 tons in 1927.",
                              "photos": [
                                  {
                                      "url": "photos/colbert-colliery-survey-map.webp",
@@ -9739,10 +10010,18 @@
                                  {
                                      "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
                                      "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
-                                 }
+                                 },
+                                          {
+                                              "title": "William Bender Wilson, History of the Pennsylvania Railroad Company (1899), p. 268 (\"Lancaster Breaker, now \u0027Colbert Breaker\u0027\")",
+                                              "url": "https://archive.org/details/historypennsylv00wilsgoog/page/n348"
+                                          },
+                                          {
+                                              "title": "Anthracite Culm and Silt (Pennsylvania state report, 1928), p. 112 (Glenbrook)",
+                                              "url": "https://archive.org/details/anthraciteculmsi0000vari/page/n115"
+                                          }
                              ],
                              "location_note": "Pin is on the building labeled \"Breaker (abandoned)\" at \"Colbert Colliery\" on BMSA_3076. The Lancaster breaker on the 1880s state survey is about 25 m away. Accuracy about 40 m. Not field-verified.",
-                             "confidence": "High for the location and for the Colbert years. That the Lancaster became the Colbert, and the Colbert the Glenbrook, is inferred from the sites, operator and dates; no source found states either change."
+                             "confidence": "High for the location and for the Colbert years. An 1899 railroad history states that the Lancaster became the Colbert. That the Colbert became the Glenbrook is inferred from the site, operator and dates; no source found states it."
                          },
                          "geometry": {
                              "type": "Point",
@@ -9783,7 +10062,7 @@
                              "year_opened": 1867,
                              "year_closed": 1891,
                              "status": "Abandoned",
-                             "history": "One colliery with two names, on the county line east of Mount Carmel. The Coal Ridge Improvement Company sank the slope and built the first breaker about 1867. As Coal Ridge No. 2 it shipped 51,302 tons in 1870 under S. P. Longstreet. Burton Brothers \u0026 Company of Erie took it over and spent heavily on improvements, but the slope flooded in 1873. They kept working above water level until they failed in 1876, and the colliery was abandoned. S. S. Bickel \u0026 Company reopened it in 1882 as the Bellmore, with a large new breaker under construction. It mined 97,634 tons in 1884 and reached its best year in 1888, with 105,135 tons and 397 workers. The 1890 state report calls it Bells Tunnel. The last coal in the tables is from 1891, when it worked about 20 days. By 1897 the state marked it abandoned.",
+                             "history": "One colliery with two names, on the county line east of Mount Carmel. The Coal Ridge Improvement Company sank the slope and built the first breaker about 1867. As Coal Ridge No. 2 it shipped 51,302 tons in 1870 under S. P. Longstreet. Burton Brothers \u0026 Company of Erie took it over and spent heavily on improvements, but the slope flooded in 1873. They kept working above water level until they failed in 1876, and the colliery was abandoned. S. S. Bickel \u0026 Company reopened it in 1882 as the Bellmore, with a large new breaker under construction. It mined 97,634 tons in 1884 and reached its best year in 1888, with 105,135 tons and 397 workers. The 1890 state report calls it Bells Tunnel. The last coal in the tables is from 1891, when it worked about 20 days. By 1897 the state marked it abandoned. Its old breaker bank was being removed around 1937.",
                              "photos": [
                                  {
                                      "url": "photos/bellmore-colliery-survey-map.webp",
@@ -9823,7 +10102,11 @@
                                  {
                                      "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
                                      "url": "https://oa-psa.libnova.com/view/1102872"
-                                 }
+                                 },
+                                          {
+                                              "title": "Coal Age, June 1937, p. 244 (\"Belmore\" breaker bank being removed)",
+                                              "url": "https://archive.org/details/sim_coal-age_1937-06_42_6/page/n9"
+                                          }
                              ],
                              "location_note": "Pin is on the breaker drawn beside \"Coal Ridge Colliery No. 2 or Bellmore Colliery\" on the state\u0027s December 1882 mine sheet. Two separate fits of that sheet agree within about 100 m. Accuracy about 75 m. The map puts it just inside Columbia County, but some state reports list it under Northumberland. Not field-verified.",
                              "confidence": "High for the two names and the yearly figures; medium for the exact spot, which rests on one survey."
