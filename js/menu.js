@@ -1,4 +1,4 @@
-/* Site menu (Map, Quiz, Coal Empire, In Memoriam, By the Numbers, Send a Correction, Sources, About, Settings), built into <div id="site-menu"> on every page. */
+/* Site menu (Map, What's New, Quiz, In Memoriam, By the Numbers, Send a Correction, Sources, About, Settings), built into <div id="site-menu"> on every page. */
 (function () {
   'use strict';
 
@@ -14,14 +14,14 @@
     quiz: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17v.5"/>',
     contribute: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
     stats: '<path d="M3 21h18"/><path d="M6 17v-5M11 17V6M16 17v-8M21 17v-3"/>',
-    game: '<path d="M5 6c5.5-2 11.5.5 14 6"/><path d="M13 8 4 20"/>',
+    updates: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
     menu: '<path d="M4 7h16M4 12h16M4 17h16"/>'
   };
 
   var PAGES = [
     { href: 'index.html', label: 'Map', note: 'Explore the collieries', icon: 'map' },
+    { href: 'updates.html', label: 'What\u2019s New', note: 'Recent additions and corrections', icon: 'updates' },
     { href: 'quiz.html', label: 'Quiz', note: 'Test what you know', icon: 'quiz' },
-    { href: 'games/coal-empire.html', label: 'Coal Empire', note: 'Idle game: dig your way to an empire', icon: 'game' },
     { href: 'memorial.html', label: 'In Memoriam', note: 'The men and boys who died here', icon: 'memorial' },
     { href: 'stats.html', label: 'By the Numbers', note: 'Charts of the memorial and collieries', icon: 'stats' },
     { href: 'sources.html', label: 'Sources', note: 'Every citation and photo credit', icon: 'sources' },

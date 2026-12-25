@@ -1182,6 +1182,20 @@ html[data-layout="phone"] { --header-h: auto; }
 }
 .lc-note { font-size: 0.85rem; color: var(--muted) !important; }
 
+/* ---------- What's New (updates.html and the notice on the map) ---------- */
+
+.update { padding: 18px 0; border-bottom: 1px solid var(--border); }
+.update:last-child { border-bottom: 0; }
+.update h2 { margin: 0 0 2px; }
+.update-date { display: block; color: var(--muted); font-size: 0.9rem; }
+.update-items { margin: 12px 0 0; padding-left: 20px; color: var(--text-soft); }
+.update-items li + li { margin-top: 6px; }
+.update-items a { color: var(--accent); }
+.update-card { text-align: left; }
+.lc-card .update-kicker { color: var(--accent); font-weight: 600; font-size: 0.9rem; }
+.update-card h2 { margin-top: 4px; }
+.update-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+
 /* ---------- Settings page ---------- */
 
 .settings h2 { margin-top: 30px; }

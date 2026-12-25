@@ -4,17 +4,17 @@
    Map background images are left to the browser: their providers don't allow storing them. */
 'use strict';
 
-var VERSION = 'v3';
+var VERSION = 'v4';
 var SHELL = 'collieries-shell-' + VERSION;
 var PHOTOS = 'collieries-photos';   // kept across versions; photo files don't change
 
 var FILES = [
   './', 'index.html', 'memorial.html', 'stats.html', 'quiz.html', 'sources.html', 'about.html',
-  'settings.html', 'contribute.html', 'print.html', 'secret.html', 'games/coal-empire.html',
+  'settings.html', 'contribute.html', 'print.html', 'secret.html', 'updates.html',
   'css/style.css', 'css/print-sheet.css',
   'js/settings-store.js', 'js/util.js', 'js/menu.js', 'js/app.js', 'js/secrets.js', 'js/memorial.js',
-  'js/stats.js', 'js/quiz.js', 'js/sources.js', 'js/settings-page.js', 'js/contribute.js', 'js/print.js',
-  'data/collieries.geojson', 'data/memorial.json', 'data/glossary.json', 'data/quiz-extra.json', 'data/railroads.geojson',
+  'js/stats.js', 'js/quiz.js', 'js/sources.js', 'js/settings-page.js', 'js/contribute.js', 'js/print.js', 'js/updates.js',
+  'data/collieries.geojson', 'data/memorial.json', 'data/glossary.json', 'data/quiz-extra.json', 'data/updates.json', 'data/railroads.geojson',
   'icons/headframe.svg', 'icons/no-photo.svg', 'icons/icon-192.png', 'icons/apple-touch-icon.png', 'manifest.webmanifest',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',

@@ -13,12 +13,14 @@ about.html               about the project, using the map, corrections, visiting
 settings.html            per-visitor settings (starting map, marker size, text size, ...)
 quiz.html                the Colliery Quiz (10 random questions per round)
 stats.html               By the Numbers: charts of the memorial names and the collieries
+updates.html             What's New: dated list of additions, from data/updates.json
 print.html               printable one-page sheet for a colliery (print.html#<id>)
 contribute.html          Send a Correction: turns a form into a pre-filled GitHub issue
 manifest.webmanifest     lets phones install the site as an app
 sw.js                    offline support: keeps the pages, data and seen photos
 data/glossary.json       mining words explained in the histories and on the About page; edit freely
 data/railroads.geojson   railroad lines: from OpenStreetMap (ODbL), plus breaker tracks traced from old USGS maps
+data/updates.json        What's New entries, newest first; add one with each batch of new material
 data/quiz-extra.json     hand-written quiz questions; edit or add your own (see below)
 css/style.css            all styling (map, side panel / phone bottom sheet, sources and about pages)
 js/app.js                map logic: layers, markers, filters, timeline, list, search, location, share links
@@ -315,7 +317,7 @@ public link.
 1. On the new repo's page, click the link **"uploading an existing file"**. Or go to
    **Add file → Upload files**.
 2. Open this project folder in File Explorer and select everything inside it: `index.html`,
-   `sources.html`, `about.html`, `settings.html`, `quiz.html`, `memorial.html`, `stats.html`, `print.html`, `contribute.html`, `manifest.webmanifest`, `sw.js`, `README.md`, and the `css`, `js`, `data`, `icons` and `photos` folders. Drag them all into the browser
+   `sources.html`, `about.html`, `settings.html`, `quiz.html`, `memorial.html`, `stats.html`, `print.html`, `contribute.html`, `updates.html`, `manifest.webmanifest`, `sw.js`, `README.md`, and the `css`, `js`, `data`, `icons` and `photos` folders. Drag them all into the browser
    window.
    - Drag the folder's **contents**, not the folder itself. `index.html` must sit at the top level
      of the repo, or Pages will show a 404.

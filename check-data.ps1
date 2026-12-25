@@ -49,5 +49,19 @@ foreach ($q in (Get-Content data\quiz-extra.json -Raw -Encoding UTF8 | ConvertFr
   if (@($q.wrong) -contains $q.answer) { $problems.Add("Quiz: answer is also a wrong choice: $($q.question)") }
 }
 
+$prev = $null
+foreach ($u in (Get-Content data\updates.json -Raw -Encoding UTF8 | ConvertFrom-Json).updates) {
+  # Dates need a time zone, e.g. 2026-12-24T20:32:38-05:00 (PowerShell 7 may already have parsed them).
+  $when = [DateTimeOffset]::MinValue
+  if ($u.date -is [datetime]) { $when = [DateTimeOffset]$u.date }
+  elseif ("$($u.date)" -notmatch '[+-]\d\d:\d\d$' -or -not [DateTimeOffset]::TryParse($u.date, [ref]$when)) { $problems.Add("Updates: bad date '$($u.date)'"); continue }
+  if ($null -ne $prev -and $when -ge $prev) { $problems.Add("Updates: '$($u.title)' is not in newest-first order") }
+  $prev = $when
+  if (-not $u.title -or -not @($u.items).Count) { $problems.Add("Updates: entry '$($u.date)' needs a title and items") }
+  foreach ($i in $u.items) {
+    if ($i.link -match '^index\.html#(.+)$' -and -not $ids[$Matches[1]]) { $problems.Add("Updates: unknown colliery '$($Matches[1])'") }
+  }
+}
+
 if ($problems.Count) { $problems | ForEach-Object { Write-Host $_ -ForegroundColor Red }; exit 1 }
 Write-Host "Data OK: $($geo.features.Count) collieries, $n memorial names." -ForegroundColor Green

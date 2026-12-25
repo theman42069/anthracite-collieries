@@ -1,0 +1,39 @@
+{
+  "updates": [
+    {
+      "date": "2026-12-24T20:32:38-05:00",
+      "title": "46 pictures around Shamokin and Mount Carmel",
+      "items": [
+        { "text": "Neilson has its first real photos, and its ending is corrected: the breaker burned on February 1, 1938.", "link": "index.html#neilson-colliery" },
+        { "text": "Reliance has an 1884 engraving and a 1914 photo of the strip mine.", "link": "index.html#reliance-colliery" },
+        { "text": "North Franklin No. 1 has a 1913 breaker photo from Trevorton.", "link": "index.html#north-franklin-1-colliery" },
+        { "text": "Burnside gained ten pictures, printed between 1911 and 1920.", "link": "index.html#burnside-colliery" }
+      ]
+    },
+    {
+      "date": "2026-12-24T16:54:01-05:00",
+      "title": "19 more collieries",
+      "items": [
+        { "text": "Added 19 missing collieries and marked 7 breakers that are still standing." },
+        { "text": "Corrected Greenback, Sioux and Old Diamond." },
+        { "text": "Added ten names from the 1893 Neilson fire to In Memoriam.", "link": "memorial.html" }
+      ]
+    },
+    {
+      "date": "2026-12-23T15:47:16-05:00",
+      "title": "13 Alaska Colliery pictures",
+      "items": [
+        { "text": "A postcard, the 1926 fire crowd, aerial views, people, maps and miners waiting in 1930.", "link": "index.html#alaska-colliery" }
+      ]
+    },
+    {
+      "date": "2026-12-22T19:06:21-05:00",
+      "title": "Reliance and Alaska corrected",
+      "items": [
+        { "text": "Corrected the histories of Reliance and Alaska." },
+        { "text": "Added 16 names to In Memoriam.", "link": "memorial.html" },
+        { "text": "Linked the companion railroad map." }
+      ]
+    }
+  ]
+}
