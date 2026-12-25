@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "date": "2026-12-25T17:44:27-05:00",
+      "title": "17 colliery pins moved to better spots",
+      "items": [
+        { "text": "All 114 colliery pins were checked again on old mine maps or current aerial photos, and 17 were moved. The other 97 stayed where they were." },
+        { "text": "Big Mine Run (West) moved about 890 meters, from an estimate to the colliery's place on an 1890 mine map.", "link": "index.html#big-mine-run-west-colliery" },
+        { "text": "William Penn moved about 430 meters to its later breaker, and Girard Mammoth about 200 meters to its last one.", "link": "index.html#william-penn-colliery" },
+        { "text": "Big Mountain now sits on its breaker, which an 1880s state map marks as abandoned. It was on the No. 2 Shaft before.", "link": "index.html#big-mountain-colliery" },
+        { "text": "Thirteen more moved 60 to 140 meters: Maysville, Montana, Stanton, Kehley Run, Maple Hill, Plank Ridge, Locust Gap, Logan, Green Ridge, Girard, Daniel Webster, Packer No. 4 and Sterling." },
+        { "text": "The location notes for ten other collieries were corrected or updated." }
+      ]
+    },
+    {
       "date": "2026-12-25T08:49:08-05:00",
       "title": "41 names that were hidden in the registers",
       "items": [

@@ -1047,8 +1047,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.53839,
-                                                              40.77281
+                                                              -76.5395,
+                                                              40.774
                                                           ]
                                       },
                          "properties":  {
@@ -1111,7 +1111,7 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "NO BREAKER FOUND: from 1886 Big Mountain\u0027s coal went to the Henry Clay breaker. Pin is on the No. 2 Shaft, its main opening, labeled on BMSA_0189-001, BMSA_1251-001_A and BMSA_3172-001. Accuracy about 30-50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.77228, -76.53840)."
+                                            "location_note":  "Pin is on the breaker marked \"Breaker Abandoned\" at Big Mountain Colliery on the state\u0027s 1880s mine survey (IUPASG_10475). From 1886 Big Mountain\u0027s coal went to the Henry Clay breaker. The No. 2 Shaft, its main opening, is about 160 m south-east, at 40.77281, -76.53839, labeled on BMSA_0189-001, BMSA_1251-001_A and BMSA_3172-001. The breaker rests on one survey. Accuracy about 25 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.77281, -76.53839."
                                         }
                      },
                      {
@@ -1781,8 +1781,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.56594,
-                                                              40.77214
+                                                              -76.5652,
+                                                              40.7722
                                                           ]
                                       },
                          "properties":  {
@@ -1816,7 +1816,7 @@
                                             "closed_estimate_note":  "Estimated 1933. Sterling\u0027s coal went through the Henry Clay breaker from 1887, and its workings were reached through the Henry Clay mine. Philadelphia \u0026 Reading stopped pumping and abandoned the Henry Clay operation in November 1933. Sterling\u0027s workings were still being protected from Burnside\u0027s water earlier that year, so it most likely closed with Henry Clay. No record names Sterling\u0027s own closing date.",
                                             "status":  "Adjoined the Burnside Colliery workings; in 1933 a drainage tunnel was driven to keep Burnside\u0027s water from flowing into Sterling\u0027s workings",
                                             "history":  "The state mine inspector listed the Sterling (also spelled Stirling) Colliery as a new colliery in 1876: a double-track slope at Burnside, sunk through the western workings of the Henry Clay Colliery and carried 120 yards below the Henry Clay gangway level. Its working gangways ran east and west, and it took over the western end of Henry Clay\u0027s workings. By 1878 it was run by Kendrick \u0026 Fulton on Philadelphia \u0026 Reading Coal \u0026 Iron Company land at Carbon Run, about a mile south of Shamokin. In 1879 a new 100-yard lift was sunk on the north dip of the No. 9 (Twin) vein. From November 22, 1886, its coal went to the rebuilt Henry Clay breaker, along with coal from Big Mountain and Peerless. Later improvements included an 18-foot suction fan and a new pump room (1889), a rebuilt pumping plant (1891), and an air shaft sunk in 1893, during which pumpman Thomas Jenkins was killed by a gas explosion. Under the Philadelphia \u0026 Reading the work went deeper: a fourth lift, a 686-foot slope in the No. 5 vein (1912), and a 738-foot underground slope worked by an electric hoist (1914). By 1912 the Stirling slope was also sending 250 cars of coal a day to the Burnside breaker. A 1907 generator lit both Burnside and Stirling, and the inspectors kept reporting Stirling as its own colliery through at least 1918. When Burnside\u0027s pumps were stopped in 1933, a drainage tunnel was driven to keep Burnside\u0027s water out of the adjoining Sterling workings.",
-                                            "confidence":  "Low-medium. Existence and adjacency to Henry Clay/Burnside are confirmed by two independent mentions, but no exact open or close date has been found — only that it was active by 1886 and still had workings worth protecting in 1933. Coordinates supplied by Tom, consistent with the nearby USGS-named monitoring point.",
+                                            "confidence":  "Low-medium. Existence and adjacency to Henry Clay/Burnside are confirmed by two independent mentions, but no exact open or close date has been found — only that it was active by 1886 and still had workings worth protecting in 1933.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -1872,7 +1872,7 @@
                                               "url": "https://archive.org/details/sim_coal-age_1912-02-17_1_19/page/n10"
                                           }
                                                         ],
-                                            "location_note":  "NO BREAKER: from 1886 Sterling\u0027s coal went to the Henry Clay breaker. Head of the \"Stirling Main Slope\" on property map BMSA_1251-001_A; BMSA_0189-001 puts the \"Stirling Colliery\" label about 100 m north of it. NOTE: about 600 m from the earlier user-supplied pin. Accuracy about 50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.77726, -76.56810)."
+                                            "location_note":  "NO BREAKER: from 1886 Sterling\u0027s coal went to the Henry Clay breaker. Pin is on the head of the Stirling main slope, labeled on BMSA_8340, BMSA_4216-001_A and BMSA_1123-001_A and also drawn on BMSA_3050, on sheets from the PA Mine Map Atlas (minemaps.psu.edu); they agree within about 20 m. Accuracy about 25 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.77214, -76.56594."
                                         }
                      },
                      {
@@ -2266,7 +2266,7 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker. \"Locust Spring Breaker\" on BMSA_4856-002 (its pre-1899 breaker). The same sheet\u0027s main slope lands within 12 m of the \"Locust Spring Main Slope\" on BMSA_1251-001_A, which confirms the alignment. Accuracy about 30-50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.76600, -76.44341)."
+                                            "location_note":  "Pin is on the breaker. \"Locust Spring Breaker\" on BMSA_4856-002 and BMSA_5289-001. BMSA_4614-001 (about 1890) shows no building here, so this is probably the shared breaker built in 1899. The same sheet\u0027s main slope lands within 12 m of the \"Locust Spring Main Slope\" on BMSA_1251-001_A, which confirms the alignment. Accuracy about 30-50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.76600, -76.44341)."
                                         }
                      },
                      {
@@ -2550,7 +2550,7 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker. \"Bancroft Breaker\" drawn south of the Ashland borough line, beside the railroad, on property map BMSA_1251-001_B; only this map shows it (it was gone before the 1947 USGS survey). Accuracy about 50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.77898, -76.33971)."
+                                            "location_note":  "Pin is on the breaker. \"Bancroft Breaker\" drawn south of the Ashland borough line, beside the railroad, on property map BMSA_1251-001_B; it was gone before the 1947 USGS survey. BMSA_0235 also labels the breaker, about 55 m north-northeast of the pin, at 40.7789, -76.33963. Accuracy about 50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.77898, -76.33971)."
                                         }
                      },
                      {
@@ -2678,8 +2678,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.31975,
-                                                              40.78582
+                                                              -76.3236,
+                                                              40.7933
                                                           ]
                                       },
                          "properties":  {
@@ -2725,7 +2725,7 @@
                                             "year_closed":  1899,
                                             "status":  "Ceased separate reporting in 1899 after Lehigh Valley Coal Co. combined its output with Centralia Colliery\u0027s; total shipments through 1899 were 3,319,989 tons",
                                             "history":  "Opened in 1853 by Gideon Bast and Pearson & Company with two drifts on the South Dip Mammoth Vein (first shipment, 8 tons 19 hundredweight, in 1854); this was the west-side counterpart to what became the separate Bast Colliery, split off from the same original operation in 1858 when Gideon's son Emanuel Bast took the east-side drifts. The west-side operation later worked the Buck Mountain Vein as well, and drove extensive workings including a 4,800-foot water-level drift and a fourth-level plane gangway that reached the neighboring Hazeldale Colliery's workings by around 1875. Jeremiah Taylor, Lindsey & Company took over operating a slope and four water-level drifts from 1868, after Bast's retirement; in 1871 the inspector counted 150 men and boys, 18 head of working stock and a double breaker at the foot of the Big Mine Run planes, and in 1880 a 16-foot fan was put up to ventilate the upper drifts; Taylor died in 1890 and his estate ran the colliery briefly before all mining was suspended in 1891. Reilly, Lilley & Lentz leased it in 1894 and ran it until 1896, when the Lehigh Valley Coal Company took over and began reporting its output together with the neighboring Centralia Colliery's after 1899 rather than separately. The Strauch \u0026 Cochran colliery map of 1871 lists Big Mine Run under Taylor, Lindsay \u0026 Co., on Locust Mountain Coal \u0026 Iron Co. land, with 46,514 tons shipped in 1870.",
-                                            "confidence":  "Good. Opening (1853) and the 1899 merger with Centralia Colliery\u0027s reporting are corroborated across two independent sources, with the 1858 split from the companion Bast Colliery cross-referenced in that colliery\u0027s own article. Coordinates supplied by Tom.",
+                                            "confidence":  "Good. Opening (1853) and the 1899 merger with Centralia Colliery\u0027s reporting are corroborated across two independent sources, with the 1858 split from the companion Bast Colliery cross-referenced in that colliery\u0027s own article.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -2755,7 +2755,7 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "UNCHANGED: no map located its breaker (the colliery stopped in 1891 and its surface plant is not drawn on any surviving georeferenced sheet). Earlier approximate pin kept. Accuracy about 150+ m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.78582, -76.31975)."
+                                            "location_note":  "Pin is on the breaker-shaped building beside the \"Big Mine Run Colliery\" name on BMSA_4614-001 (about 1890), KAGE_UP054-0030 and KAGE_UP054-0033, on sheets from the PA Mine Map Atlas (minemaps.psu.edu), on the west side of the hollow opposite Bast. No sheet prints the word \"breaker\"; it is identified by its shape. Accuracy about 40 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.78582, -76.31975."
                                         }
                      },
                      {
@@ -3253,8 +3253,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.17485,
-                                                              40.81389
+                                                              -76.17374,
+                                                              40.81374
                                                           ]
                                       },
                          "properties":  {
@@ -3403,7 +3403,7 @@
                                             "year_closed":  1955,
                                             "status":  "Mining ceased June 25, 1955",
                                             "history":  "The No. 1 shaft was sunk 1888-1890 to a depth of 754 feet, developed on both the north and south dips of the Maple Hill Basin; the colliery worked 17 veins ranging from the 12-foot Buck Mountain to the 43-foot Mammoth. The shaft stood between the Ellangowan and Suffolk collieries, and by 1893 the inspector called Maple Hill \"a model anthracite colliery, both as regards inside and outside equipment,\" with a 21-foot fan over a new air shaft. In 1903 he described it as one of the Philadelphia \u0026 Reading\u0027s most modern and largest-producing collieries. First shipment, 113,887 tons, came in 1892, rising to 307,246 tons in 1893. Three air locomotives replaced mule haulage in 1901 (82 mules had handled all output before then). The No. 2 shaft, with six compartments (four for coal, two for water), was sunk to 1,050 feet in 1903, and an underground slope reached the same depth on the Buck Mountain vein by 1906. Wooden headframes were replaced with steel in 1911. Cumulative shipments reached 16,091,438 tons by 1928. By 1938 haulage included 19 air locomotives and 27 mules, with electrification of the haulage system beginning that year; the last eight mules were retired in September 1948. Cumulative shipments totaled 27,676,556 tons by January 1, 1949. Mining ceased June 25, 1955.",
-                                            "confidence":  "Good for dates (precise opening development 1888-1890 and exact closing date June 25, 1955), though sourced to a single detailed secondary source not yet independently cross-checked. Coordinates supplied by Tom.",
+                                            "confidence":  "Good for dates (precise opening development 1888-1890 and exact closing date June 25, 1955), though sourced to a single detailed secondary source not yet independently cross-checked.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -3417,7 +3417,7 @@
                                                                 "url":  "https://archive.org/details/reportsofinspect1893penn"
                                                             }
                                                         ],
-                                            "location_note":  "NO BREAKER LABELED: from 1931 Maple Hill\u0027s coal went to the St. Nicholas Central Breaker, and no map found labels its own earlier breaker. Pin is on the No. 1 Shaft, labeled on blueprint BMSA_3290/3291-001. Accuracy about 30-50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified. Re-pinned Oct 2026 (previous pin 40.81346, -76.17435).",
+                                            "location_note":  "Pin is on the breaker, labeled \"Maple Hill Breaker (razed)\" on BMSA_5043-001_B, \"Maple Hill Breaker\" on BMSA_3124 and \"Breaker\" on BMSA_3125 and BMSA_3323-001, on sheets from the PA Mine Map Atlas (minemaps.psu.edu), which agree within about 20 m. From 1931 Maple Hill\u0027s coal went to the St. Nicholas Central Breaker. Accuracy about 20 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.81389, -76.17485.",
                                             "related":  [
                                                             {
                                                                 "id":  "suffolk-colliery",
@@ -3760,8 +3760,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.44321,
-                                                              40.77183
+                                                              -76.4442,
+                                                              40.7721
                                                           ]
                                       },
                          "properties":  {
@@ -3798,7 +3798,7 @@
                                             "closed_estimate_note":  "Estimated. Its coal went to the Locust Summit Central Breaker from 1930, and the Reading company put the Locust Summit mines on standby in 1955; the last death recorded at Locust Gap in the state registers is from 1954.",
                                             "status":  "Former Philadelphia \u0026 Reading colliery in the Locust Gap water gap; later fed the Locust Summit Central Breaker",
                                             "confidence":  "Medium for location (breaker identified by shape on several atlas sheets and the 1894 USGS map). Opening year not found. The closing, January 1955, is printed in the state's 1955 annual report.",
-                                            "location_note":  "Pin is on the breaker: the building with a chute up to the railroad beside the \"Locust Gap Colliery, P. \u0026 R. C. \u0026 I. Co.\" label on PA Mine Map Atlas sheet BMSA_5927-028 (also drawn on BMSA_4614-001, BMSA_5927-016, IUPASG_12534 and IUPASG_12548), matching the large building on the 1894 USGS Catawissa map. The sheets do not label it \"breaker\"; it is identified by its shape. This was Locust Gap\u0027s own breaker before 1899; afterward its coal went to the shared breaker at the Locust Spring site. By the 1960s (IUPASG_06648) only the main slope, tender slope and drift remained there. Accuracy about 50 m; not field-verified.",
+                                            "location_note":  "Pin is on the breaker: the building with a chute up to the railroad beside the \"Locust Gap Colliery, P. \u0026 R. C. \u0026 I. Co.\" label, read from BMSA_4614-001, which fits the modern streets and railroad here within 5-20 m. The earlier pin came from BMSA_5927-028, which sits 75-90 m too far east. The sheets do not label it \"breaker\"; it is identified by its shape. This was Locust Gap\u0027s own breaker before 1899; afterward its coal went to the shared breaker at the Locust Spring site. By the 1960s (IUPASG_06648) only the main slope, tender slope and drift remained there. Accuracy about 30 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.77183, -76.44321.",
                                             "history":  "The Locust Gap colliery worked the steeply pitching Mammoth vein in the water gap where Locust Creek cuts through Locust Ridge, about six miles east of Shamokin. By the early 1870s the Philadelphia & Reading Coal & Iron Company was operating it with a double-track coal slope and a single-track pump slope on the Mammoth (E) vein. In 1899 a new breaker built at Locust Gap replaced both the Locust Gap and the neighboring Locust Spring breakers. The colliery worked through East, West and Buck Mountain slopes. At dawn on May 5, 1904, fire swept both slopes and the fan-way of Locust Gap East, burning down the fan and trapping five men: John J. Boylan, Michael Boylan, John Debo, William Meleschefskie and Michael Shannon. All five died. From 1930 its coal went to the new Locust Summit Central Breaker, and it worked on until January 1955: the state's 1955 report shows the Locust Gap Mine working only three days that year, with the footnote \"Discontinued operations January, 1955.\" The state mine inspectors' tonnage table for 1872 credits it with 54,883 tons mined that year, with Kimble & Graeber as operators. The Strauch \u0026 Cochran colliery map of 1871 lists Locust Gap under Graber \u0026 Kemble, on Locust Gap Improvement Co. land, with 38,285 tons shipped in 1870; the same firm ran the neighboring A. S. Wolf colliery.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -4256,8 +4256,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.50555,
-                                                              40.785
+                                                              -76.5065,
+                                                              40.786
                                                           ]
                                       },
                          "properties":  {
@@ -4337,7 +4337,7 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/2181915"
                                                             }
                                                         ],
-                                            "location_note":  "NO BREAKER: Maysville\u0027s coal went to the Glen Burn breaker. Pin is on the \"Maysville No. 2 Slope\" labeled on BMSA_3204-001_A; BMSA_3172-001 labels the same \"No. 2 Slope\" beside Quaker Run. Accuracy about 50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified.",
+                                            "location_note":  "NO BREAKER: Maysville\u0027s coal went to the Glen Burn breaker. Pin is on the mouth of the No. 2 Slope, labeled on BMSA_3352-001; BMSA_3476-001 puts the same mouth within 10 m, and the 1969 USGS Shamokin map shows a shaft symbol and a building there. The earlier pin was on the underground end of the slope. Accuracy about 20 m; located on sheets from the PA Mine Map Atlas (minemaps.psu.edu). Not field-verified. Checked December 2026. Moved in December 2026 from 40.7850, -76.50555.",
                                             "opened_estimated":  true,
                                             "opened_estimate_note":  "The 1874 inspector\u0027s report already describes the Maysville colliery as old and standing full of water, so it opened before then; the year shown is that first mention."
                                         }
@@ -4538,7 +4538,7 @@
                                             "year_opened":  1863,
                                             "year_closed":  1954,
                                             "status":  "Underground mine closed 1954; reserves strip-mined until 1966; plant gone",
-                                            "confidence":  "Medium-good. Dates from one detailed secondary source. No map found labels a breaker; the pin is on the Continental Shaft and its plant.",
+                                            "confidence":  "Medium-good. Dates from one detailed secondary source. No map found labels a breaker, though an earlier breaker-shaped building stood to the west; the pin is on the Continental Shaft and its plant.",
                                             "history":  "Continental, east of Centralia on the former Stephen Girard estate, was opened in 1863 by Robert Gorrell, who also worked Hazel Dell. J. T. Audenried became the operator in 1878, and in 1882 the Lehigh Valley Coal Co. bought him out and shipped coal from Continental into the early 20th century. In 1903 it shipped a record 143,981 tons in nine months, then was shut down on November 30 because demand had fallen. The Hazle Brook Coal Co. took over in the 1930s and produced large tonnages from underground and surface mines; the state accident registers list its Continental and Continental Shaft operations from 1939 to 1954. After a fire left it idle, Continental reopened in late July 1940. Hazle Brook closed the underground mines in 1954. Sanchez Coal Co. strip-mined the Continental reserves from 1956 to 1965, and after the Lehigh Valley Anthracite Co. stripped in 1965 and 1966 a century of mining at Continental ended. The state mine inspectors\u0027 tonnage table for 1872 credits it with 93,139 tons mined that year, with the operator listed as \"R. Gorrell, agent\". The Strauch \u0026 Cochran colliery map of 1871 lists Continental with Goodridge \u0026 Audenried as operator, on Girard Estate land, and 37,653 tons shipped in 1870, so Audenried was involved well before 1878.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -4573,7 +4573,7 @@
                                               "url": "https://archive.org/details/sim_coal-age_1940-09_45_9"
                                           }
                                                         ],
-                                            "location_note":  "NO BREAKER LABELED: no map found names a Continental breaker. Pin is on the \"Continental Shaft\" and its engine house at the railroad curve on federal mine map OSMA_FOLIO_100_W-7-N_03; the 1947 USGS Ashland 1:24,000 map shows a mine symbol and plant building at the same spot (within about 15 m). Accuracy about 30 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified."
+                                            "location_note":  "NO BREAKER LABELED. A breaker-shaped building stood about 157 m west, at 40.80731, -76.31888, under the name \"Continental Colliery\" on BMSA_4614-001 (about 1890) and KAGE_UP054-0030, 0031 and 0033; it was probably an earlier breaker. Pin is on the \"Continental Shaft\" and its engine house at the railroad curve on federal mine map OSMA_FOLIO_100_W-7-N_03; the 1947 USGS Ashland 1:24,000 map shows a mine symbol and plant building at the same spot (within about 15 m). Accuracy about 30 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified."
                                         }
                      },
                      {
@@ -4581,8 +4581,8 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.35846,
-                                                              40.80137
+                                                              -76.35807,
+                                                              40.80068
                                                           ]
                                       },
                          "properties":  {
@@ -4614,7 +4614,7 @@
                                             "closed_estimated":  true,
                                             "closed_estimate_note":  "Estimated. Coalcampusa says Lehigh Valley mined Logan \"into the late 1920s\"; the last underground entry in the state accident registers is from 1930. M. A. Hanna stripped the Logan reserves from 1948 to 1958, and small strippers finished in the early 1960s.",
                                             "status":  "Colliery and patch gone; reserves strip-mined",
-                                            "confidence":  "Medium. NO BREAKER LABELED: the pin is on the Logan Main Slope. Opening year from the state inspector's report for 1880; underground closing year estimated.",
+                                            "confidence":  "Medium. The breaker is identified by its shape on the map, not by a label. Opening year from the state inspector\u0027s report for 1880; underground closing year estimated.",
                                             "history":  "Logan Colliery and its small patch of perhaps ten company houses stood on the west side of Centralia. Lewis A. Reilly & Co., which also ran Centralia Colliery, opened it in 1880: the state inspector's report for that year calls it \"a new colliery opened during 1880\", and fatal accidents there are reported from March 1881. In the 1890s the Lehigh Valley Coal Co. became the operator, as it did at Centralia and Continental, and worked Logan into the late 1920s. Nothing more was produced until the M. A. Hanna Co. strip-mined the Logan reserves from 1948 to 1958; C. Howansky & Paul Auskas and Paul Kerrigan finished the stripping in the early 1960s. The patch had gradually disappeared by the early 21st century.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -4637,7 +4637,7 @@
                                                                 "url":  "https://archive.org/details/reportsofinspect1880penn/page/n86/mode/1up"
                                                             }
                                                         ],
-                                            "location_note":  "NO BREAKER LABELED: Logan had a breaker (see photo), but no surviving map found shows where it stood. Pin is on the \"Main Slope\" beside the \"Logan\" label on Lehigh Valley surface map BMSA_0526-001; the 1894 USGS Catawissa map shows a colliery building about 40 m east. Accuracy about 50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified.",
+                                            "location_note":  "Pin is on the breaker-shaped building on the siding at the \"Logan Colliery\" name on BMSA_4614-001 (about 1890), from the PA Mine Map Atlas (minemaps.psu.edu); the 1894 USGS Catawissa map draws a large building in the same place. It is not lettered \"breaker\"; it is identified by its shape. The Main Slope is about 85 m north-northwest (BMSA_0526-001). Accuracy about 30 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.80137, -76.35846.",
                                             "photos":  [
                                                            {
                                                                "url":  "photos/logan-breaker.webp",
@@ -5276,7 +5276,7 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn at the \"Tunnel Ridge Colliery\" label beside the railroad on the Second Geological Survey mine sheet BMSA_4614-001 (surveyed 1882 to the late 1880s). This is the breaker before the 1897 rebuilding; no surviving map found shows where the 1897 breaker stood, and it may have been on the same site. Accuracy about 40–60 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified."
+                                            "location_note":  "Pin is on the breaker drawn at the \"Tunnel Ridge Colliery\" label beside the railroad on the Second Geological Survey mine sheet BMSA_4614-001 (surveyed 1882 to the late 1880s). This is the breaker before the 1897 rebuilding. The later breaker is labeled on BMSA_3597-001 (1908), centered about 38 m south-east. Accuracy about 40–60 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified."
                                         }
                      },
                      {
@@ -6361,7 +6361,7 @@
                                             "closed_estimated":  true,
                                             "closed_estimate_note":  "USGS gives 1929 for the North Franklin workings as a whole; No. 2\u0027s own closing date was not found.",
                                             "status":  "Abandoned; breaker gone",
-                                            "confidence":  "Low for dates (first described 1878; closing taken from the North Franklin workings as a whole). The breaker location is approximate.",
+                                            "confidence":  "Low for dates (first described 1878; closing taken from the North Franklin workings as a whole). The breaker is labeled on two company maps.",
                                             "history":  "North Franklin No. 2 was the Philadelphia \u0026 Reading\u0027s second colliery at Trevorton. The 1878 inspector\u0027s report places it \"one mile south of Trevorton\", working three levels of drifts in the Rennie drift on the Nos. 8 and 9 veins. It had a 12-foot ventilating fan by 1883, and a fatal accident was reported there in 1889. Later state records list the Reading\u0027s Trevorton workings simply as North Franklin, which USGS records as closed in 1929.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -6388,7 +6388,7 @@
                                                                 "url":  "https://www.minemaps.psu.edu/"
                                                             }
                                                         ],
-                                            "location_note":  "Approximate pin. The breaker is drawn on Zerbe Run south of the gap on the 1880s state survey mine sheet (read at 40.76926, -76.68441); the pin shifts it by the same offset that sheet shows at North Franklin No. 1. USGS SIR 2010-5261 places the North Franklin mine point nearby at 40.7708, -76.6771. Accuracy about 150–300 m until a company map confirms it; not field-verified."
+                                            "location_note":  "Pin is within about 50 m of the \"North Franklin Breaker\" labeled on BMSA_1964-001 and BMSA_1251-001_A, whose center reads 40.7705, -76.6785; the modern road matches within about 10 m. That this last breaker carried on as No. 2 is inferred. The older No. 2 breaker stood about 70 m west-northwest of the pin, at the foot of the plane on BMSA_8716. Accuracy about 50 m. Not field-verified. Checked December 2026."
                                         }
                      },
                      {
@@ -6536,7 +6536,7 @@
                                                                 "url":  "https://archive.org/details/paanthdvrpts193145_images/page/n330"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker: the large building marked with a mine symbol on the north side of the Reading tracks at Mahanoy Plane on the 1950 USGS Shenandoah topographic map, the only colliery there still working after 1914. Accuracy about 30–50 m; located on a georeferenced historical USGS map, not field-verified. Cross-check: PA Mine Map Atlas geologic map BMSA_4614-001 (about 1890) draws the \"Bear Ridge No. 2 Colliery\" breaker within about 70 m of this pin."
+                                            "location_note":  "Pin is on the breaker: the large building marked with a mine symbol on the north side of the Reading tracks at Mahanoy Plane on the 1950 USGS Shenandoah topographic map, the only colliery there still working after 1914. Accuracy about 30–50 m; located on a georeferenced historical USGS map, not field-verified. Company sheets name it: \"James Bros. Breaker\" on BMSA_1734 and \"Breaker (razed)\" on BMSA_5328-002, centered about 50 m south-east. Cross-check: PA Mine Map Atlas geologic map BMSA_4614-001 (about 1890) draws the \"Bear Ridge No. 2 Colliery\" breaker within about 70 m of this pin."
                                         },
                          "geometry":  {
                                           "type":  "Point",
@@ -6644,7 +6644,7 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"Gilberton\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. This is the breaker of about 1890; the article says a new breaker went into operation in 1913, and the 1950 USGS Shenandoah topo shows colliery buildings about 200 m south-west, so the later breaker may have stood there. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the breaker drawn beside the \"Gilberton\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. BMSA_1504, 1509 and 1510 also label a \"Breaker\" here, within about 35 m. The article says a new breaker went into operation in 1913; whether these sheets show that one is not proven. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
                          "geometry":  {
                                           "type":  "Point",
@@ -6965,13 +6965,13 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"Girard Mammoth Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. The breaker built after 1908 (burned and rebuilt in 1912) may not have stood on exactly the same spot. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the last breaker, worked as Raven Run, labeled \"Breaker\" on BMSA_2812-001 (1948) and BMSA_5233-001 (1949), on sheets from the PA Mine Map Atlas (minemaps.psu.edu); the 1947 USGS Ashland map draws the same building. The breaker of about 1890 stood about 200 m north, at 40.81425, -76.26504. Accuracy about 20 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.81425, -76.26504."
                                         },
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.26504,
-                                                              40.81425
+                                                              -76.2655,
+                                                              40.81246
                                                           ]
                                       }
                      },
@@ -7052,13 +7052,13 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"Girard Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the later breaker, labeled \"Breaker\" on BMSA_1455 and drawn on BMSA_1452 and BMSA_1453, on sheets from the PA Mine Map Atlas (minemaps.psu.edu), which agree within about 15 m. The 1880s breaker beside the \"Girard Colliery\" label on BMSA_4614-001 stood about 75 m west. Accuracy about 20 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.79013, -76.27488."
                                         },
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.27488,
-                                                              40.79013
+                                                              -76.27404,
+                                                              40.78992
                                                           ]
                                       }
                      },
@@ -7234,7 +7234,7 @@
                                               "url": "https://archive.org/details/prestoncoalimpro00pres"
                                           }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"Preston Colliery No. 3\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the building drawn beside the \"Preston Colliery No. 3\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. KAGE_UP084-0010_A letters this building \"Boilers\", and no sheet found labels the breaker, so its exact spot is not proven. Accuracy about 40-60 m for the colliery; located on a georeferenced map, not field-verified."
                                         },
                          "geometry":  {
                                           "type":  "Point",
@@ -7809,7 +7809,7 @@
                                             "years_active":  "1864–after 1945 (still working in 1945)",
                                             "year_opened":  1864,
                                             "status":  "Breaker no longer standing",
-                                            "confidence":  "Low for dates: only the 1864 opening was found, from one secondary source. Location is good (labeled breaker on the atlas map).",
+                                            "confidence":  "Low for dates: only the 1864 opening was found, from one secondary source. Location is good (breaker labeled on maps of 1901 and 1913).",
                                             "history":  "Samuel E. Griscom & Co. opened the William Penn Colliery in 1864 to supply coal for iron making in Reading. Three other men had opened a drift on the Mammoth vein earlier that year, but Griscom gained control of the lease. The colliery gave its name to the patch towns of East and West William Penn and by 1877 was owned by the William Penn Coal Company. In 1888 the inspector called it the best-ventilated colliery in his district, with four fans. The Susquehanna Coal Company ran it by 1903, when it built a new supply store, shops, stables and a hoisting engine on the No. 2 shaft, and kept improving it through 1915; by 1918 the operator was the Susquehanna Collieries Company. The state tables list it every year from 1931 to 1945; in 1945 it worked 145 days with 320 men and produced 52,577 tons. In 1913 the Sanborn map noted the village drew its water from the William Penn Colliery and had an alarm whistle at the colliery. The state mine inspectors' tonnage table for 1872 credits it with 89,360 tons mined that year, with William Kendrick as operator. The Strauch \u0026 Cochran colliery map of 1871 lists William Penn under S. E. Griscom \u0026 Co., on Girard Estate land, with 35,364 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -7856,13 +7856,13 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"William Penn Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the later breaker, labeled \"Wm Penn Breaker\" on KAGE_UP086-0026 (dated April 1, 1901) and \"Breaker\" on KAGE_UP065-0019 (1913), on sheets from the PA Mine Map Atlas (minemaps.psu.edu). A large building still stands there on the 1950 USGS Shenandoah map. The 1880s breaker stood about 430 m north-northwest, at 40.81008, -76.22809. Accuracy about 20 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.81008, -76.22809."
                                         },
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.22809,
-                                                              40.81008
+                                                              -76.22605,
+                                                              40.80656
                                                           ]
                                       }
                      },
@@ -8053,7 +8053,7 @@
                                             "year_opened":  1870,
                                             "year_closed":  1916,
                                             "status":  "Breaker no longer standing",
-                                            "confidence":  "Good for dates (Frank Blase\u0027s colliery history). Location is good (breaker drawn and labeled on the atlas map).",
+                                            "confidence":  "Good for dates (Frank Blase\u0027s colliery history). Location is good (breaker labeled on several company maps).",
                                             "history":  "Opened in 1870 by Miller, Hoch & Company with a 393-foot slope on the Mammoth Vein; the first coal, 2,000 tons, shipped in 1871. A deeper slope followed in 1876. The colliery was sold by the sheriff in 1880 but kept working until 1884, when the Philadelphia & Reading Coal & Iron Company leased it. The Reading abandoned it in 1889 and let it flood. Lawrence & Brown pumped it out in 1890, and after they failed in 1892 it was worked as part of the Lawrence Colliery until 1904. The Harleigh-Brookwood Coal Company reopened the workings from 1902, sinking new slopes on the Buck Mountain and smaller veins, and worked Stanton with Lawrence until the Stanton section was abandoned in 1916. Total shipments were 2,434,771 tons. The state mine inspectors' tonnage table for 1872 credits it with 52,989 tons mined that year, with Miller & Maize as operator. The Strauch \u0026 Cochran colliery map of 1871 lists \"Miller \u0026 Maize\" (No. 38), on land of Kear \u0026 Patterson, as \"New\", with no shipments yet in 1870; the dot stands east of Mahanoy Plane on the way to Gilberton, where this colliery was.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -8076,13 +8076,13 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"Stanton Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the breaker, labeled \"Location of Stanton Bkr. razed\" on BMSA_1666, and \"Stanton Breaker\" or \"Breaker\" on BMSA_1734, 1670, 1712, 1726 and 1705, on sheets from the PA Mine Map Atlas (minemaps.psu.edu), all within about 15 m. The earlier pin was on the head of the slope. Accuracy about 15 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.79785, -76.23084."
                                         },
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.23084,
-                                                              40.79785
+                                                              -76.23081,
+                                                              40.79674
                                                           ]
                                       }
                      },
@@ -8234,7 +8234,7 @@
                                             "year_closed":  1933,
                                             "year_opened":  1875,
                                             "status":  "Breaker no longer standing",
-                                            "confidence":  "Good for dates: the 1875 opening is stated by Munsell (1881); 1933 is the last year the state tables show coal produced. Location is good (the atlas map labels it \"Packer Colliery No. 4 Breaker\").",
+                                            "confidence":  "Good for dates: the 1875 opening is stated by Munsell (1881); 1933 is the last year the state tables show coal produced. Location is good (breaker labeled on three company maps).",
                                             "history":  "One of the Lehigh Valley Coal Company's Packer collieries around Lost Creek, named for the railroad's founder Asa Packer. The Historical Society of Pennsylvania holds the company's engineer's records for Packer Nos. 3 and 4 for 1884-1885. In the 1890s the Shenandoah Herald reported a cave-in under the Lehigh Valley Railroad here and several fatal accidents. In 1890 the colliery had been idle for some time because of the depressed coal trade. It did not work in 1900, while the old breaker was taken down and a large new breaker, built to prepare 3,000 tons a day, was put up to handle the coal of Packer Nos. 2 and 3 as well. The company consolidated it with Packer No. 2 (Shenandoah Lost Creek), and in 1904 a Packer No. 2 slope was extended to connect underground with Packer No. 4's workings. A gas explosion on August 22, 1891, killed Joe Pifer and Anthony Miskill. State accident registers list it every year from 1899 to 1917. Munsell's 1881 county history says \"The colliery was opened in 1875 by the Philadelphia Coal Company.\" In 1933 it produced only 1,005 tons, used as colliery fuel; in 1934–36 it kept 11 to 13 men and produced nothing, and from 1939 the state reports it under the Weston breaker, \"Formerly Packer 2-3-4 operated by Lehigh Valley Coal Company.\"",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -8277,13 +8277,13 @@
                                                                 "url":  "https://archive.org/details/paanthdvrpts193145_images/page/n79"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"Packer Colliery No. 4 Breaker\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the later breaker, labeled \"Breaker\" on BMSA_2357-001 (posted to 1932), BMSA_2336-001 and KAGE_UP058-0069, on sheets from the PA Mine Map Atlas (minemaps.psu.edu), which agree within about 12 m. The 1880s breaker, labeled \"Packer Colliery No. 4 Breaker\" on BMSA_4614-001, stood about 70 m east-northeast. Accuracy about 20 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.81406, -76.2290."
                                         },
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.229,
-                                                              40.81406
+                                                              -76.22977,
+                                                              40.81387
                                                           ]
                                       }
                      },
@@ -8327,7 +8327,7 @@
                                             "year_closed":  1884,
                                             "year_opened":  1860,
                                             "status":  "Breaker no longer standing",
-                                            "confidence":  "Medium for the opening (about 1860, from the 1872 inspector's report); no closing year found. Location is good (breaker drawn and labeled on the atlas map).",
+                                            "confidence":  "Medium for the opening (about 1860, from the 1872 inspector\u0027s report); no closing year found. Location is good (building named for the operators, Lee \u0026 Grant).",
                                             "history":  "A colliery on the east side of Shenandoah. Lee, Grant \u0026 Co. worked it from about 1860 through a 100-yard shaft. In 1877 its Mammoth coal was sent to the Indian Ridge shaft, and it was to be converted into a Buck Mountain and Skidmore colliery. In 1873 the Shenandoah City Colliery\u0027s west workings were driven into Plank Ridge\u0027s North Dip workings, the start of joining all the collieries in the basin east of town. By 1884 Plank Ridge, Indian Ridge and Shenandoah City were connected and ventilated by one fan. In May 1895 the old shaft, by then used only for men and timber, was to be permanently abandoned. The site later held the Plank Ridge washery, which reclaimed coal from the old culm banks; mining-school students visited it in the 1890s, and accident registers list it in 1907, 1910 and 1917; the 1920 state table lists the Plank Ridge Washery with 89 men and 119,218 tons. Munsell\u0027s 1881 county history dates the colliery\u0027s opening to 1865. The state mine inspectors\u0027 tonnage table for 1872 credits it with 133,103 tons mined that year, with Lee \u0026 Grant as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Plank Ridge under Lee, Grant \u0026 Co., on land of \"Bowers \u0026 others\", with 81,280 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -8378,13 +8378,13 @@
                                               "url": "https://archive.org/details/per_the-evening-herald_the-evening-herald_1895-05-25_1"
                                           }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"Plank Ridge Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the large building on its own siding at the \"Plank Ridge Colliery\" name on BMSA_4614-001; KAGE_UNK30-0006 names the building there \"Lee \u0026 Grant\", the operators. Neither sheet prints the word \"breaker\". The earlier pin was on the railroad station. Accuracy about 20 m; located on sheets from the PA Mine Map Atlas (minemaps.psu.edu). Not field-verified. Checked December 2026. Moved in December 2026 from 40.82037, -76.19596."
                                         },
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.19596,
-                                                              40.82037
+                                                              -76.19517,
+                                                              40.8198
                                                           ]
                                       }
                      },
@@ -8442,7 +8442,7 @@
                                             "year_closed":  1940,
                                             "year_opened":  1864,
                                             "status":  "Breaker no longer standing",
-                                            "confidence":  "Good for dates: the 1864 opening is stated by Munsell (1881), and the state tables list it through 1940. Location is fair (atlas map plus the 1891 Sanborn map; about 80 m).",
+                                            "confidence":  "Good for dates: the 1864 opening is stated by Munsell (1881), and the state tables list it through 1940. Location is good (breaker labeled on three maps).",
                                             "history":  "A Thomas Coal Company colliery on Girard Estate land just north of Shenandoah, named for the stream and for Peter Kehley, who farmed the site from 1835. Heber S. Thompson, engineer of the Girard Estate, reported on a fire at Kehley's Run Colliery in 1882. The 1891 Sanborn fire-insurance map shows two breakers, No. 1 beside the Lehigh Valley Railroad and an older No. 2 marked \"dilapidated\", with a slope house, engine houses and dirt planes running to the waste heaps. The colliery's UMWA band included Tom Dorsey Sr. and his sons Jimmy and Tommy Dorsey. On the night of July 26–27, 1880, superintendent Jonathan Wasley, inside boss Frank Willman and John Reese, a district superintendent of the Philadelphia & Reading Coal & Iron Company, suffocated in old workings abandoned 14 years earlier (a 1907 county history calls it a gas explosion). There was a mine fire the same year, and in 1881, after water broke into the Kohinoor mine, a court limited how high the water could rise behind the Kehley Run dam. In 1903 no coal was mined there, only coal reclaimed from the culm banks; from 1907 to 1914 the Thomas Colliery Company sank new slopes and drove tunnels, including a new main slope after the old Mammoth slope caved in. Accidents are recorded there every few years from 1899 to 1917. Munsell's 1881 county history says \"It was first opened in 1864, by Jacob Frill, Fisher and J. B. Reber.\" From 1931 to 1937 the state tables list it as the Thomas colliery; in 1938 it is \"Kehley Run\", footnoted \"Formerly Thomas Colliery operated by Thomas Colliery Co.\", and in 1940 the William Penn Colliery Co. worked it 180 days with 188 men for 22,533 tons. It is not listed in 1941. The Strauch \u0026 Cochran colliery map of 1871 lists it as \"Thomas\" (No. 39) under the Thomas Coal Co., on Girard Estate land, with 70,919 tons shipped in 1870; the dot stands just north-east of Shenandoah, where this colliery was.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
@@ -8497,13 +8497,13 @@
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
                                                             }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"Kehley\u0027s Run Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. The pin is on the building at the end of a short north-south siding, which matches the 1891 Sanborn map: Breaker No. 1 stood beside the railroad at the end of the line north of Line Street. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the breaker, labeled \"Kehley Run Breaker\" on BMSA_2936, \"Breaker\" on BMSA_0923 and \"Breaker (razed)\" on BMSA_4935-002, on sheets from the PA Mine Map Atlas (minemaps.psu.edu), which agree within about 10 m; the 1893 USGS map draws a building there too. The earlier pin was on a second colliery building to the south-east, which may have been the other of the two breakers on the 1891 Sanborn map. Accuracy about 15 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.82423, -76.19611."
                                         },
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -76.19611,
-                                                              40.82423
+                                                              -76.19722,
+                                                              40.82485
                                                           ]
                                       }
                      },
@@ -8891,7 +8891,7 @@
                              "closed_estimated": true,
                              "closed_estimate_note": "Estimated. In August 1883 The Columbian reported \"the stoppage of Montana colliery\", and the colliery does not appear in the inspectors' reports after 1883.",
                              "status": "No longer standing; site not checked",
-                             "confidence": "Medium. Breaker drawn on the 1882 state survey mine sheet; opening year from the 1879 inspector's report; closing year from an 1883 newspaper report and the colliery's absence from later inspectors' reports.",
+                             "confidence": "Medium. Breaker labeled on three mine maps; opening year from the 1879 inspector\u0027s report; closing year from an 1883 newspaper report and the colliery\u0027s absence from later inspectors\u0027 reports.",
                              "history": "The village of Montana, now Aristes, was laid out in 1865, and several small collieries worked the hills around it. The first was the Reno Colliery, opened about 1865 by Morris Robison & Co. about a mile west of the village; the 1876 county atlas marks its site as the \"Old Montana Colliery\" at the end of the Lehigh Valley Railroad's Montana Branch, and by 1882 it was abandoned. A \"Montana Coal Company\" ran one colliery in Columbia County in 1873. In 1878 the inspector described a small Montana colliery operated by Miller, Rupp & Beaver on lands of the Locust Mountain Coal and Iron Company: a 50-yard slope on the Lykens Valley vein, six men, selling coal only to local buyers. It was listed as Montana No. 1, abandoned, by 1882. The state survey's 1883 Topographical Sheet No. III marks a \"Lykens Valley Colliery\" slope just east of the village; it was most likely this Montana No. 1, though no record gives the slope's position. In 1879 A. H. Church sank a new slope 111 yards deep on the Mammoth vein at the western edge of the village. He called it the Monroe Colliery; the inspector listed it as Montana No. 2. Church built a breaker and a 10-foot ventilating fan in 1880, drove a 115-foot tunnel across the basin in 1881, and shipped 35,854 tons in 1882. In 1883 he was sinking a new slope on the Lykens Valley vein and pumping out the old Reno workings to reach the Skidmore vein. The partners were Church & Monroe, which explains the Monroe name. In August 1883 the colliery stopped (\"the stoppage of Montana colliery\"), and it does not appear in the inspectors' reports after that year; by 1885 Church was keeping a store. The old Reno was reopened instead: the Lehigh Valley Coal Company owned it by 1885 and built a new breaker, but suspended work that August because the colliery was not paying. That Reno breaker, idle for years and bought by the Morris Ridge Coal Company, burned in December 1894. One newspaper credited it to Church & Monroe, but the other reports call it the old Reno breaker, known as the \"Red Tavern\".",
                              "photo_url": "",
                              "photo_caption": "",
@@ -8958,7 +8958,7 @@
                                      "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42948"
                                  }
                              ],
-                             "location_note": "Pin is on the \"Monroe Colliery\" breaker drawn at the southwest corner of the village of Montana on Second Geological Survey Mine Sheet No. IV (1882). Placed by matching the 1882 village street layout to today's streets in Aristes (the road running south from the bottom of the grid is today's Summit Hill Road). The abandoned Reno Colliery (the 1876 atlas's \"Old Montana Colliery\") is drawn about 1.4 km farther west, near 40.8183, -76.3555. Accuracy about 75 m; not field-verified.",
+                             "location_note": "Pin is on the \"Breaker\" labeled beside \"Monroe Colliery\" on BMSA_6515-001, BMSA_6602-002 and BMSA_6516-001, on sheets from the PA Mine Map Atlas (minemaps.psu.edu), which agree within 8 m. Their village streets match today\u0027s streets in Aristes within about 10 m. The abandoned Reno Colliery (the 1876 atlas\u0027s \"Old Montana Colliery\") is drawn about 1.4 km farther west, near 40.8183, -76.3555. Accuracy about 15 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.81877, -76.3411.",
                              "photos": [
                                  {
                                      "url": "photos/montana-monroe-reno-mine-sheet-1882.webp",
@@ -8975,8 +8975,8 @@
                          "geometry": {
                              "type": "Point",
                              "coordinates": [
-                                 -76.3411,
-                                 40.81877
+                                 -76.3412,
+                                 40.8176
                              ]
                          }
                      },
@@ -10534,13 +10534,13 @@
                                               "url": "https://archive.org/details/lawsofgeneralas_1865penn"
                                           }
                              ],
-                             "location_note": "Pin is on the breaker drawn at \"Green Ridge Colliery, Abandoned\" on the July 1883 state survey. Accuracy about 60 m. Not field-verified.",
-                             "confidence": "High that it existed and was separate from the later Pennsylvania Colliery; medium for the exact spot, which rests on one map."
+                             "location_note": "Pin is on the breaker drawn at \"Green Ridge Colliery, Abandoned\" on the July 1883 state survey (Topographical Sheet III), placed by two tract corners and a stream crossing also drawn on BMSA_4614-001. Accuracy about 25 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.7937, -76.4348.",
+                             "confidence": "High that it existed and was separate from the later Pennsylvania Colliery; medium-good for the exact spot, which rests on one map tied to a second."
                          },
                          "geometry": {
                              "type": "Point",
                              "coordinates": [
-                                 -76.4348,
+                                 -76.4339,
                                  40.7937
                              ]
                          }
@@ -10848,14 +10848,14 @@
                                               "url": "https://archive.org/details/statementpresen00compgoog"
                                           }
                              ],
-                             "location_note": "Pin is on the slope mouth beside the \"Daniel Webster Colliery\" label on the state\u0027s 1880s mine survey (IUPASG_10475), moved about 55 m north to correct a shift in that sheet measured at the Neilson shaft. No breaker is drawn. Accuracy about 75 m. Not field-verified.",
+                             "location_note": "Pin is on the slope head, labeled \"Old Dan Webster Hoisting Slope\" on BMSA_0396-001, whose streets match today\u0027s within about 5 m; the state\u0027s 1880s mine survey (IUPASG_10475) agrees within about 20 m. An earlier 55 m correction to that survey was a mistake. No breaker is drawn. Accuracy about 20 m. Not field-verified. Checked December 2026. Moved in December 2026 from 40.7912, -76.5484.",
                              "confidence": "High for the location, name and opening. The end year is from the Reading company\u0027s own statement."
                          },
                          "geometry": {
                              "type": "Point",
                              "coordinates": [
-                                 -76.5484,
-                                 40.7912
+                                 -76.5481,
+                                 40.7906
                              ]
                          }
                      },
@@ -10997,7 +10997,7 @@
                                               "url": "https://panewsarchive.psu.edu/lccn/sn84026403/1872-06-01/ed-1/seq-3/"
                                           }
                              ],
-                             "location_note": "Pin is on the drift mouth above the \"Frank Gowen No. 1 Colliery\" label on the state\u0027s 1880s mine survey (IUPASG_10475), moved about 55 m north to correct a shift in that sheet measured at the Neilson shaft. No breaker is drawn on the survey, though a breaker of its owners\u0027 burned in 1872. Accuracy about 75 m. Not field-verified.",
+                             "location_note": "Pin is on the drift mouth above the \"Frank Gowen No. 1 Colliery\" label on the state\u0027s 1880s mine survey (IUPASG_10475). An earlier correction placed the pin slightly south; the drift reads about 20 m north of it. No breaker is drawn on the survey, though a breaker of its owners\u0027 burned in 1872. Accuracy about 75 m. Not field-verified.",
                              "confidence": "High for the location and opening. Its working life was short and little else has been found."
                          },
                          "geometry": {
@@ -11271,7 +11271,7 @@
                                      "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
                                  }
                              ],
-                             "location_note": "Pin is on the two drift mouths beside \"Margie Franklin Colliery (Abandoned)\" on the state\u0027s 1880s mine survey (IUPASG_10475). The breaker\u0027s site is not known. Accuracy about 75 m. Not field-verified.",
+                             "location_note": "Pin is on the two drift mouths beside \"Margie Franklin Colliery (Abandoned)\" on the state\u0027s 1880s mine survey (IUPASG_10475). Company map BMSA_8580 shows the same drifts. The breaker\u0027s site is not known; the building on the 1894 USGS map to the north was the Enterprise breaker. Accuracy about 75 m. Not field-verified.",
                              "confidence": "High for the location. The history is thin, and the year of the breaker fire is inferred from its place in Bell\u0027s account."
                          },
                          "geometry": {
