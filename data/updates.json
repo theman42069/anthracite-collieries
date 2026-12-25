@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "date": "2026-12-24T21:25:43-05:00",
+      "title": "14 new pictures for nine collieries",
+      "items": [
+        { "text": "Hammond and Kehley Run have breaker photos printed in 1903.", "link": "index.html#hammond-colliery" },
+        { "text": "Schuylkill has a photo from about 1880, and Glendon has one from about 1885.", "link": "index.html#schuylkill-colliery" },
+        { "text": "Bear Run and Elmwood have photos of their breakers.", "link": "index.html#bear-run-colliery" },
+        { "text": "Turkey Run has a view of the slope, the mine cars and the workers.", "link": "index.html#turkey-run-colliery" },
+        { "text": "The Blaschak breaker has four photos from 2013.", "link": "index.html#blaschak-breaker" },
+        { "text": "Preston No. 3 has a drawing from 1889.", "link": "index.html#preston-no-3-colliery" }
+      ]
+    },
+    {
       "date": "2026-12-24T20:32:38-05:00",
       "title": "46 pictures around Shamokin and Mount Carmel",
       "items": [

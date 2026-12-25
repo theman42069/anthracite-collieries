@@ -4943,6 +4943,11 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Mahanoy City, north of the borough",
                                             "photos":  [
+                                          {
+                                              "url": "photos/schuylkill-colliery-mahanoyhistory-1.webp",
+                                              "caption": "Schuylkill Colliery breaker, about 1880. The name and date are from the Mahanoy Area Historical Society\u0027s caption.",
+                                              "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Public domain by age."
+                                          },
                                                            {
                                                                "url":  "photos/schuylkill-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -5253,6 +5258,21 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "West end of Mahanoy City (Foundry Row)",
                                             "photos":  [
+                                          {
+                                              "url": "photos/elmwood-colliery-mahanoyhistory-1.webp",
+                                              "caption": "\"Elmwood Breaker, Mahanoy City, Pa.\" (undated; the breaker stood from 1871 to 1896).",
+                                              "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Public domain by age."
+                                          },
+                                          {
+                                              "url": "photos/elmwood-colliery-mahanoyhistory-3.webp",
+                                              "caption": "Underground turnout from the Elmwood workings to Tunnel Ridge, about 1900, after the Elmwood breaker had closed.",
+                                              "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Public domain by age."
+                                          },
+                                          {
+                                              "url": "photos/elmwood-colliery-mahanoyhistory-4.webp",
+                                              "caption": "Underground stable captioned \"Elmwood/Tunnel Ridge Colliery,\" about 1900. Which of the two mines it was in is not stated.",
+                                              "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Public domain by age."
+                                          },
                                                            {
                                                                "url":  "photos/elmwood-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -5501,6 +5521,11 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Wiggans (upper Wiggan\u0027s Patch), west of St. Nicholas",
                                             "photos":  [
+                                          {
+                                              "url": "photos/bear-run-colliery-mahanoyhistory-1.webp",
+                                              "caption": "Bear Run Colliery breaker with three men in front (undated; the colliery closed about 1896).",
+                                              "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/collieries.html). Courtesy of Perry Pillar. Photographer unknown. Public domain by age."
+                                          },
                                                            {
                                                                "url":  "photos/bear-run-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -5797,6 +5822,11 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Mahanoy City, just north of the borough (Lawton\u0027s or Glendon patch)",
                                             "photos":  [
+                                          {
+                                              "url": "photos/glendon-colliery-mahanoyhistory-1.webp",
+                                              "caption": "Glendon Colliery breaker, about 1885, with the creek and railroad in front. The name and date are from the Mahanoy Area Historical Society\u0027s caption.",
+                                              "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Public domain by age."
+                                          },
                                                            {
                                                                "url":  "photos/glendon-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -6972,6 +7002,11 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Butler Township, on Raven Run north-east of Girardville",
                                             "photos":  [
+                                          {
+                                              "url": "photos/hammond-colliery-city-trusts-1903-1.webp",
+                                              "caption": "\"New Breaker, Hammond Colliery,\" 1903.",
+                                              "credit": "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1903, p. 91, via Internet Archive (https://archive.org/details/annualreport1903gira/page/n96). Public domain (published in the US before 1931)."
+                                          },
                                                            {
                                                                "url":  "photos/hammond-breaker-plans-1883.webp",
                                                                "caption":  "The Hammond Colliery breaker on the City Girard lands: ground plan, front view and section on the centre line (Second Geological Survey atlas, plate XVIII)",
@@ -7052,6 +7087,11 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Just west of Girardville, south of Mahanoy Creek",
                                             "photos":  [
+                                          {
+                                              "url": "photos/preston-no-3-colliery-phmc-fowler1889-2.webp",
+                                              "caption": "\"Preston Slope No. 3,\" detail from T. M. Fowler\u0027s 1889 bird\u0027s-eye view of Girardville (a drawing, not a photo).",
+                                              "credit": "T. M. Fowler, Girardville, 1889. Pennsylvania State Archives. Public domain by age."
+                                          },
                                                            {
                                                                "url":  "photos/preston-no-3-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -7922,6 +7962,11 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "Turkey Run, south-west of Shenandoah",
                                             "photos":  [
+                                          {
+                                              "url": "photos/turkey-run-colliery-mahanoyhistory-1.webp",
+                                              "caption": "Turkey Run Colliery, Shenandoah: the head of the slope, mine cars and workers. The Mahanoy Area Historical Society dates it about 1910, but the colliery stopped working under its own name in 1900, so it may be older.",
+                                              "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Public domain by age."
+                                          },
                                                            {
                                                                "url":  "photos/turkey-run-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -8208,6 +8253,11 @@
                                             "county":  "Schuylkill County",
                                             "nearest_town":  "North side of Shenandoah",
                                             "photos":  [
+                                          {
+                                              "url": "photos/kehley-run-colliery-city-trusts-1903-2.webp",
+                                              "caption": "\"New Breaker, Kehley\u0027s Run Colliery,\" Thomas Coal Company, 1903. The wooden flume in front was built in 1902.",
+                                              "credit": "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1903, p. 103, via Internet Archive (https://archive.org/details/annualreport1903gira/page/n108). Public domain (published in the US before 1931)."
+                                          },
                                                            {
                                                                "url":  "photos/kehley-run-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -9338,6 +9388,26 @@
                              "status": "Standing and working: photographed loading coal trucks in March 2025.",
                              "history": "Three Blaschak brothers, John, Anthony and Walter, started a coal trucking business in 1937 and took over a deep mine at St. Nicholas in 1945. By the company\u0027s account the breaker was built at St. Nicholas in 1955, when the company began preparing its own coal, and was upgraded in 1967 and 2002; a bagging plant was added in 1978. A state health inspection card records 12 employees at the plant under Anthony Blaschak. It stands about half a kilometer east-southeast of the site of the Reading company\u0027s giant St. Nicholas Breaker, which was demolished in 2018, and is a separate plant.",
                              "photos": [
+                                          {
+                                              "url": "photos/blaschak-breaker-commons-2.webp",
+                                              "caption": "The Blaschak breaker from the south, July 21, 2013.",
+                                              "credit": "Fabartus, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:FAB%27s_BlaschakCoalCompany_IMG_4442_BLASCHAK_%27Modern_Breaker_Coal_Processing_Plant%27.JPG). CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Resized."
+                                          },
+                                          {
+                                              "url": "photos/blaschak-breaker-commons-1.webp",
+                                              "caption": "The breaker seen from the driveway below, July 21, 2013.",
+                                              "credit": "Fabartus, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:FAB%27s_BlaschakCoalCompany_IMG_4440_BLASCHAK_%27Modern_Breaker_Coal_Processing_Plant%27.JPG). CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Resized."
+                                          },
+                                          {
+                                              "url": "photos/blaschak-breaker-commons-4.webp",
+                                              "caption": "A back corner of the plant with employee entrances, July 21, 2013.",
+                                              "credit": "Fabartus, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:FAB%27s_IMG_4492_Plant_back_left_corner%2C_and_several_employee_entrances%40BlaschakCoalCompany.JPG). CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Resized."
+                                          },
+                                          {
+                                              "url": "photos/blaschak-breaker-commons-3.webp",
+                                              "caption": "Reading \u0026 Northern coal cars in the plant yard, July 21, 2013.",
+                                              "credit": "Fabartus, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:FAB%27s_IMG_4509_Reading_and_Northern_Anthracite_Loads_at_BlaschakCoalCompany.JPG). CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Resized."
+                                          },
                                  {
                                      "url": "photos/blaschak-breaker-aerial.webp",
                                      "caption": "The breaker (white roofs, center) between 2018 and 2020. It was still standing in the 2024 aerial.",
