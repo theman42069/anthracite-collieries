@@ -1,6 +1,16 @@
 {
   "updates": [
     {
+      "date": "2026-12-25T18:14:28-05:00",
+      "title": "New history for Continental Colliery",
+      "items": [
+        { "text": "Continental's early history has been rewritten from Girard Estate records. Carter, Shoener & Co. leased it first, not Robert Gorrell, the Lehigh Valley Coal Co. took over in 1879, and it was idle from 1885 to about 1900.", "link": "index.html#continental-colliery" },
+        { "text": "Added the story of a miner trapped at Continental for almost eight days in 1913, fed through a pipe until he was dug out alive.", "link": "index.html#continental-colliery" },
+        { "text": "Three drawings were added: the 1913 rescue plan, a lease map from about 1876 and an 1868 plan of the slope." },
+        { "text": "In the memorial, Patrick Judge and William P. Doyle moved from Centralia to Continental, and two entries for one man killed in 1874 were combined under Wm. Mulhall.", "link": "memorial.html" }
+      ]
+    },
+    {
       "date": "2026-12-25T17:44:27-05:00",
       "title": "17 colliery pins moved to better spots",
       "items": [

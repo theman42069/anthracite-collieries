@@ -4506,7 +4506,10 @@
                                                             ],
                                             "type":  "colliery",
                                             "operators":  [
-                                                              "Robert Gorrell",
+                                                              "Carter, Shoener \u0026 Company",
+                                                              "Continental Coal Company",
+                                                              "Goodridge \u0026 Audenried",
+                                                              "Gorrell \u0026 Audenried",
                                                               "J. T. Audenried",
                                                               "Lehigh Valley Coal Company",
                                                               "Hazle Brook Coal Company",
@@ -4531,15 +4534,30 @@
                                                                "url":  "photos/continental-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_171. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_171.jpg). Public domain (U.S. government work)."
+                                                           },
+                                                           {
+                                                               "url":  "photos/continental-colliery-rescue-plan-1913.webp",
+                                                               "caption":  "How the trapped miner was reached at Continental, September 26 to October 4, 1913. The plan shows the 48.7-foot drill hole used to feed him, the rescue heading dug beside it, and the tin tube that carried his food.",
+                                                               "credit":  "The Colliery Engineer, November 1913, p. 233, Fig. 1, via the Internet Archive (https://archive.org/details/collieryengineer34londuoft/page/n260). Published before 1931, public domain in the United States."
+                                                           },
+                                                           {
+                                                               "url":  "photos/continental-colliery-lease-map-1876.webp",
+                                                               "caption":  "Girard Estate map of the Continental and North Ashland leases, about 1876, with J. T. Audenried as lessee of Continental. It shows the colliery, both railroads and sections of the coal seams.",
+                                                               "credit":  "Heber S. Thompson, engineer, Girard Estate; reprinted in John N. Hoffman, Girard Estate Coal Lands in Pennsylvania, 1801-1884, Smithsonian Institution, 1972, Fig. 14 (https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo20809/pdf/GOVPUB-SI-PURL-gpo20809.pdf). No rights statement found."
+                                                           },
+                                                           {
+                                                               "url":  "photos/continental-colliery-new-slope-1868.webp",
+                                                               "caption":  "Plan and profile of the new slope at Continental Colliery, drawn at Pottsville in March 1868.",
+                                                               "credit":  "Harris Brothers, engineers, Pottsville; reprinted in John N. Hoffman, Girard Estate Coal Lands in Pennsylvania, 1801-1884, Smithsonian Institution, 1972, Fig. 18 (https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo20809/pdf/GOVPUB-SI-PURL-gpo20809.pdf). No rights statement found."
                                                            }
                                                        ],
-                                            "operator":  "Robert Gorrell (1863–1878); J. T. Audenried (1878–1882); Lehigh Valley Coal Co. (1882–early 20th century); Hazle Brook Coal Co. (1930s–1954); Sanchez Coal Co. (stripping, 1956–1965); Lehigh Valley Anthracite Co. (stripping, 1965–1966)",
-                                            "years_active":  "1863 – 1954 underground; stripping to 1966",
+                                            "operator":  "Carter, Shoener \u0026 Co. (1863–about 1864); Continental Coal Co. (1864–1869); Goodridge \u0026 Audenried (1869–1871); Gorrell \u0026 Audenried (1871–1877); J. T. Audenried (1877–1879); Lehigh Valley Coal Co. (1879–1932); Hazle Brook Coal Co. (1930s–1954); Sanchez Coal Co. (stripping, 1956–1965); Lehigh Valley Anthracite Co. (stripping, 1965–1966)",
+                                            "years_active":  "1863 – 1954 underground, idle 1885 to about 1900; stripping to 1966",
                                             "year_opened":  1863,
                                             "year_closed":  1954,
                                             "status":  "Underground mine closed 1954; reserves strip-mined until 1966; plant gone",
-                                            "confidence":  "Medium-good. Dates from one detailed secondary source. No map found labels a breaker, though an earlier breaker-shaped building stood to the west; the pin is on the Continental Shaft and its plant.",
-                                            "history":  "Continental, east of Centralia on the former Stephen Girard estate, was opened in 1863 by Robert Gorrell, who also worked Hazel Dell. J. T. Audenried became the operator in 1878, and in 1882 the Lehigh Valley Coal Co. bought him out and shipped coal from Continental into the early 20th century. In 1903 it shipped a record 143,981 tons in nine months, then was shut down on November 30 because demand had fallen. The Hazle Brook Coal Co. took over in the 1930s and produced large tonnages from underground and surface mines; the state accident registers list its Continental and Continental Shaft operations from 1939 to 1954. After a fire left it idle, Continental reopened in late July 1940. Hazle Brook closed the underground mines in 1954. Sanchez Coal Co. strip-mined the Continental reserves from 1956 to 1965, and after the Lehigh Valley Anthracite Co. stripped in 1965 and 1966 a century of mining at Continental ended. The state mine inspectors\u0027 tonnage table for 1872 credits it with 93,139 tons mined that year, with the operator listed as \"R. Gorrell, agent\". The Strauch \u0026 Cochran colliery map of 1871 lists Continental with Goodridge \u0026 Audenried as operator, on Girard Estate land, and 37,653 tons shipped in 1870, so Audenried was involved well before 1878.",
+                                            "confidence":  "Good for 1863 to 1932, which rests on Girard Estate and state records. Medium for the later years, which rest mostly on one secondary source. No map found labels a breaker, though an earlier breaker-shaped building stood to the west; the pin is on the Continental Shaft and its plant.",
+                                            "history":  "Continental stood east of Centralia on land of the Girard Estate, which leased it to Carter, Shoener \u0026 Co. on July 1, 1863. The Continental Coal Co. soon took over the lease, built the breaker and shipped the first coal late in 1864. Charles L. Goodridge and J. T. Audenried leased it in 1869, and Robert Gorrell, who also worked Hazel Dell, replaced Goodridge late in 1871. (Some later accounts say Gorrell opened it in 1863.) Continental shipped 37,653 tons in 1870 and mined 93,139 tons in 1872. In August 1872 six miners walking home from a night shift were fired on from ambush along the railroad. John Webster died of his wounds and George Davis was shot through the lung. Newspapers blamed the Molly Maguires, or jealousy over jobs. On December 21, 1876 four kegs of powder exploded and killed four men, who were not found until the next morning. In July 1877 the sheriff seized the colliery over a debt Gorrell owed Audenried, with the miners owed months of wages, and Audenried became sole operator. The state inspector called the mine \"deplorable\" in 1878, partly because of smoke from a steam locomotive used underground. The Lehigh Valley Coal Co. took the lease in 1879. It shipped its last coal in January 1885, when the coal companies divided up production and closed some mines, and Continental sat idle for about 15 years. Pumps kept it dry until 1891, when it was connected to the Centralia drainage tunnel, and the old breaker was taken down. The lease was then combined with North Ashland, on terms that sent all the coal through the Centralia breaker. A new shaft was started in 1899 and coal was moving again in 1900. In 1903 Continental shipped a record 143,981 tons in nine months, then was shut down on November 30 because demand had fallen. A fireproof hospital was built at the shaft in 1914 and a washery in 1918. On September 26, 1913 a roof fall trapped a miner in his breast. Rescuers drilled a hole through 48.7 feet of coal, fed him through a pipe, and brought in three of his children to talk to him. They dug through by hand and freed him on October 4, after 7 days and 21 hours. The Colliery Engineer calls him John Tomaschefski; newspapers call him Thomas Toshesky. He accepted a six-week vaudeville contract at $15 a night. The Lehigh Valley Coal Co. kept the lease until 1932. The Hazle Brook Coal Co. took over in the 1930s and produced large tonnages from underground and surface mines; the state accident registers list its Continental and Continental Shaft operations from 1939 to 1954. After a fire left it idle, Continental reopened in late July 1940. Hazle Brook closed the underground mines in 1954. Sanchez Coal Co. strip-mined the Continental reserves from 1956 to 1965, and after the Lehigh Valley Anthracite Co. stripped in 1965 and 1966 a century of mining at Continental ended.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -4571,7 +4589,55 @@
                                           {
                                               "title": "Coal Age, September 1940 (Continental reopened)",
                                               "url": "https://archive.org/details/sim_coal-age_1940-09_45_9"
-                                          }
+                                          },
+                                                            {
+                                                                "title":  "John N. Hoffman, Girard Estate Coal Lands in Pennsylvania, 1801-1884, Smithsonian Studies in History and Technology No. 15, 1972, pp. 29-31 (Lease No. 5)",
+                                                                "url":  "https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo20809/pdf/GOVPUB-SI-PURL-gpo20809.pdf"
+                                                            },
+                                                            {
+                                                                "title":  "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1878 (transfer to the Lehigh Valley Coal Co.)",
+                                                                "url":  "https://archive.org/details/1878annualreport"
+                                                            },
+                                                            {
+                                                                "title":  "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1892 (idle years and drainage tunnel)",
+                                                                "url":  "https://archive.org/details/1892AnnualReport"
+                                                            },
+                                                            {
+                                                                "title":  "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1898 (lease combined with North Ashland)",
+                                                                "url":  "https://archive.org/details/annualreport1898gira"
+                                                            },
+                                                            {
+                                                                "title":  "The Colliery Engineer, November 1913, pp. 233-234, \"Miner Entombed for Eight Days\"",
+                                                                "url":  "https://archive.org/details/collieryengineer34londuoft/page/n260"
+                                                            },
+                                                            {
+                                                                "title":  "New York Times, October 2, 1913, \"Entombed Miner Frantic\"",
+                                                                "url":  "https://archive.org/details/sim_new-york-times_1913-10-02_62_20340"
+                                                            },
+                                                            {
+                                                                "title":  "The Columbian, Bloomsburg, August 23, 1872, p. 3 (ambush of six miners)",
+                                                                "url":  "https://panewsarchive.psu.edu/lccn/sn83032011/1872-08-23/ed-1/seq-3/"
+                                                            },
+                                                            {
+                                                                "title":  "The Columbian, Bloomsburg, July 27, 1877, p. 2 (sheriff\u0027s levy)",
+                                                                "url":  "https://panewsarchive.psu.edu/lccn/sn83032011/1877-07-27/ed-1/seq-2/"
+                                                            },
+                                                            {
+                                                                "title":  "Evening Herald, Shenandoah, March 22, 1899, p. 1 (new shaft)",
+                                                                "url":  "https://panewsarchive.psu.edu/lccn/sn87078000/1899-03-22/ed-1/seq-1/"
+                                                            },
+                                                            {
+                                                                "title":  "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania, 1878",
+                                                                "url":  "https://archive.org/details/reportsofinspect1878penn"
+                                                            },
+                                                            {
+                                                                "title":  "Report of the Department of Mines of Pennsylvania, 1914, Part I (hospital)",
+                                                                "url":  "https://archive.org/details/reportofdepartme191401penn"
+                                                            },
+                                                            {
+                                                                "title":  "Report of the Department of Mines of Pennsylvania, 1918, Part I (washery)",
+                                                                "url":  "https://archive.org/details/reportofdepartme191801penn"
+                                                            }
                                                         ],
                                             "location_note":  "NO BREAKER LABELED. A breaker-shaped building stood about 157 m west, at 40.80731, -76.31888, under the name \"Continental Colliery\" on BMSA_4614-001 (about 1890) and KAGE_UP054-0030, 0031 and 0033; it was probably an earlier breaker. Pin is on the \"Continental Shaft\" and its engine house at the railroad curve on federal mine map OSMA_FOLIO_100_W-7-N_03; the 1947 USGS Ashland 1:24,000 map shows a mine symbol and plant building at the same spot (within about 15 m). Accuracy about 30 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified."
                                         }
