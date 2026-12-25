@@ -2710,9 +2710,14 @@
                                             "photos":  [
                                                            {
                                                                "url":  "photos/big-mine-run-engraving.webp",
-                                                               "caption":  "Engraving of a colliery and its great culm bank above a mining village (19th century).",
-                                                               "credit":  "19th-century lithograph; the atlas or book it came from is not identified. Original source unknown. Public domain in the U.S. by age."
-                                                           }
+                                                               "caption":  "\"Big Mine Run Colliery, Jeremiah Taylor \u0026 Co., Proprietors,\" an engraving printed in 1881.",
+                                                               "credit":  "History of Schuylkill County, Pa. (W. W. Munsell \u0026 Co., 1881), facing p. 179, via Internet Archive (https://archive.org/details/historyofschuylk00newy/page/n189). Public domain (published in the US before 1931)."
+                                                           },
+                                          {
+                                              "url": "photos/big-mine-run-west-colliery-wynninghistory-1864map-1.webp",
+                                              "caption": "\"Locust Mountain Collieries near Ashland, Bast \u0026 Pearson,\" a drawing on the 1864 map of Schuylkill County. Bast and Pearson opened the Big Mine Run workings; the map does not say which breaker is which.",
+                                              "credit": "Map of Schuylkill County by James D. Scott, 1864 (Library of Congress); scan via Wynning History (https://wynninghistory.com/2020/02/21/1864-map/). Public domain by age."
+                                          }
                                                        ],
                                             "operator":  "Gideon Bast and Pearson \u0026 Company (1853-1868); Jeremiah Taylor, Lindsey \u0026 Company (1868-1890s, after Bast\u0027s retirement); Reilly, Lilley \u0026 Lentz (leased 1894-1896); Lehigh Valley Coal Company (from 1896, run together with Centralia Colliery)",
                                             "years_active":  "1853–1899 (operated as a distinct colliery; shipments reported jointly with Centralia Colliery after 1899)",
@@ -4209,7 +4214,7 @@
                                             "closed_estimate_note":  "Estimated. Coalcampusa says the Lehigh Valley Coal Co. ran Primrose until 1914, when it drops out of the state mine records. A surface map annotated April 7, 1952 still shows the breaker and a washery here, and the state accident registers list a Primrose mine of the Peca Coal Co. (the firm that also took over the Morea breaker) from 1951 to January 1956. Whether those later records are this colliery is not certain.",
                                             "status":  "Breaker and washery gone; the ground east of Mahanoy City has been strip-mined",
                                             "confidence":  "Good for location (building labeled \"Breaker\" on a company surface map). Opening year (1862) from two independent histories; closing year is an estimate (see note).",
-                                            "history":  "Primrose, known locally as Steele's Colliery, was opened in 1862 by Steele & Patterson just east of Mahanoy City, working the Primrose, Mammoth and Skidmore veins. Thomas L. Thomas's history of the Mahanoy City collieries says Caleb Kneavles bought it in 1866; coalcampusa instead lists Caldwell & Co. and then Nevills & Co., who leased it in 1872 and worked it, later as the Primrose Coal Co., until 1893. The Lehigh Valley Coal Co. took the colliery over in 1896 and ran it until 1914, when Primrose drops out of the state mine records and may have been folded into Lehigh Valley's nearby Park Colliery. A Philadelphia & Reading geologic map of the Mahanoy basin labels it \"Primrose Colliery No. 7\". The plant survived into the 1950s: a surface plan annotated April 7, 1952 still shows the breaker beside the railroad, a large washery to its east, the boiler house, office and main slope. The state accident registers record a Primrose mine of the Peca Coal Co. from 1951 to 1956. The state mine inspectors' tonnage table for 1872 credits it with 25,000 tons mined that year, with G. Nevills & Co. as operators. The Strauch \u0026 Cochran colliery map of 1871 lists Primrose under Caldwell, Conant \u0026 Co., on Delano Land Co. land, with 35,739 tons shipped in 1870.",
+                                            "history":  "Primrose, known locally as Steele\u0027s Colliery, was opened in 1862 by Steele \u0026 Patterson just east of Mahanoy City, working the Primrose, Mammoth and Skidmore veins. Thomas L. Thomas\u0027s history of the Mahanoy City collieries says Caleb Kneavles bought it in 1866; coalcampusa instead lists Caldwell \u0026 Co. and then Nevills \u0026 Co., who leased it in 1872 and worked it, later as the Primrose Coal Co., until 1893. The Lehigh Valley Coal Co. took the colliery over in 1896 and ran it until 1914, when Primrose drops out of the state mine records and may have been folded into Lehigh Valley\u0027s nearby Park Colliery. A Philadelphia \u0026 Reading geologic map of the Mahanoy basin labels it \"Primrose Colliery No. 7\". The breaker was out of use by January 1935. The buildings may have stood longer: a surface plan annotated April 7, 1952 still shows the breaker beside the railroad, a large washery to its east, the boiler house, office and main slope. The state accident registers record a Primrose mine of the Peca Coal Co. from 1951 to 1956. The state mine inspectors\u0027 tonnage table for 1872 credits it with 25,000 tons mined that year, with G. Nevills \u0026 Co. as operators. The Strauch \u0026 Cochran colliery map of 1871 lists Primrose under Caldwell, Conant \u0026 Co., on Delano Land Co. land, with 35,739 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -4237,7 +4242,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Coal Age, January 1935, p. 28 (Primrose breaker abandoned)",
+                                              "url": "https://archive.org/details/sim_coal-age_1935-01_40_1/page/n27"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker: building labeled \"Breaker\" beside the railroad under the \"Primrose Colliery\" title on surface plan BMSA_0682_A (annotated 4-7-52); the \"Primrose Colliery No. 7\" building on the P\u0026R geologic map BMSA_4614-001 falls about 40 m north. Accuracy about 30-50 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified."
                                         }
@@ -4530,7 +4539,7 @@
                                             "year_closed":  1954,
                                             "status":  "Underground mine closed 1954; reserves strip-mined until 1966; plant gone",
                                             "confidence":  "Medium-good. Dates from one detailed secondary source. No map found labels a breaker; the pin is on the Continental Shaft and its plant.",
-                                            "history":  "Continental, east of Centralia on the former Stephen Girard estate, was opened in 1863 by Robert Gorrell, who also worked Hazel Dell. J. T. Audenried became the operator in 1878, and in 1882 the Lehigh Valley Coal Co. bought him out and shipped coal from Continental into the early 20th century. The Hazle Brook Coal Co. took over in the 1930s and produced large tonnages from underground and surface mines; the state accident registers list its Continental and Continental Shaft operations from 1939 to 1954. Hazle Brook closed the underground mines in 1954. Sanchez Coal Co. strip-mined the Continental reserves from 1956 to 1965, and after the Lehigh Valley Anthracite Co. stripped in 1965 and 1966 a century of mining at Continental ended. The state mine inspectors' tonnage table for 1872 credits it with 93,139 tons mined that year, with the operator listed as \"R. Gorrell, agent\". The Strauch \u0026 Cochran colliery map of 1871 lists Continental with Goodridge \u0026 Audenried as operator, on Girard Estate land, and 37,653 tons shipped in 1870, so Audenried was involved well before 1878.",
+                                            "history":  "Continental, east of Centralia on the former Stephen Girard estate, was opened in 1863 by Robert Gorrell, who also worked Hazel Dell. J. T. Audenried became the operator in 1878, and in 1882 the Lehigh Valley Coal Co. bought him out and shipped coal from Continental into the early 20th century. In 1903 it shipped a record 143,981 tons in nine months, then was shut down on November 30 because demand had fallen. The Hazle Brook Coal Co. took over in the 1930s and produced large tonnages from underground and surface mines; the state accident registers list its Continental and Continental Shaft operations from 1939 to 1954. After a fire left it idle, Continental reopened in late July 1940. Hazle Brook closed the underground mines in 1954. Sanchez Coal Co. strip-mined the Continental reserves from 1956 to 1965, and after the Lehigh Valley Anthracite Co. stripped in 1965 and 1966 a century of mining at Continental ended. The state mine inspectors\u0027 tonnage table for 1872 credits it with 93,139 tons mined that year, with the operator listed as \"R. Gorrell, agent\". The Strauch \u0026 Cochran colliery map of 1871 lists Continental with Goodridge \u0026 Audenried as operator, on Girard Estate land, and 37,653 tons shipped in 1870, so Audenried was involved well before 1878.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -4554,7 +4563,15 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1903, p. 349 (Continental)",
+                                              "url": "https://archive.org/details/annualreport1903gira"
+                                          },
+                                          {
+                                              "title": "Coal Age, September 1940 (Continental reopened)",
+                                              "url": "https://archive.org/details/sim_coal-age_1940-09_45_9"
+                                          }
                                                         ],
                                             "location_note":  "NO BREAKER LABELED: no map found names a Continental breaker. Pin is on the \"Continental Shaft\" and its engine house at the railroad curve on federal mine map OSMA_FOLIO_100_W-7-N_03; the 1947 USGS Ashland 1:24,000 map shows a mine symbol and plant building at the same spot (within about 15 m). Accuracy about 30 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu) and historical USGS topographic maps, not field-verified."
                                         }
@@ -4725,7 +4742,22 @@
                                                                "url":  "photos/morea-colliery-overview.jpg",
                                                                "caption":  "Morea Colliery from above: the breaker with its tall headhouse, the boiler house and stacks at left, and coal cars on the railroad at right, with timber and shops in the yard.",
                                                                "credit":  "Halftone from a book or magazine; the publication is not identified. Original source unknown."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/morea-colliery-coal-age-1915-1.webp",
+                                              "caption": "Morea village, with the store, school, church and station, printed in August 1915.",
+                                              "credit": "Coal Age, August 21, 1915, p. 305, via Internet Archive (https://archive.org/details/coalage8191unse/page/n322). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/morea-colliery-coal-age-1915-2.webp",
+                                              "caption": "Morea, looking up the valley, printed in August 1915.",
+                                              "credit": "Coal Age, August 21, 1915, p. 305, via Internet Archive (https://archive.org/details/coalage8191unse/page/n322). Public domain (published in the US before 1931)."
+                                          },
+                                          {
+                                              "url": "photos/morea-colliery-coal-age-1915-3.webp",
+                                              "caption": "The main street of Morea, printed in August 1915.",
+                                              "credit": "Coal Age, August 21, 1915, p. 305, via Internet Archive (https://archive.org/details/coalage8191unse/page/n322). Public domain (published in the US before 1931)."
+                                          }
                                                        ]
                                         }
                      },
@@ -4922,7 +4954,8 @@
                                             "name":  "Schuylkill Colliery",
                                             "other_names":  [
                                                                 "Focht\u0027s Colliery",
-                                                                "Schuylkill Colliery No. 3"
+                                                                "Schuylkill Colliery No. 3",
+                                                                "East Mahanoy Colliery"
                                                             ],
                                             "type":  "colliery",
                                             "operators":  [
@@ -4976,9 +5009,17 @@
                                                             {
                                                                 "title":  "PA Mine Map Atlas, BMSA_2563 and BMSA_4614-001 (Schuylkill shaft)",
                                                                 "url":  "https://www.minemaps.psu.edu/"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1884, p. 34 (Schuylkill breaker)",
+                                              "url": "https://archive.org/details/reportsofinspect1884penn/page/n45"
+                                          },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1875, p. 100 (East Mahanoy, Focht \u0026 Whittaker)",
+                                              "url": "https://archive.org/details/reportsofinspect1875penn/page/n109"
+                                          }
                                                         ],
-                                            "location_note":  "NO BREAKER LABELED: no map found shows a Schuylkill breaker; after 1897 its coal went to the North Mahanoy breaker. Pin is on the Schuylkill shaft beside the \"Schuylkill No. 1 Slope Hoisting Engine House\" on surface plan BMSA_2563; the \"Schuylkill Colliery No. 3\" shaft symbol on the P\u0026R geologic map BMSA_4614-001 is within about 30 m. Accuracy about 30 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified."
+                                            "location_note":  "NO BREAKER LABELED: no map found shows a Schuylkill breaker, though the 1884 inspector\u0027s report mentions one; after 1897 its coal went to the North Mahanoy breaker. Pin is on the Schuylkill shaft beside the \"Schuylkill No. 1 Slope Hoisting Engine House\" on surface plan BMSA_2563; the \"Schuylkill Colliery No. 3\" shaft symbol on the P\u0026R geologic map BMSA_4614-001 is within about 30 m. Accuracy about 30 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified."
                                         }
                      },
                      {
@@ -5104,7 +5145,17 @@
                                                                "url":  "photos/mahanoy-city-mahanoy-colliery-alternate-title-scenery-of-schuyl-33.webp",
                                                                "caption":  "Mahanoy Colliery, from the stereo series \"Scenery of Schuylkill County, Pa.\" (no. 39)",
                                                                "credit":  "Amos M. Allen (1823-1907), photographer, 1864-1866. New York Public Library, Miriam and Ira D. Wallach Division of Art, Prints and Photographs. Via Wikimedia Commons. Public domain."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/mahanoy-city-colliery-wynninghistory-1864map-2.webp",
+                                              "caption": "\"Mahanoy City Colliery,\" run by Hill \u0026 Harris, a drawing on the 1864 map of Schuylkill County.",
+                                              "credit": "Map of Schuylkill County by James D. Scott, 1864 (Library of Congress); scan via Wynning History (https://wynninghistory.com/2020/02/21/1864-map/). Public domain by age."
+                                          },
+                                          {
+                                              "url": "photos/mahanoy-city-colliery-fowler1889-1.webp",
+                                              "caption": "\"Hills Breaker,\" detail from T. M. Fowler\u0027s 1889 bird\u0027s-eye view of Mahanoy City (a drawing).",
+                                              "credit": "T. M. Fowler, bird\u0027s-eye view of Mahanoy City, 1889. Pennsylvania State Archives (https://www.phmc.state.pa.us/bah/dam/mg/di/m011_0567/Fowler.htm). Public domain by age."
+                                          }
                                                        ],
                                             "operator":  "Hill \u0026 Harris (1860–1870); Rommel, Hill \u0026 Harris (1870–1873); Philadelphia \u0026 Reading Coal and Iron Co. (1873–1953)",
                                             "years_active":  "1860 – March 15, 1953",
@@ -5273,6 +5324,11 @@
                                               "caption": "Underground stable captioned \"Elmwood/Tunnel Ridge Colliery,\" about 1900. Which of the two mines it was in is not stated.",
                                               "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Public domain by age."
                                           },
+                                                           {
+                                                               "url": "photos/elmwood-colliery-fowler1889-1.webp",
+                                                               "caption": "\"Foundry Breaker,\" detail from T. M. Fowler\u0027s 1889 bird\u0027s-eye view of Mahanoy City (a drawing). It stands where the Elmwood breaker was, so it is likely the Elmwood.",
+                                                               "credit": "T. M. Fowler, bird\u0027s-eye view of Mahanoy City, 1889. Pennsylvania State Archives (https://www.phmc.state.pa.us/bah/dam/mg/di/m011_0567/Fowler.htm). Public domain by age."
+                                                           },
                                                            {
                                                                "url":  "photos/elmwood-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, September 13, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -5497,11 +5553,11 @@
                                             "id":  "bear-run-colliery",
                                             "name":  "Bear Run Colliery",
                                             "other_names":  [
-                                                                "Wiggan \u0026 Treibels\u0027 Colliery"
+                                                                "Wiggan \u0026 Treibles\u0027 Colliery"
                                                             ],
                                             "type":  "colliery",
                                             "operators":  [
-                                                              "Wiggan \u0026 Treibels",
+                                                              "Wiggan \u0026 Treibles",
                                                               "Philadelphia and Reading Coal and Iron Company"
                                                           ],
                                             "status_tags":  [
@@ -5527,18 +5583,23 @@
                                               "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/collieries.html). Courtesy of Perry Pillar. Photographer unknown. Public domain by age."
                                           },
                                                            {
+                                                               "url": "photos/bear-run-colliery-wynninghistory-1864map-1.webp",
+                                                               "caption": "\"Bear Run Colliery, Wiggan \u0026 Triebels,\" a drawing on the 1864 map of Schuylkill County. This was the first breaker; a new one went up in 1871.",
+                                                               "credit": "Map of Schuylkill County by James D. Scott, 1864 (Library of Congress); scan via Wynning History (https://wynninghistory.com/2020/02/21/1864-map/). Public domain by age."
+                                                           },
+                                                           {
                                                                "url":  "photos/bear-run-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_45. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_45.jpg). Public domain (U.S. government work)."
                                                            }
                                                        ],
-                                            "operator":  "George Wiggan and Treibels (late 1850s – ?); Philadelphia \u0026 Reading Coal and Iron Co. (by the 1890s)",
+                                            "operator":  "George Wiggan and Treibles (late 1850s – ?); Philadelphia \u0026 Reading Coal and Iron Co. (by the 1890s)",
                                             "years_active":  "1863 – spring 1896 (breaker abandoned by April 21, 1896); the mine was worked through St. Nicholas after that",
                                             "year_opened":  1863,
                                             "year_closed":  1896,
                                             "status":  "Breaker abandoned in early 1896 and dismantled that year; coal from the mine went to the St. Nicholas breaker",
                                             "confidence":  "Good for the end of the breaker: on April 21, 1896 the Shenandoah Evening Herald reports the mine foreman regretting \"the abandonment of the old Bear Run breaker\", and the 1896 state mine report lists Bear Run as dismantled during the year, with its coal prepared at St. Nicholas. Opening only roughly dated (late 1850s, shipping by 1863). Breaker location from the 1880s state survey map.",
-                                            "history":  "Wiggan & Treibels' Colliery stood at upper Wiggan's, west of St. Nicholas, and was later known as the Bear Run Colliery. George Wiggan was an Englishman who had mined near Tamaqua for twenty years before coming to the Mahanoy valley; he lived in Mahanoy City, and the opening of his mine brought the Parmley family to town. Munsell's 1881 county history says Wiggan and C. H. R. Treibles opened the colliery in 1863, built a small breaker that year and put up a new one in 1871; a 1987 Mahanoy City history column places the start in the late 1850s and says the mine was ready to ship when the Mahanoy Tunnel opened in 1863. By the 1890s it was a Philadelphia & Reading colliery. Its foreman, Ralph Piatt, had worked it for years as a so-called exhausted mine; in April 1896 the Shenandoah Evening Herald reported that he regretted the abandonment of the old Bear Run breaker, believing it could still have been used profitably for years. The state mine report for 1896 lists Bear Run as dismantled during the year; mining went on, and the coal was prepared at the St. Nicholas breaker. Men were still being hurt in the Bear Run mine in 1897. Later maps show only Bear Run Station. The state mine inspectors' tonnage table for 1872 credits it with 74,430 tons mined that year, with Wiggan & Trebles as operators. The Strauch \u0026 Cochran colliery map of 1871 lists Bear Run under Wiggan \u0026 Tribles, with 43,507 tons shipped in 1870.",
+                                            "history":  "Wiggan \u0026 Treibles\u0027 Colliery stood at upper Wiggan\u0027s, west of St. Nicholas, and was later known as the Bear Run Colliery. George Wiggan was an Englishman who had mined near Tamaqua for twenty years before coming to the Mahanoy valley; he lived in Mahanoy City, and the opening of his mine brought the Parmley family to town. Munsell\u0027s 1881 county history says Wiggan and C. H. R. Treibles opened the colliery in 1863, built a small breaker that year and put up a new one in 1871; a 1987 Mahanoy City history column places the start in the late 1850s and says the mine was ready to ship when the Mahanoy Tunnel opened in 1863. By the 1890s it was a Philadelphia \u0026 Reading colliery. Its foreman, Ralph Piatt, had worked it for years as a so-called exhausted mine; in April 1896 the Shenandoah Evening Herald reported that he regretted the abandonment of the old Bear Run breaker, believing it could still have been used profitably for years. The state mine report for 1896 lists Bear Run as dismantled during the year; mining went on, and the coal was prepared at the St. Nicholas breaker. Men were still being hurt in the Bear Run mine in 1897. Later maps show only Bear Run Station. The state mine inspectors\u0027 tonnage table for 1872 credits it with 74,430 tons mined that year, with Wiggan \u0026 Trebles as operators. The Strauch \u0026 Cochran colliery map of 1871 lists Bear Run under Wiggan \u0026 Tribles, with 43,507 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -5806,7 +5867,7 @@
                                                               "Abram Pott",
                                                               "Alfred Lawton",
                                                               "James B. Boylan",
-                                                              "J. C. Hayden \u0026 Company",
+                                                              "J. C. Haydon \u0026 Company",
                                                               "Philadelphia and Reading Coal and Iron Company"
                                                           ],
                                             "status_tags":  [
@@ -5833,13 +5894,13 @@
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_091358_aqs_4r_184. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_091358_aqs_4r_184.jpg). Public domain (U.S. government work)."
                                                            }
                                                        ],
-                                            "operator":  "Abram Pott (1861–1863); Alfred Lawton (1863–1866); James B. Boylan (1866–1876); J. C. Hayden \u0026 Co., lessees of the Delano Land Co. (1876–1893); leased to the Philadelphia \u0026 Reading (from February 1893)",
+                                            "operator":  "Abram Pott (1861–1863); Alfred Lawton (1863–1866); James B. Boylan (1866–1876); J. C. Haydon \u0026 Co., lessees of the Delano Land Co. (1876–1893); leased to the Philadelphia \u0026 Reading (from February 1893)",
                                             "years_active":  "1861 – 1895",
                                             "year_opened":  1861,
                                             "year_closed":  1895,
                                             "status":  "Abandoned about 1895; breaker gone",
                                             "confidence":  "Fair. Opening year (1861; one township history says 1860) and owners to 1876 from Thomas L. Thomas; lease to the Reading (February 1893) and later mentions from the Evening Herald; closing year from the state mine reports (last listed 1895). Breaker location from the 1880s state survey map.",
-                                            "history":  "Glendon, first called Lawton's Colliery, was opened in 1861 (Munsell's 1881 county history says 1860) by Abram Pott, who built a small breaker in 1862. In 1863 he sold it to Alfred Lawton, who built a larger breaker. James B. Boylan bought it in 1866 and ran it until 1876, when the Delano Land Co. took possession and leased it to J. C. Hayden & Co. — J. C. Hayden of Jeansville, Francis Robinson of York and Dr. Thomas N. Patterson of Summit Hill. Patterson moved to Mahanoy City to manage it. The veins worked were the Seven Foot, Buck Mountain and Skidmore. A gas explosion killed a boy, Joseph Noakes, in May 1879, and another killed Thomas McWilliams in April 1892. In February 1893 the Hayden company leased Glendon to the Reading; it then employed 400 hands and produced about 100,000 tons a year. The colliery was still working in April 1894 and is listed for the last time in the state mine report for 1895. By 1898 it was spoken of as \"the old abandoned workings of the Glendon colliery\", and in 1899 culm from the old Glendon banks was used to fill the Elmwood workings. The little village of Lawton's, or Glendon, near the Pleasant Hill picnic ground had nine houses. The state mine inspectors' tonnage table for 1872 credits it with 50,000 tons mined that year, with J. B. Boylan as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Glendon under J. B. Boylan, on Delano Land Co. land, with 28,251 tons shipped in 1870.",
+                                            "history":  "Glendon, first called Lawton\u0027s Colliery, was opened in 1861 (Munsell\u0027s 1881 county history says 1860) by Abram Pott, who built a small breaker in 1862. In 1863 he sold it to Alfred Lawton, who built a larger breaker. James B. Boylan bought it in 1866 and ran it until 1876, when the Delano Land Co. took possession and leased it to J. C. Haydon \u0026 Co. — J. C. Haydon of Jeansville, Francis Robinson of York and Dr. Thomas N. Patterson of Summit Hill. Patterson moved to Mahanoy City to manage it. The veins worked were the Seven Foot, Buck Mountain and Skidmore. A gas explosion killed a boy, Joseph Noakes, in May 1879, and another killed Thomas McWilliams in April 1892. In February 1893 the Haydon company leased Glendon to the Reading; it then employed 400 hands and produced about 100,000 tons a year. The colliery was still working in April 1894 and is listed for the last time in the state mine report for 1895. By 1898 it was spoken of as \"the old abandoned workings of the Glendon colliery\", and in 1899 culm from the old Glendon banks was used to fill the Elmwood workings. The little village of Lawton\u0027s, or Glendon, near the Pleasant Hill picnic ground had nine houses. The state mine inspectors\u0027 tonnage table for 1872 credits it with 50,000 tons mined that year, with J. B. Boylan as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Glendon under J. B. Boylan, on Delano Land Co. land, with 28,251 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -5871,7 +5932,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1881, p. 48 (J. C. Haydon \u0026 Co.)",
+                                              "url": "https://archive.org/details/reportsofinspect1881penn/page/n71"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn at the \"Glendon Colliery\" label on the Second Geological Survey mine sheet BMSA_4614-001 (surveyed 1882 to the late 1880s). On the same sheet the North Mahanoy and Schuylkill breakers fall 22 and 28 m from their company-map pins. Accuracy about 40–60 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified.",
                                             "closed_estimated":  true,
@@ -5921,12 +5986,12 @@
                                                            }
                                                        ],
                                             "operator":  "Shoemaker of Trenton, N.J. (1864–1870); Bedford \u0026 Co. (1870–1874); Fisher Hazard (from 1874); Lentz, Lilly \u0026 Co. (by 1885)",
-                                            "years_active":  "1864 – closing year not found",
+                                            "years_active":  "1864 – 1884 (then part of Park No. 1)",
                                             "year_opened":  1864,
-                                            "year_closed":  1886,
+                                            "year_closed":  1884,
                                             "status":  "Breaker gone",
-                                            "confidence":  "Fair. Opening year and owners to 1874 from Thomas L. Thomas; Lentz, Lilly \u0026 Co. from an 1885 map of Mahanoy City; no closing date found. Breaker location from the 1880s state survey map, which labels it \"West Lehigh (Malvern) Colliery\".",
-                                            "history":  "Shoemaker's Colliery, later the West Lehigh, was opened in 1864 by a man named Shoemaker from Trenton, New Jersey, at the place still called Shoemakers north of Mahanoy City. He sold it to Bedford & Co. in 1870, and in 1874 Fisher Hazard became the owner, with Mark D. Bowman as superintendent and Robert J. Bowman as outside foreman. Twenty-four tenement houses belonged to the colliery. In 1884 Lentz, Lilly & Co. connected the West Lehigh with their Coplay colliery, to work both as Park No. 1, and by 1885 they were working the West Lehigh slope; in 1886 the inspector described the old West Lehigh workings as abandoned and full of water. The 1880s state survey map shows the breaker as \"West Lehigh (Malvern) Colliery\" on the slope level of the Buck Mountain vein. When it closed was not found.",
+                                            "confidence":  "Fair. Opening year and owners to 1874 from Thomas L. Thomas; Lentz, Lilly \u0026 Co. from an 1885 map of Mahanoy City; the end as a separate colliery (1884) from the inspector\u0027s report. Breaker location from the 1880s state survey map, which labels it \"West Lehigh (Malvern) Colliery\".",
+                                            "history":  "Shoemaker\u0027s Colliery, later the West Lehigh, was opened in 1864 by a man named Shoemaker from Trenton, New Jersey, at the place still called Shoemakers north of Mahanoy City. He sold it to Bedford \u0026 Co. in 1870, and in 1874 Fisher Hazard became the owner, with Mark D. Bowman as superintendent and Robert J. Bowman as outside foreman. Twenty-four tenement houses belonged to the colliery. In 1884 Lentz, Lilly \u0026 Co. connected the West Lehigh with their Coplay colliery, to work both as Park No. 1, and by 1885 they were working the West Lehigh slope; in 1886 the inspector described the old West Lehigh workings as abandoned and full of water. The 1880s state survey map shows the breaker as \"West Lehigh (Malvern) Colliery\" on the slope level of the Buck Mountain vein. It ended as a separate colliery in 1884, when it was joined to Coplay.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -5950,11 +6015,15 @@
                                                             {
                                                                 "title":  "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania, 1886 (abandoned West Lehigh workings)",
                                                                 "url":  "https://archive.org/details/reportsofinspect1886penn"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1884, p. 28 (joined to Coplay as Park No. 1)",
+                                              "url": "https://archive.org/details/reportsofinspect1884penn/page/n39"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn at the \"West Lehigh (Malvern) Colliery\" label on the Second Geological Survey mine sheet BMSA_4614-001 (surveyed 1882 to the late 1880s). Accuracy about 40–60 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified.",
-                                            "closed_estimated":  true,
-                                            "closed_estimate_note":  "The 1884 inspector's report says Lentz, Lilly & Co. had joined the West Lehigh to the Coplay colliery, to be worked as Park No. 1, and the 1886 report speaks of the abandoned West Lehigh workings, full of water. No exact closing date was found; 1886 is the year it is first called abandoned."
+                                            "closed_estimated":  false,
+                                            "closed_estimate_note":  ""
                                         }
                      },
                      {
@@ -6368,7 +6437,7 @@
                                                                "credit":  "USDA Agricultural Stabilization and Conservation Service aerial survey, flown by Keystone Aerial Surveys, Inc.; frame schuylkill_081271_aqs_2mm_12. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1970/schuylkill_1971/schuylkill_1971_photos_jpg_400/schuylkill_081271_aqs_2mm_12.jpg). Public domain (U.S. government work)."
                                                            }
                                                        ],
-                                            "operator":  "White, Fowler \u0026 Co. (by 1872); McNeal Coal Co. (1873); Philadelphia \u0026 Reading Coal and Iron Co. (1874 – c. 1885)",
+                                            "operator":  "McNeal Coal Co. (by 1870); White, Fowler \u0026 Co. (1872); McNeal Coal Co. (1873); Philadelphia \u0026 Reading Coal and Iron Co. (1874 – c. 1885)",
                                             "years_active":  "c. 1863 – c. 1885",
                                             "year_opened":  1863,
                                             "year_closed":  1885,
@@ -6376,7 +6445,7 @@
                                             "closed_estimate_note":  "The colliery is last listed in the 1885 inspector\u0027s report and is described as abandoned and flooded in the 1886 report; no exact date found.",
                                             "status":  "Abandoned by 1886; breaker gone",
                                             "confidence":  "Fair. Opening year from the 1872 report (\"nine years in operation\"); operators from the 1872–1874 reports; abandonment from the 1886 report. Breaker location from the 1880s state survey map, where it is labeled \"Yatesville Colliery\" on the James McNeal tract.",
-                                            "history":  "The McNeal colliery at Yatesville worked the Primrose (G) vein on the McNeal estate, next to the Knickerbocker colliery. The 1872 inspector\u0027s report lists McNeal Colliery No. 1 at \"Yeatsville\", run by White, Fowler \u0026 Co., as nine years in operation, with a slope sunk in two lifts on the Primrose vein and a tunnel to the E (Mammoth) vein on the McNeal level. In 1873 the McNeal Coal Co. had two double-track slopes, 95 and 160 yards deep, a 15-foot fan, and 210 men and boys, shipping about 75 cars a day. That year the Philadelphia \u0026 Reading, which had just bought Knickerbocker, announced that Knickerbocker\u0027s slope and breaker would be given up and its coal prepared at the McNeal breaker. From 1874 the Reading ran the colliery as \"Yeatsville\", with a locomotive hauling coal in from the Barry workings and a tunnel north to the 10-foot and D veins. It is listed until 1885. By 1886 the Yatesville colliery was abandoned and full of water, and Ellangowan\u0027s gangway was stopped short of it for safety. Knickerbocker\u0027s later workings were driven into the old Yatesville ground.",
+                                            "history":  "The McNeal colliery at Yatesville worked the Primrose (G) vein on the McNeal estate, next to the Knickerbocker colliery. The McNeal Coal Company was at work here by 1870. The 1872 inspector\u0027s report lists McNeal Colliery No. 1 at \"Yeatsville\", run by White, Fowler \u0026 Co., as nine years in operation, with a slope sunk in two lifts on the Primrose vein and a tunnel to the E (Mammoth) vein on the McNeal level. In 1873 the McNeal Coal Co. had two double-track slopes, 95 and 160 yards deep, a 15-foot fan, and 210 men and boys, shipping about 75 cars a day. That year the Philadelphia \u0026 Reading, which had just bought Knickerbocker, announced that Knickerbocker\u0027s slope and breaker would be given up and its coal prepared at the McNeal breaker. From 1874 the Reading ran the colliery as \"Yeatsville\", with a locomotive hauling coal in from the Barry workings and a tunnel north to the 10-foot and D veins. It is listed until 1885. By 1886 the Yatesville colliery was abandoned and full of water, and Ellangowan\u0027s gangway was stopped short of it for safety. Knickerbocker\u0027s later workings were driven into the old Yatesville ground.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -6400,7 +6469,11 @@
                                                             {
                                                                 "title":  "PA Mine Map Atlas, BMSA_4614-001 (Yatesville Colliery breaker)",
                                                                 "url":  "https://www.minemaps.psu.edu/"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1870, p. 64 (McNeal Coal Company)",
+                                              "url": "https://archive.org/details/reportsofinspect1870penn/page/n75"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn at the \"Yatesville Colliery\" label on the Second Geological Survey mine sheet BMSA_4614-001 (surveyed 1882 to the late 1880s), next to its No. 1 slope. Accuracy about 40–60 m; located on georeferenced maps from the PA Mine Map Atlas (minemaps.psu.edu), not field-verified."
                                         }
@@ -6508,7 +6581,12 @@
                                                                "url":  "photos/gilberton-water-shaft-postcard.webp",
                                                                "caption":  "Water Shaft, Gilberton, Pa. (postcard)",
                                                                "credit":  "Postcard, postmarked Mahanoy City, May 27, 1907 (back: https://oa-psa.libnova.com/view/1195295). Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195613). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/gilberton-colliery-wynninghistory-1864map-2.webp",
+                                              "caption": "\"Tyson \u0026 Kendrick, Gilberton Colliery,\" a drawing on the 1864 map of Schuylkill County.",
+                                              "credit": "Map of Schuylkill County by James D. Scott, 1864 (Library of Congress); scan via Wynning History (https://wynninghistory.com/2024/03/28/gilberton-colliery-1863/). Public domain by age."
+                                          }
                                                        ],
                                             "operator":  "Kendrick \u0026 Tyson (1862–1864); Gilberton Coal Co. (H. K. Smith \u0026 Co., 1864–1879); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1879–1938)",
                                             "years_active":  "1862–1938 (November 10, 1938 per a later historian; unconfirmed)",
@@ -6773,12 +6851,12 @@
                                                            }
                                                        ],
                                             "operator":  "Jacob S. Lawrence, Michael Merkle \u0026 Co. (1868–1881); Lawrence, Brown \u0026 Co. (1881–1892); Moore \u0026 Burchell (1892–1894); Gilbert Coal Co. (1894–1897); Lawrence Coal Co. (1897–1904); Harleigh-Brookwood Coal Co. (from 1914)",
-                                            "years_active":  "1868–1904; reopened 1914 (worked with Stanton from 1916)",
+                                            "years_active":  "1868–1902 (flooded April 1902, abandoned 1904); reopened 1914 (worked with Stanton from 1916)",
                                             "year_opened":  1868,
                                             "year_closed":  1904,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Fair. Dates are from the Reading Anthracite Co. historian. The colliery was abandoned in 1904 and reopened in 1914; its final closing date was not found.",
-                                            "history":  "Jacob S. Lawrence, Michael Merkle \u0026 Co. opened the colliery in 1868 with a 285-foot slope on the Mammoth vein and shipped 29,848 tons in 1869. A second, parallel hoisting slope followed in 1873, and by 1875 the slope reached the third level. Lawrence, Brown \u0026 Co. took over in 1881 and in 1885 sank a 1,293-foot slope on the Skidmore vein. In 1889 the lease was extended to the coal left in the old Stanton colliery, but pumping out Stanton\u0027s water in a weak coal market broke the firm in 1892. Moore \u0026 Burchell, the landowners\u0027 Gilbert Coal Co. and the Lawrence Coal Co. followed until the colliery was abandoned in 1904. The Harleigh-Brookwood Coal Company reopened it in 1914 and from 1916 ran Lawrence and Stanton as one. Lawsuits by the Reading Railway and the landowners dogged it for years over the danger its mining posed to the Mahanoy Plane above. Shipments reached 7,284,705 tons by 1928. The Strauch \u0026 Cochran colliery map of 1871 lists Lawrence under Lawrence, Merkle \u0026 Co., with 36,414 tons shipped in 1870.",
+                                            "history":  "Jacob S. Lawrence, Michael Merkle \u0026 Co. opened the colliery in 1868 with a 285-foot slope on the Mammoth vein and shipped 29,848 tons in 1869. A second, parallel hoisting slope followed in 1873, and by 1875 the slope reached the third level. Lawrence, Brown \u0026 Co. took over in 1881 and in 1885 sank a 1,293-foot slope on the Skidmore vein. In 1889 the lease was extended to the coal left in the old Stanton colliery, but pumping out Stanton\u0027s water in a weak coal market broke the firm in 1892. Moore \u0026 Burchell, the landowners\u0027 Gilbert Coal Co. and the Lawrence Coal Co. followed. The flood of April 1902 drowned the mine, and it stood idle until it was abandoned in 1904. The Harleigh-Brookwood Coal Company reopened it in 1914, with a new breaker able to handle 3,500 tons a day, and from 1916 ran Lawrence and Stanton as one. Lawsuits by the Reading Railway and the landowners dogged it for years over the danger its mining posed to the Mahanoy Plane above. Shipments reached 7,284,705 tons by 1928. The Strauch \u0026 Cochran colliery map of 1871 lists Lawrence under Lawrence, Merkle \u0026 Co., with 36,414 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -6794,7 +6872,15 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Miller, History of Frackville (1904), p. 30 (drowned out in April 1902)",
+                                              "url": "https://archive.org/details/historyoffrackvi00mill_0/page/n35"
+                                          },
+                                          {
+                                              "title": "Report of the Department of Mines of Pennsylvania, 1914, p. 404 (new breaker)",
+                                              "url": "https://archive.org/details/reportofdepartme191401penn/page/n411"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn beside the \"Lawrence Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. The breaker is the small building drawn at the head of its slope. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
@@ -6990,7 +7076,8 @@
                                             "operators":  [
                                                               "Connor \u0026 Patterson",
                                                               "Agard, Moodie \u0026 Company",
-                                                              "Philadelphia and Reading Coal and Iron Company"
+                                                              "Philadelphia and Reading Coal and Iron Company",
+                                                              "Hammond Coal Company"
                                                           ],
                                             "status_tags":  [
                                                                 "demolished"
@@ -7011,15 +7098,27 @@
                                                                "url":  "photos/hammond-breaker-plans-1883.webp",
                                                                "caption":  "The Hammond Colliery breaker on the City Girard lands: ground plan, front view and section on the centre line (Second Geological Survey atlas, plate XVIII)",
                                                                "credit":  "Drawn by V. E. Briend, 1883. Second Geological Survey of Pennsylvania, Report AC, Atlas Plate XVIII. Penn State University Libraries (https://digital.libraries.psu.edu/digital/collection/pageol/id/52675). Public domain."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/hammond-colliery-wynninghistory-1864map-1.webp",
+                                              "caption": "Conner \u0026 Patterson\u0027s colliery at Girardville, the forerunner of the Hammond, drawn on the 1864 map of Schuylkill County. The map titles it \"Girard Colliery\"; it is not the separate Girard Colliery on this map.",
+                                              "credit": "Map of Schuylkill County by James D. Scott, 1864 (Library of Congress); scan via Wynning History (https://wynninghistory.com/2020/02/21/1864-map/). Public domain by age."
+                                          },
+                                          {
+                                              "url": "photos/hammond-colliery-psu-platt1881-1.webp",
+                                              "caption": "Plan of the Hammond Colliery breaker, dated December 1878: ground plan, front view and section.",
+                                              "credit": "Second Geological Survey of Pennsylvania, 1881. Penn State University Libraries (https://digital.libraries.psu.edu/digital/collection/pageol/id/52522). Public domain."
+                                          }
                                                        ],
-                                            "operator":  "James J. Connor \u0026 Joseph D. Patterson (1861–1866); Connor \u0026 Son (1866–1869); Agard, Moodie \u0026 Co. (1869–1876); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1876–1939)",
-                                            "years_active":  "1861–November 10, 1939",
+                                            "operator":  "James J. Connor \u0026 Joseph D. Patterson (1861–1866); Connor \u0026 Son (1866–1869); Agard, Moodie \u0026 Co. (1869–1876); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1876–1939); Hammond Coal Co. (from about 1940)",
+                                            "years_active":  "1861 – after July 1940 (closing year not found); the Reading left on November 10, 1939",
                                             "year_opened":  1861,
-                                            "year_closed":  1939,
+                                            "year_closed":  1940,
+                                            "closed_estimated":  true,
+                                            "closed_estimate_note":  "The Reading gave up Hammond on November 10, 1939, but the Hammond Coal Company was working it with a new plant in July 1940. No closing date after that has been found.",
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Fair. Dates are from the Reading Anthracite Co. historian. His two articles disagree on some early dates (one has the old Girardville breaker abandoned in 1866, the other has a new breaker built there in 1872).",
-                                            "history":  "Hammond grew out of the Girardville (Connor) Colliery, opened in 1861 by James J. Connor and Joseph D. Patterson with drifts on the Buck Mountain vein from Raven Run. Its first car of coal, sent on May 30, 1862, was consigned to Philadelphia\u0027s mayor and passed to the committee feeding Union soldiers on their way to the front. Agard, Moodie \u0026 Co. bought it in 1869, sank a 438-foot Mammoth slope and built a large breaker, and in 1876 put up the Hammond breaker. On August 12, 1876 the Philadelphia \u0026 Reading Coal \u0026 Iron Company took over and combined the Girardville, McMichael and Hammond workings as the Hammond Colliery. The strike of 1902 stopped work for 18 months and the abandoned pumps let water rise 229 feet above the second level. The old breaker was replaced in 1901, and a 1,211-foot shaft sunk from 1909 went into full use on January 15, 1913. Hammond was abandoned on November 10, 1939, having shipped 11,741,549 tons by 1928. The Strauch \u0026 Cochran colliery map of 1871 lists \"Girardville\" (No. 44) under J. J. Conner \u0026 Son, \"now Agard \u0026 Moodie\", on Raven Run north-east of Girardville, with an adjoining \"Mc Michael\" colliery (No. 45); the two shipped 29,602 tons together in 1870.",
+                                            "history":  "Hammond grew out of the Girardville (Connor) Colliery, opened in 1861 by James J. Connor and Joseph D. Patterson with drifts on the Buck Mountain vein from Raven Run. Its first car of coal, sent on May 30, 1862, was consigned to Philadelphia\u0027s mayor and passed to the committee feeding Union soldiers on their way to the front. Agard, Moodie \u0026 Co. bought it in 1869, sank a 438-foot Mammoth slope and built a large breaker, and in 1876 put up the Hammond breaker. On August 12, 1876 the Philadelphia \u0026 Reading Coal \u0026 Iron Company took over and combined the Girardville, McMichael and Hammond workings as the Hammond Colliery. The strike of 1902 stopped work for 18 months and the abandoned pumps let water rise 229 feet above the second level. The old breaker was torn down in 1901, and its replacement started work on May 4, 1903; a 1,211-foot shaft sunk from 1909 went into full use on January 15, 1913. It had shipped 11,741,549 tons by 1928. The Reading gave up Hammond on November 10, 1939. The Hammond Coal Company carried on there and finished a new preparation plant in February 1940. The Strauch \u0026 Cochran colliery map of 1871 lists \"Girardville\" (No. 44) under J. J. Conner \u0026 Son, \"now Agard \u0026 Moodie\", on Raven Run north-east of Girardville, with an adjoining \"Mc Michael\" colliery (No. 45); the two shipped 29,602 tons together in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -7043,9 +7142,17 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "\"Hammond\u0027s New Breaker,\" Coal Age, July 1940, pp. 44-46",
+                                              "url": "https://archive.org/details/sim_coal-age_1940-07_45_7/page/n17"
+                                          },
+                                          {
+                                              "title": "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1903, p. 90 (new breaker started May 4, 1903)",
+                                              "url": "https://archive.org/details/annualreport1903gira/page/n95"
+                                          }
                                                         ],
-                                            "location_note":  "Pin is on the breaker drawn beside the \"Hammond Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. The same breaker is labeled \"Girardville Colliery\" on the earlier Colorado and Shenandoah collieries map BMSA_4618-001, about 12 m away, with the McMichael breaker drawn about 250 m north-east. The 1901 replacement breaker and the 1913 shaft may have stood elsewhere. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
+                                            "location_note":  "Pin is on the breaker drawn beside the \"Hammond Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. The same breaker is labeled \"Girardville Colliery\" on the earlier Colorado and Shenandoah collieries map BMSA_4618-001, about 12 m away, with the McMichael breaker drawn about 250 m north-east. The replacement breaker of 1901–1903 and the 1913 shaft may have stood elsewhere. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
                          "geometry":  {
                                           "type":  "Point",
@@ -7062,7 +7169,8 @@
                                             "name":  "Preston No. 3 Colliery",
                                             "type":  "colliery",
                                             "other_names":  [
-                                                                "Folkton Colliery"
+                                                                "Folkton Colliery",
+                                                                "Foulketon Colliery"
                                                             ],
                                             "operators":  [
                                                               "Buckley, Moody \u0026 Company",
@@ -7104,7 +7212,7 @@
                                             "year_closed":  1902,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Fair. Dates are from the Reading Anthracite Co. historian.",
-                                            "history":  "Buckley, Moody \u0026 Co. opened a drift west on the Mammoth vein in 1857 beside what became the Reading main line just west of Girardville. The Preston Coal \u0026 Improvement Company was chartered on March 16, 1864, and its lessees drove a water-level tunnel to the Holmes vein. William Kendrick \u0026 Co. sank a slope in 1871. The Philadelphia \u0026 Reading Coal \u0026 Iron Company acquired the Preston lands in 1872, spent $200,000 on improvements, tunneled across the basin to the North Dip Mammoth and absorbed the neighboring Preston No. 4 (Hunter\u0027s Tunnel) in 1876. The slopes reached a second level in 1889. The Mammoth gangways reached their boundaries in 1897, and the exhausted colliery was abandoned in 1902. Preston No. 3 and No. 4 together shipped 1,367,046 tons. The Strauch \u0026 Cochran colliery map of 1871 lists \"Preston 1, 2, 3 \u0026 4\" together under H. A. Moodie \u0026 Co., on Preston Coal \u0026 Improvement Co. land, with 91,060 tons shipped in 1870; its dot, marked \"No. 3\", stands just south-west of Girardville.",
+                                            "history":  "Buckley, Moody \u0026 Co. opened a drift west on the Mammoth vein in 1857 beside what became the Reading main line just west of Girardville. The Preston Coal \u0026 Improvement Company was chartered on March 16, 1864, and its lessees drove a water-level tunnel to the Holmes vein. William Kendrick \u0026 Co. sank a slope in 1871. The Philadelphia \u0026 Reading Coal \u0026 Iron Company acquired the Preston lands in 1872, spent $200,000 on improvements, tunneled across the basin to the North Dip Mammoth and absorbed the neighboring Preston No. 4 (Hunter\u0027s Tunnel) in 1876. The slopes reached a second level in 1889. The Mammoth gangways reached their boundaries in 1897, and the exhausted colliery was abandoned in 1902. Preston No. 3 and No. 4 together shipped 1,367,046 tons. The Strauch \u0026 Cochran colliery map of 1871 lists \"Preston 1, 2, 3 \u0026 4\" together under H. A. Moodie \u0026 Co., on Preston Coal \u0026 Improvement Co. land, with 91,060 tons shipped in 1870; its dot, marked \"No. 3\", stands just south-west of Girardville. An 1864 company booklet spells the old name \"Foulketon\" and numbers it No. 2.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -7120,7 +7228,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Preston Coal and Improvement Company booklet, 1864, p. 18",
+                                              "url": "https://archive.org/details/prestoncoalimpro00pres"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn beside the \"Preston Colliery No. 3\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
@@ -7168,7 +7280,7 @@
                                             "year_closed":  1892,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Fair. Dates are from the Reading Anthracite Co. historian. The breaker location agrees within about 30 m on two separately georeferenced atlas maps.",
-                                            "history":  "George Huntzinger and Jeremiah Seitzinger opened the colliery in 1861 (Munsell's 1881 county history says 1863; the 1872 inspector's \"12 years\" points to about 1860) with a 360-foot water-level tunnel south to the Mammoth vein, 170 feet above the creek, and shipped 22,430 tons in 1865. The Philadelphia Coal Company improved the breaker from 1867 and sank a slope at the inside end of the tunnel in 1871, investing $150,000. The Lehigh Valley Coal Company bought an interest in 1874, put a 7-ton locomotive in the tunnel in place of mules, and from 1881 ran the mine as Packer No. 1. It abandoned the breaker in 1885 and sent the coal to the Packer No. 5 breaker. A fire in the No. 1 slope on July 28, 1891 brought down the head frame and took 46 hours to put out. About 1892 the colliery became a section of Packer No. 5. Colorado had shipped 1,538,254 tons by 1886. The state mine inspectors' tonnage table for 1872 credits it with 127,085 tons mined that year, with the Philadelphia Coal Company as operator. The Strauch \u0026 Cochran colliery map of 1871 lists \"Colorado No. 1\" under the Philadelphia Coal Co., on Girard Estate land, with 123,550 tons shipped in 1870.",
+                                            "history":  "George Huntzinger and Jeremiah Seitzinger opened the colliery in 1861 (Munsell\u0027s 1881 county history says 1863; the 1872 inspector\u0027s \"12 years\" points to about 1860) with a 360-foot water-level tunnel south to the Mammoth vein, 170 feet above the creek, and shipped 22,430 tons in 1865. The Philadelphia Coal Company improved the breaker from 1867 and sank a slope at the inside end of the tunnel in 1871, investing $150,000. The Lehigh Valley Coal Company bought an interest in 1874, put a 7-ton locomotive in the tunnel in place of mules, and from 1881 ran the mine as Packer No. 1. The breaker was taken down in 1885. The mine reopened in 1886, sending its coal to the Packer No. 5 breaker. A fire in the No. 1 slope on July 28, 1891 brought down the head frame and took 46 hours to put out. About 1892 the colliery became a section of Packer No. 5. Colorado had shipped 1,538,254 tons by 1886. The state mine inspectors\u0027 tonnage table for 1872 credits it with 127,085 tons mined that year, with the Philadelphia Coal Company as operator. The Strauch \u0026 Cochran colliery map of 1871 lists \"Colorado No. 1\" under the Philadelphia Coal Co., on Girard Estate land, with 123,550 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -7196,7 +7308,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Hoffman, history of the Girard Estate coal lands, p. 33",
+                                              "url": "https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo20809/pdf/GOVPUB-SI-PURL-gpo20809.pdf"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn beside the \"Packer No. 1 Colorado Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. It is drawn in the same place, labeled \"Colorado Colliery\", on the Colorado and Shenandoah collieries map BMSA_4618-001. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
@@ -7239,18 +7355,28 @@
                                             "nearest_town":  "Lost Creek, about 2 miles west of Shenandoah",
                                             "photos":  [
                                                            {
+                                                               "url": "photos/packer-no-2-colliery-coal-age-1924-1.webp",
+                                                               "caption": "Hoist house and electric substation at the Packer No. 2 slope, Shenandoah, printed in January 1924. The breaker is not in the picture.",
+                                                               "credit": "Coal Age, January 10, 1924, p. 35, via Internet Archive (https://archive.org/details/coalage2519unse/page/n52). Public domain (published in the US before 1931)."
+                                                           },
+                                                           {
+                                                               "url": "photos/packer-no-2-colliery-coal-age-1924-2.webp",
+                                                               "caption": "The electric hoist inside the Packer No. 2 hoist house, printed in January 1924.",
+                                                               "credit": "Coal Age, January 10, 1924, p. 36, via Internet Archive (https://archive.org/details/coalage2519unse/page/n53). Public domain (published in the US before 1931)."
+                                                           },
+                                                           {
                                                                "url":  "photos/packer-no-2-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.1 km across); its exact spot is approximate, within a few hundred meters.",
                                                                "credit":  "USDA Commodity Stabilization Service aerial survey, flown by Keystone Mapping Co., Inc.; frame schuylkill_082958_aqs_3r_113. Via PennPilot, Penn State / PASDA (https://www.pasda.psu.edu/pennpilot/era1960/schuylkill_1958/schuylkill_1958_photos_jpg_400/schuylkill_082958_aqs_3r_113.jpg). Public domain (U.S. government work)."
                                                            }
                                                        ],
-                                            "operator":  "Franklin B. Kaercher \u0026 George Huntzinger (1863–1865); Girard Mutual Coal Co. (1865–1868); Philadelphia Coal Co. (1868–1874); Lehigh Valley Coal Co. (from 1874; as Packer No. 2 from 1880)",
+                                            "operator":  "Franklin B. Kaercher \u0026 George Huntzinger (1863–1865); Girard Mutual Coal Co. (1865–1868); Philadelphia Coal Co. (1868–1874); Lehigh Valley Coal Co. (from 1874; as Packer No. 2 by 1881)",
                                             "years_active":  "1863–1936 (last listed; only maintenance men 1933–36; idle 1885–1888 after a mine fire)",
                                             "year_closed":  1936,
                                             "year_opened":  1863,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Good for location (the breaker is drawn on two atlas maps and on the 1891 Sanborn map). Dates are from the Reading Anthracite Co. historian, whose article runs to 1928; the closing year was not found.",
-                                            "history":  "Franklin B. Kaercher and George Huntzinger opened a drift west on the Mammoth vein in 1863 and shipped 1,523 tons in 1864. Col. Henry L. Cake's Girard Mutual Coal Company followed in 1865, and the Philadelphia Coal Company leased it in 1868 and sank a 390-foot slope worked with cages. The Lehigh Valley Coal Company bought control in 1874 and sank a second, 675-foot slope 150 yards east. The breaker burned on October 12, 1880; the company rebuilt it, renamed the colliery Packer No. 2 and absorbed the Shenandoah No. 2 and Packer No. 4 workings. A fire that started on the third level on August 24, 1885 forced the mine to be flooded, and it stood idle for two years and eight months. The 1891 Sanborn map shows the breaker on the Lehigh Valley main track below Lost Creek village, fed by a trestle from the slope. Its slopes reached a fifth level in 1904, and the Mammoth tender slope was electrified in 1923. Shipments totaled 6,163,964 tons by 1928. In 1920 the state credits it with 210,779 tons, \"Coal prepared at Packer No. 4 breaker\". It is not listed in 1931, and in 1933–36 only maintenance men are listed; from 1939 there are only \"Packer No. 2 Strip\" and \"Packer No. 2 Bank\" rows. The Strauch \u0026 Cochran colliery map of 1871 lists \"Shenandoah 2\" under the Philadelphia Coal Co., on Girard Estate land, with 80,263 tons shipped in 1870.",
+                                            "history":  "Franklin B. Kaercher and George Huntzinger opened a drift west on the Mammoth vein in 1863 and shipped 1,523 tons in 1864. Col. Henry L. Cake\u0027s Girard Mutual Coal Company followed in 1865, and the Philadelphia Coal Company leased it in 1868 and sank a 390-foot slope worked with cages. The Lehigh Valley Coal Company bought control in 1874 and sank a second, 675-foot slope 150 yards east. The colliery was known as Packer No. 2 by 1881. Its breaker burned on October 12, 1882, and a new one was built on the same site; the company also absorbed the Shenandoah No. 2 and Packer No. 4 workings. A fire that started on the third level on August 24, 1885 forced the mine to be flooded, and it stood idle for two years and eight months. The 1891 Sanborn map shows the breaker on the Lehigh Valley main track below Lost Creek village, fed by a trestle from the slope. Its slopes reached a fifth level in 1904, and the Mammoth tender slope was electrified in 1923. Shipments totaled 6,163,964 tons by 1928. In 1920 the state credits it with 210,779 tons, \"Coal prepared at Packer No. 4 breaker\". It is not listed in 1931, and in 1933–36 only maintenance men are listed; from 1939 there are only \"Packer No. 2 Strip\" and \"Packer No. 2 Bank\" rows. The Strauch \u0026 Cochran colliery map of 1871 lists \"Shenandoah 2\" under the Philadelphia Coal Co., on Girard Estate land, with 80,263 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -7282,7 +7408,15 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1882, p. 51 (breaker burned October 12, 1882)",
+                                              "url": "https://archive.org/details/reportsofinspect1882penn/page/n71"
+                                          },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1881, p. 83 (Packer No. 2 name in use)",
+                                              "url": "https://archive.org/details/reportsofinspect1881penn/page/n136"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn beside the \"Packer Shenandoah Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. The building where the slope trestle meets the railroad under the \"Shenandoah Colliery\" label on the Colorado and Shenandoah collieries map BMSA_4618-001 falls in the same place, and it matches the 1891 Sanborn drawing of the breaker on the Lehigh Valley main track. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
@@ -7413,7 +7547,7 @@
                                             "photos":  [
                                                            {
                                                                "url":  "photos/shenandoah-breaker-and-slope-postcard-1910.webp",
-                                                               "caption":  "View of Breaker and Slope, Shenandoah, Pa. (postcard, mailed 1910). The card does not name the colliery; placed here as a possible match.",
+                                                               "caption":  "View of Breaker and Slope, Shenandoah, Pa. (postcard, mailed 1910). The colliery is not identified. It does not match a postcard that has the West Shenandoah name printed on it, so it is probably a different colliery.",
                                                                "credit":  "Postcard, G. V. Millar & Co., Scranton, mailed 1910. Pennsylvania Highlands Community College, Northern Cambria Collection, via POWER Library (https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3A166480). In copyright, educational use permitted."
                                                            }
                                                        ],
@@ -7491,7 +7625,12 @@
                                                                "url":  "photos/shenandoah-city-miners-drilling-holes-15.webp",
                                                                "caption":  "Shenandoah City Colliery, miners drilling holes",
                                                                "credit":  "George M. Bretz, photographer, 1880s/1977. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/30). Rights held by UMBC; ask UMBC before reusing."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/shenandoah-city-colliery-fowler1889-1.webp",
+                                              "caption": "Shenandoah City breaker, detail from T. M. Fowler\u0027s 1889 bird\u0027s-eye view of Shenandoah (a drawing).",
+                                              "credit": "T. M. Fowler, bird\u0027s-eye view of Shenandoah, 1889. Pennsylvania State Archives (https://www.phmc.state.pa.us/bah/dam/mg/di/m011_0567/Fowler.htm). Public domain by age."
+                                          }
                                                        ],
                                             "operator":  "Miller, Son \u0026 Roads (1862–1878; under trustee James Neal 1867–1872); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (from 1878)",
                                             "years_active":  "1862–October 28, 1932",
@@ -7573,7 +7712,12 @@
                                                                "url":  "photos/indian-ridge-breast-no-1-03.webp",
                                                                "caption":  "Indian Ridge Colliery, breast No.1",
                                                                "credit":  "George M. Bretz, photographer, c. 1884. George Bretz Collection, The Photography Collections, University of Maryland, Baltimore County (https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/201). Rights held by UMBC; ask UMBC before reusing."
-                                                           }
+                                                           },
+                                          {
+                                              "url": "photos/indian-ridge-colliery-fowler1889-1.webp",
+                                              "caption": "Indian Ridge breaker and plane, detail from T. M. Fowler\u0027s 1889 bird\u0027s-eye view of Shenandoah (a drawing).",
+                                              "credit": "T. M. Fowler, bird\u0027s-eye view of Shenandoah, 1889. Pennsylvania State Archives (https://www.phmc.state.pa.us/bah/dam/mg/di/m011_0567/Fowler.htm). Public domain by age."
+                                          }
                                                        ],
                                             "operator":  "Kendrick, Dovey \u0026 Davis (1870–1872); Philadelphia \u0026 Reading Coal \u0026 Iron Co. (1872–1932)",
                                             "years_active":  "1870–October 28, 1932 (own breaker used to 1905)",
@@ -7649,6 +7793,11 @@
                                                                "url":  "photos/william-penn-pumproom-1930.webp",
                                                                "caption":  "The underground pump room at the William Penn Colliery, 1930.",
                                                                "credit":  "Coal Age, vol. 35 no. 12, December 1930, p. 715 (Fig. 5). Via Internet Archive (https://archive.org/details/sim_coal-age_1930-12_35_12/page/n10). Public domain (published in the US before 1931)."
+                                                           },
+                                                           {
+                                                               "url": "photos/william-penn-colliery-munsell1881-1.webp",
+                                                               "caption": "The William Penn breaker and railroad yard, an engraving printed in 1881.",
+                                                               "credit": "History of Schuylkill County, Pa. (W. W. Munsell \u0026 Co., 1881), p. 369, via Internet Archive (https://archive.org/details/historyofschuylk00newy/page/n456). Public domain (published in the US before 1931)."
                                                            },
                                                            {
                                                                "url":  "photos/william-penn-aerial-1959.webp",
@@ -7965,8 +8114,13 @@
                                           {
                                               "url": "photos/turkey-run-colliery-mahanoyhistory-1.webp",
                                               "caption": "Turkey Run Colliery, Shenandoah: the head of the slope, mine cars and workers. The Mahanoy Area Historical Society dates it about 1910, but the colliery stopped working under its own name in 1900, so it may be older.",
-                                              "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Public domain by age."
+                                              "credit": "Mahanoy Area Historical Society (https://mahanoyhistory.org/colliery-gallery.html). Photographer unknown. Rights not confirmed."
                                           },
+                                                           {
+                                                               "url": "photos/turkey-run-colliery-fowler1889-1.webp",
+                                                               "caption": "Turkey Run\u0027s plane and breaker, detail from T. M. Fowler\u0027s 1889 bird\u0027s-eye view of Shenandoah (a drawing).",
+                                                               "credit": "T. M. Fowler, bird\u0027s-eye view of Shenandoah, 1889. Pennsylvania State Archives (https://www.phmc.state.pa.us/bah/dam/mg/di/m011_0567/Fowler.htm). Public domain by age."
+                                                           },
                                                            {
                                                                "url":  "photos/turkey-run-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -8174,7 +8328,7 @@
                                             "year_opened":  1860,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Medium for the opening (about 1860, from the 1872 inspector's report); no closing year found. Location is good (breaker drawn and labeled on the atlas map).",
-                                            "history":  "A colliery on the east side of Shenandoah. Lee, Grant & Co. worked it from about 1860 through a 100-yard shaft. In 1877 its Mammoth coal was sent to the Indian Ridge shaft, and it was to be converted into a Buck Mountain and Skidmore colliery. In 1873 the Shenandoah City Colliery's west workings were driven into Plank Ridge's North Dip workings, the start of joining all the collieries in the basin east of town. By 1884 Plank Ridge, Indian Ridge and Shenandoah City were connected and ventilated by one fan. The site later held the Plank Ridge washery, which reclaimed coal from the old culm banks; mining-school students visited it in the 1890s, and accident registers list it in 1907, 1910 and 1917; the 1920 state table lists the Plank Ridge Washery with 89 men and 119,218 tons. Munsell's 1881 county history dates the colliery's opening to 1865. The state mine inspectors' tonnage table for 1872 credits it with 133,103 tons mined that year, with Lee & Grant as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Plank Ridge under Lee, Grant \u0026 Co., on land of \"Bowers \u0026 others\", with 81,280 tons shipped in 1870.",
+                                            "history":  "A colliery on the east side of Shenandoah. Lee, Grant \u0026 Co. worked it from about 1860 through a 100-yard shaft. In 1877 its Mammoth coal was sent to the Indian Ridge shaft, and it was to be converted into a Buck Mountain and Skidmore colliery. In 1873 the Shenandoah City Colliery\u0027s west workings were driven into Plank Ridge\u0027s North Dip workings, the start of joining all the collieries in the basin east of town. By 1884 Plank Ridge, Indian Ridge and Shenandoah City were connected and ventilated by one fan. In May 1895 the old shaft, by then used only for men and timber, was to be permanently abandoned. The site later held the Plank Ridge washery, which reclaimed coal from the old culm banks; mining-school students visited it in the 1890s, and accident registers list it in 1907, 1910 and 1917; the 1920 state table lists the Plank Ridge Washery with 89 men and 119,218 tons. Munsell\u0027s 1881 county history dates the colliery\u0027s opening to 1865. The state mine inspectors\u0027 tonnage table for 1872 credits it with 133,103 tons mined that year, with Lee \u0026 Grant as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Plank Ridge under Lee, Grant \u0026 Co., on land of \"Bowers \u0026 others\", with 81,280 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -8218,7 +8372,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Evening Herald (Shenandoah), May 25, 1895 (old shaft to be abandoned)",
+                                              "url": "https://archive.org/details/per_the-evening-herald_the-evening-herald_1895-05-25_1"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn beside the \"Plank Ridge Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
@@ -8258,6 +8416,21 @@
                                               "caption": "\"New Breaker, Kehley\u0027s Run Colliery,\" Thomas Coal Company, 1903. The wooden flume in front was built in 1902.",
                                               "credit": "Annual report of the Board of Directors of City Trusts, Philadelphia, for 1903, p. 103, via Internet Archive (https://archive.org/details/annualreport1903gira/page/n108). Public domain (published in the US before 1931)."
                                           },
+                                                           {
+                                                               "url": "photos/kehley-run-colliery-coal-age-1922-1.webp",
+                                                               "caption": "Outdoor substation and buildings at the Kehley\u0027s Run mine, printed in April 1922.",
+                                                               "credit": "Coal Age, April 6, 1922, p. 567, via Internet Archive (https://archive.org/details/coalage2119unse/page/n590). Public domain (published in the US before 1931)."
+                                                           },
+                                                           {
+                                                               "url": "photos/kehley-run-colliery-fowler1889-1.webp",
+                                                               "caption": "\"Kehley\u0027s Run\" colliery, detail from T. M. Fowler\u0027s 1889 bird\u0027s-eye view of Shenandoah (a drawing, not a photo).",
+                                                               "credit": "T. M. Fowler, bird\u0027s-eye view of Shenandoah, 1889. Pennsylvania State Archives (https://www.phmc.state.pa.us/bah/dam/mg/di/m011_0567/Fowler.htm). Public domain by age."
+                                                           },
+                                                           {
+                                                               "url": "photos/kehley-run-colliery-harpers1888-2.webp",
+                                                               "caption": "\"Police firing on the Crowd at Kehley Run Colliery,\" an engraving of the 1888 strike made from sketches by Hal Hurst. The artist may not have drawn the building exactly.",
+                                                               "credit": "Harper\u0027s Weekly, February 18, 1888, p. 121, via Internet Archive (https://archive.org/details/sim_harpers-weekly_1888-02-18_32_1626). Public domain (published in the US before 1931)."
+                                                           },
                                                            {
                                                                "url":  "photos/kehley-run-aerial-1959.webp",
                                                                "caption":  "Aerial view of the area around the colliery site, August 29, 1958. The site is near the center of the view (about 1.5 km across); its exact spot is approximate, within a few hundred meters.",
@@ -8371,7 +8544,7 @@
                                             "year_opened":  1869,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Medium for the opening (about 1869, from the 1872 inspector's report); no closing year found. Accidents are recorded 1903-1911. Location is fair (building beside the label on the atlas map).",
-                                            "history":  "A small colliery on the Buck Mountain Vein north-east of Gilberton. The Shenandoah Herald reported a fatal mine accident at the Furnace colliery near Gilberton in the 1890s. Its old slope was later used by the Gilberton Colliery, whose first level was consolidated with Furnace. Accident registers list it from 1903 to 1911. Its last separate row in the state tables is in 1910 (41,352 tons, 160 men), and the 1930 state report calls it \"the old Furnace or No. 1 Slope, Gilberton Colliery\". Atkins & Brother opened it about 1868–69; when the inspector visited in 1870 and 1872 it worked two drifts ventilated by a furnace. Later operators were Harry Zerby, Mahlon Gerber and P. S. Seaman, before the Philadelphia & Reading Coal & Iron Company. The state mine inspectors' tonnage table for 1872 credits it with 26,777 tons mined that year, with Atkins & Bro. as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Furnace under Atkins Brothers, with 35,134 tons shipped in 1870.",
+                                            "history":  "A small colliery on the Buck Mountain Vein north-east of Gilberton. The Shenandoah Herald reported a fatal mine accident at the Furnace colliery near Gilberton in the 1890s. Its old slope was later used by the Gilberton Colliery, whose first level was consolidated with Furnace. Accident registers list it from 1903 to 1911. Its last separate row in the state tables is in 1910 (41,352 tons, 160 men), and the 1930 state report calls it \"the old Furnace or No. 1 Slope, Gilberton Colliery\". Atkins \u0026 Brother opened it about 1868–69; when the inspector visited in 1870 and 1872 it worked two drifts ventilated by a furnace. Later operators were Harry Zerby, Mahlon Gerber and P. S. Seaman, before the Philadelphia \u0026 Reading Coal \u0026 Iron Company. Fire destroyed Seaman \u0026 Gerber\u0027s plant, which employed 150 men, on November 21, 1902. The state mine inspectors\u0027 tonnage table for 1872 credits it with 26,777 tons mined that year, with Atkins \u0026 Bro. as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Furnace under Atkins Brothers, with 35,134 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -8415,7 +8588,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Pittsburgh Press, November 21, 1902 (\"Large Colliery Destroyed\")",
+                                              "url": "https://archive.org/details/per_djft3u1lymyc_the-pittsburgh-press_1902-11-21"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn beside the \"Furnace Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. The building with a rail siding just west of the label is taken as the breaker. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
@@ -8463,7 +8640,7 @@
                                             "year_opened":  1865,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Medium for dates: opened in 1865 (or about 1862), sold in 1885, abandoned before 1895. Location is good (breaker drawn and labeled on the atlas map).",
-                                            "history":  "A colliery on Raven Run just south of the Girard Mammoth breaker, drawn with its breaker on the Girard Estate map of about 1890. By 1895 it was described as old and abandoned, and that year the water in the Cuyler workings was pumped out in connection with Girard Mammoth's slopes. The Heaton brothers opened it early in 1865 (the 1872 inspector's \"10 years in operation\" points to about 1862) and sold it to the Philadelphia & Reading Coal & Iron Company in 1885. In 1872 it worked from a 221-yard slope and a 700-yard tunnel, and two men were killed at \"the Cuyler colliery of S. M. Heaton & Co.\" in 1881. In 1895 the Cuyler western slope on the Buck Mountain vein was reopened as part of Girard Mammoth. The state mine inspectors' tonnage table for 1872 credits it with 41,617 tons mined that year, with Heaton & Bro. as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Cuyler under S. M. Heaton \u0026 Co., on land of the Girard heirs, with 50,644 tons shipped in 1870.",
+                                            "history":  "A colliery on Raven Run just south of the Girard Mammoth breaker, drawn with its breaker on the Girard Estate map of about 1890. By 1895 it was described as old and abandoned, and that year the water in the Cuyler workings was pumped out in connection with Girard Mammoth\u0027s slopes. The Heaton brothers opened it early in 1865 (the 1872 inspector\u0027s \"10 years in operation\" points to about 1862) and sold it to the Philadelphia \u0026 Reading Coal \u0026 Iron Company in 1885. In 1872 it worked from a 221-yard slope and a 700-yard tunnel, and two men were killed at \"the Cuyler colliery of S. M. Heaton \u0026 Co.\" in 1881. On April 6, 1885, a large fall of the overlying rock killed ten men at once. In 1895 the Cuyler western slope on the Buck Mountain vein was reopened as part of Girard Mammoth. The state mine inspectors\u0027 tonnage table for 1872 credits it with 41,617 tons mined that year, with Heaton \u0026 Bro. as operator. The Strauch \u0026 Cochran colliery map of 1871 lists Cuyler under S. M. Heaton \u0026 Co., on land of the Girard heirs, with 50,644 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -8503,7 +8680,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1885, p. 192 (ten men killed April 6, 1885)",
+                                              "url": "https://archive.org/details/reportsofinspect1885penn/page/n213"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn beside the \"Cuyler Colliery\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
@@ -8551,12 +8732,12 @@
                                                            }
                                                        ],
                                             "operator":  "Buckley & Moodie (1859–1864); Preston Improvement Co. (1864–1867); Kendricks, Dovey & Son (1867–1869); Agard Moodie & Co. (1869–1871); William Kendrick (1871–1872); Philadelphia & Reading Coal & Iron Co. (1872–1878)",
-                                            "years_active":  "1859 (Munsell: 1862) – 1878",
+                                            "years_active":  "1859 (Munsell: 1862; first coal shipped January 1863) – 1878",
                                             "year_closed":  1878,
                                             "year_opened":  1859,
                                             "status":  "Breaker no longer standing",
                                             "confidence":  "Medium for dates: 1859 (or 1862) to 1878, from a 1936 county history and the 1872 inspector's report. Location is good (breaker drawn and labeled on the atlas map).",
-                                            "history":  "One of the Girard Estate's numbered Preston collieries west of Girardville, named for the Preston tract. The Girard Estate map of about 1890 draws its breaker on the north side of Mahanoy Creek. Buckley & Moodie opened it in 1859 (Munsell's 1881 county history says 1862, and the 1872 inspector's \"11 years in active operation\" points to about 1861). It passed to the Preston Improvement Company in 1864, then to Kendricks, Dovey & Son, Agard Moodie & Co. and William Kendrick, and in 1872 to the Philadelphia & Reading Coal & Iron Company. The 1872 inspector called it a \"twin\" of Preston No. 2. It worked until 1878, when the machinery was taken out of its breaker and moved to Preston No. 2. The Strauch \u0026 Cochran colliery map of 1871 lists \"Preston 1, 2, 3 \u0026 4\" together under H. A. Moodie \u0026 Co., on Preston Coal \u0026 Improvement Co. land, with 91,060 tons shipped in 1870.",
+                                            "history":  "One of the Girard Estate\u0027s numbered Preston collieries west of Girardville, named for the Preston tract. The Girard Estate map of about 1890 draws its breaker on the north side of Mahanoy Creek. Buckley \u0026 Moodie opened it in 1859 (Munsell\u0027s 1881 county history says 1862, and the 1872 inspector\u0027s \"11 years in active operation\" points to about 1861). The Preston company\u0027s own 1864 booklet says the colliery shipped its first coal in January 1863. It passed to the Preston Improvement Company in 1864, then to Kendricks, Dovey \u0026 Son, Agard Moodie \u0026 Co. and William Kendrick, and in 1872 to the Philadelphia \u0026 Reading Coal \u0026 Iron Company. The 1872 inspector called it a \"twin\" of Preston No. 2. It worked until 1878, when the machinery was taken out of its breaker and moved to Preston No. 2. The Strauch \u0026 Cochran colliery map of 1871 lists \"Preston 1, 2, 3 \u0026 4\" together under H. A. Moodie \u0026 Co., on Preston Coal \u0026 Improvement Co. land, with 91,060 tons shipped in 1870.",
                                             "photo_url":  "",
                                             "photo_caption":  "",
                                             "photo_credit":  "",
@@ -8580,7 +8761,11 @@
                                                             {
                                                                 "title":  "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner, ash and shipment in 1870 (Pennsylvania State Archives, RG-17 Land Office map books, RG-017-YBCC-452; PA Digital Archives)",
                                                                 "url":  "https://oa-psa.libnova.com/view/1102872"
-                                                            }
+                                                            },
+                                          {
+                                              "title": "Preston Coal and Improvement Company booklet, 1864, p. 18",
+                                              "url": "https://archive.org/details/prestoncoalimpro00pres"
+                                          }
                                                         ],
                                             "location_note":  "Pin is on the breaker drawn beside the \"Preston Colliery No. 1\" label on PA Mine Map Atlas geologic map BMSA_4614-001, compiled about 1890 from Girard Estate, Philadelphia \u0026 Reading and Lehigh Valley surveys. Accuracy about 40-60 m; located on a georeferenced map, not field-verified."
                                         },
@@ -9138,7 +9323,7 @@
                              "year_opened": null,
                              "year_closed": null,
                              "status": "Standing but idle: the buildings are up in the 2024 aerial, and the state listed the permit as \"approved cessation\" in October 2026.",
-                             "history": "A coal preparation plant on Route 61 beside Shamokin Creek. State mine reports of the 1960s list a Split Vein Breaker in this district, and list Split Vein among the plants at Weigh Scales; whether any of the present buildings date from then is not known. A federal court record says Split Vein Coal Co. ran two plants, the Henry Clay and Paxinos breakers, to process coal refuse, and that refuse from the Excelsior bank was run through its breaker in the years after a 1991 permit. The state permit (No. 49851603) passed from Mid Valley Coal Sales to PAC 23 Mining Co. in 2014.",
+                             "history": "A coal preparation plant on Route 61 beside Shamokin Creek. State mine reports of the 1960s list a Split Vein Breaker in this district, and list Split Vein among the plants at Weigh Scales; whether any of the present buildings date from then is not known. A federal court record says Split Vein Coal Co. ran two plants, the Henry Clay and Paxinos breakers, to process coal refuse, and that refuse from the Excelsior bank was run through its breaker in the years after a 1991 permit. The state permit (No. 49851603) passed from Mid Valley Coal Sales to PAC 23 Mining Co. in 2014. Fire destroyed the old breaker here in October 2007; it was reported to date from the 1920s.",
                              "photos": [
                                  {
                                      "url": "photos/split-vein-breaker-aerial.webp",
@@ -9170,7 +9355,11 @@
                                  {
                                      "title": "Pennsylvania state aerial imagery (PEMA), 2021 (via PASDA)",
                                      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PEMAImagery2021/MapServer"
-                                 }
+                                 },
+                                          {
+                                              "title": "WPPA/WAVT local news, October 2007 (breaker fire)",
+                                              "url": "https://pbcradio.blogspot.com/2007/10/"
+                                          }
                              ],
                              "location_note": "Read off the 2024 aerial, on the main plant building inside the yard at the state\u0027s permit point. Accuracy about 15 m. Not field-verified.",
                              "confidence": "High that the building stood in 2024 and for the location. That the court record\u0027s \"Paxinos\" breaker is this plant is likely, since the company\u0027s address was Paxinos, but not stated. No record of when it was built has been found."
@@ -9941,18 +10130,19 @@
                              "operators": [
                                  "Tillett family",
                                  "Royal Oak Coal Company",
-                                 "Llewellyn Mining Company"
+                                 "Llewellyn Mining Company",
+                                 "Kantner \u0026 Lewis"
                              ],
                              "status_tags": [],
                              "field": "Western Middle",
                              "county": "Northumberland County",
                              "nearest_town": "Shamokin",
-                             "operator": "David Tillett \u0026 Co. and the Tillett family (1870 to 1880s); Royal Oak Coal Co. (by 1899); Llewellyn Mining Co. (1902-1907)",
+                             "operator": "David Tillett \u0026 Co. and the Tillett family (1870 to 1880s); Kantner \u0026 Lewis (1893); Royal Oak Coal Co. (by 1899); Llewellyn Mining Co. (1902-1907)",
                              "years_active": "1870 - 1907",
                              "year_opened": 1870,
                              "year_closed": 1907,
                              "status": "Abandoned",
-                             "history": "The Royal Oak began as a small Tillett family drift beside the Reading railroad in Shamokin, selling coal mostly to local people. The state credits David Tillett \u0026 Company with 280 tons in 1870, and in 1873 only five people worked there. The breaker was remodeled and enlarged in 1884. The state\u0027s October 1886 survey labels it \"Alpha Colliery, formerly Royal Oak.\" The state tables give no figures from 1889 to 1897. It then reopened on a larger scale under the old name. In 1900 the Royal Oak Coal Company mined 43,520 tons with 167 workers. The Llewellyn Mining Company had it by 1902 and reached the highest output, 69,631 tons, in 1905. On January 15, 1907, a court granted an injunction closing the colliery until its breaker was repaired. It worked 120 days that year and then disappears from the state reports.",
+                             "history": "The Royal Oak began as a small Tillett family drift beside the Reading railroad in Shamokin, selling coal mostly to local people. The state credits David Tillett \u0026 Company with 280 tons in 1870, and in 1873 only five people worked there. The breaker was remodeled and enlarged in 1884. The state\u0027s October 1886 survey labels it \"Alpha Colliery, formerly Royal Oak.\" The state tables give no figures from 1889 to 1897. A storm blew the breaker down on July 18, 1893, while Kantner \u0026 Lewis were working it, and a larger one was nearly finished by September. It went on under the old name. In 1900 the Royal Oak Coal Company mined 43,520 tons with 167 workers. It was shut for a time in February 1902, idling 300. The Llewellyn Mining Company had it by 1902 and reached the highest output, 69,631 tons, in 1905. On January 15, 1907, a court granted an injunction closing the colliery until its breaker was repaired. It worked 120 days that year and then disappears from the state reports.",
                              "photos": [
                                  {
                                      "url": "photos/royal-oak-colliery-survey-map.webp",
@@ -9996,7 +10186,19 @@
                                  {
                                      "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
                                      "url": "https://oa-psa.libnova.com/view/1102872"
-                                 }
+                                 },
+                                          {
+                                              "title": "Evening Herald (Shenandoah), July 19, 1893 (breaker blown down)",
+                                              "url": "https://archive.org/details/per_the-evening-herald_the-evening-herald_1893-07-19_1"
+                                          },
+                                          {
+                                              "title": "Engineering and Mining Journal, September 16, 1893 (larger breaker nearly complete)",
+                                              "url": "https://archive.org/details/sim_engineering-and-mining-journal_1893-09-16_56_12"
+                                          },
+                                          {
+                                              "title": "Engineering and Mining Journal, February 22, 1902 (closed, 300 idle)",
+                                              "url": "https://archive.org/details/sim_engineering-and-mining-journal_1902-02-22_73_8"
+                                          }
                              ],
                              "location_note": "Pin is on the building faintly labeled \"Royal Oak Breaker\" on BMSA_0396-001, just east of the railroad. BMSA_4966 also draws and labels the colliery there, and the 1886 state survey agrees within about 20 m. Accuracy about 40 m. Not field-verified.",
                              "confidence": "High. The location is labeled on several maps and the yearly figures were read from the state tables."
@@ -10108,7 +10310,8 @@
                              "name": "Bellmore Colliery",
                              "other_names": [
                                  "Coal Ridge No. 2 Colliery",
-                                 "Bells Tunnel"
+                                 "Bells Tunnel",
+                                 "Belmore Colliery"
                              ],
                              "type": "colliery",
                              "operators": [
@@ -10176,6 +10379,10 @@
                                           {
                                               "title": "Coal Age, June 1937, p. 244 (\"Belmore\" breaker bank being removed)",
                                               "url": "https://archive.org/details/sim_coal-age_1937-06_42_6/page/n9"
+                                          },
+                                          {
+                                              "title": "Second Geological Survey of Pennsylvania, final report index (Belmore colliery)",
+                                              "url": "https://archive.org/details/geologicalsurveygeol"
                                           }
                              ],
                              "location_note": "Pin is on the breaker drawn beside \"Coal Ridge Colliery No. 2 or Bellmore Colliery\" on the state\u0027s December 1882 mine sheet. Two separate fits of that sheet agree within about 100 m. Accuracy about 75 m. The map puts it just inside Columbia County, but some state reports list it under Northumberland. Not field-verified.",
@@ -10297,7 +10504,7 @@
                              "closed_estimated": true,
                              "closed_estimate_note": "Estimated. It was idle when the inspector called in December 1870, and Bell says it was not worked again under that lease.",
                              "status": "Abandoned; marked so on the state\u0027s 1883 survey",
-                             "history": "The first colliery to ship coal from the Mount Carmel region. The Green Ridge Improvement Company opened four gangways and put up a breaker, leased to Ayers, Lewis \u0026 Company, who sent out a few cars of coal at the close of 1854. Montelius \u0026 Adams worked it from 1859 to 1861. It then stood idle until Samuel John \u0026 Sons leased it, in 1863 or 1864, and ran it for about six years as the Green Mountain colliery. The state inspector found it idle on December 17, 1870. The name lived on: in 1878 the Mineral Railroad and Mining Company was sinking a trial slope called Green Ridge about 1 km to the northwest, which became the Pennsylvania Colliery in 1879.",
+                             "history": "The first colliery to ship coal from the Mount Carmel region. The Green Ridge Improvement Company opened four gangways and put up a breaker, leased to Ayers, Lewis \u0026 Company, who sent out a few cars of coal at the close of 1854. Montelius \u0026 Adams worked it from 1859 to 1861. By 1865 the Green Ridge Improvement Company had become the Green Mountain Coal Company. The colliery stood idle after 1861 until Samuel John \u0026 Sons leased it, in 1863 or 1864, and ran it for about six years as the Green Mountain colliery. The state inspector found it idle on December 17, 1870. The name lived on: in 1878 the Mineral Railroad and Mining Company was sinking a trial slope called Green Ridge about 1 km to the northwest, which became the Pennsylvania Colliery in 1879.",
                              "photos": [
                                  {
                                      "url": "photos/green-ridge-colliery-survey-map.webp",
@@ -10321,7 +10528,11 @@
                                  {
                                      "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Topographical Sheet III, July 1883 (Penn State University Libraries)",
                                      "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42951"
-                                 }
+                                 },
+                                          {
+                                              "title": "Laws of Pennsylvania, 1865 (Green Ridge Improvement Company, now the Green Mountain Coal Company)",
+                                              "url": "https://archive.org/details/lawsofgeneralas_1865penn"
+                                          }
                              ],
                              "location_note": "Pin is on the breaker drawn at \"Green Ridge Colliery, Abandoned\" on the July 1883 state survey. Accuracy about 60 m. Not field-verified.",
                              "confidence": "High that it existed and was separate from the later Pennsylvania Colliery; medium for the exact spot, which rests on one map."
@@ -10589,13 +10800,13 @@
                              "county": "Northumberland County",
                              "nearest_town": "Shamokin",
                              "operator": "Pennington, Douty \u0026 Co. (1864); J. B. Henry \u0026 Co.",
-                             "years_active": "1864 - c. 1875",
+                             "years_active": "1864 - 1875",
                              "year_opened": 1864,
                              "year_closed": 1875,
-                             "closed_estimated": true,
-                             "closed_estimate_note": "Estimated from its last listing in the state reports.",
+                             "closed_estimated": false,
+                             "closed_estimate_note": "",
                              "status": "Abandoned",
-                             "history": "Pennington, Douty \u0026 Company sank a slope on the red ash vein in Shamokin in 1864, south of Bittenbender\u0027s iron works, and put up a breaker they called the Daniel Webster. Miners came to know it as the \"fiery slope.\" J. B. Henry \u0026 Company worked it afterward. In September 1870 the state inspector described a 576-foot slope, six years in operation. It shipped 17,419 tons that year and is credited with 14,843 tons in 1872. The last listing found is from 1875.",
+                             "history": "Pennington, Douty \u0026 Company sank a slope on the red ash vein in Shamokin in 1864, south of Bittenbender\u0027s iron works, and put up a breaker they called the Daniel Webster. Miners came to know it as the \"fiery slope.\" J. B. Henry \u0026 Company worked it afterward. In September 1870 the state inspector described a 576-foot slope, six years in operation. It shipped 17,419 tons that year and is credited with 14,843 tons in 1872. It was abandoned in 1875, its coal worked out.",
                              "photos": [
                                  {
                                      "url": "photos/daniel-webster-colliery-survey-map.webp",
@@ -10631,10 +10842,14 @@
                                  {
                                      "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
                                      "url": "https://oa-psa.libnova.com/view/1102872"
-                                 }
+                                 },
+                                          {
+                                              "title": "Philadelphia and Reading statement of 1880, p. 38 (abandoned in 1875, coal exhausted)",
+                                              "url": "https://archive.org/details/statementpresen00compgoog"
+                                          }
                              ],
                              "location_note": "Pin is on the slope mouth beside the \"Daniel Webster Colliery\" label on the state\u0027s 1880s mine survey (IUPASG_10475), moved about 55 m north to correct a shift in that sheet measured at the Neilson shaft. No breaker is drawn. Accuracy about 75 m. Not field-verified.",
-                             "confidence": "High for the location, name and opening. The end date is an estimate."
+                             "confidence": "High for the location, name and opening. The end year is from the Reading company\u0027s own statement."
                          },
                          "geometry": {
                              "type": "Point",
@@ -10744,7 +10959,7 @@
                              "closed_estimated": true,
                              "closed_estimate_note": "Estimated. The 1873 report lists it as abandoned.",
                              "status": "Abandoned",
-                             "history": "Boughner, Shipp \u0026 Company opened this colliery in 1869 on the Bellas tract at the south side of Shamokin and named it for Franklin B. Gowen, president of the Reading railroad. In 1870 No. 1 had two drifts and sent out 35 cars a day; a second opening on the Marshall estate, No. 2, sent out 15. The colliery shipped 32,409 tons that year. The 1873 state report already lists it as abandoned.",
+                             "history": "Boughner, Shipp \u0026 Company opened this colliery in 1869 on the Bellas tract at the south side of Shamokin and named it for Franklin B. Gowen, president of the Reading railroad. In 1870 No. 1 had two drifts and sent out 35 cars a day; a second opening on the Marshall estate, No. 2, sent out 15. The colliery shipped 32,409 tons that year. Boughner \u0026 Shipp\u0027s breaker just south of the borough burned one Monday night in late May 1872, probably May 27. The fire was thought to have started in the boiler house. The newspaper does not name the colliery, but the owners and the place fit, most likely No. 1. The 1873 state report already lists it as abandoned.",
                              "photos": [
                                  {
                                      "url": "photos/frank-gowen-colliery-survey-map.webp",
@@ -10776,9 +10991,13 @@
                                  {
                                      "title": "Strauch \u0026 Cochran, \"Map of the First and Second Anthracite Coal-Fields of Pennsylvania\", Pottsville, 1871, with a table of each colliery\u0027s operator, land owner and shipment in 1870 (Pennsylvania State Archives)",
                                      "url": "https://oa-psa.libnova.com/view/1102872"
-                                 }
+                                 },
+                                          {
+                                              "title": "Sunbury American, June 1, 1872, p. 3 (breaker fire)",
+                                              "url": "https://panewsarchive.psu.edu/lccn/sn84026403/1872-06-01/ed-1/seq-3/"
+                                          }
                              ],
-                             "location_note": "Pin is on the drift mouth above the \"Frank Gowen No. 1 Colliery\" label on the state\u0027s 1880s mine survey (IUPASG_10475), moved about 55 m north to correct a shift in that sheet measured at the Neilson shaft. No breaker is drawn. Accuracy about 75 m. Not field-verified.",
+                             "location_note": "Pin is on the drift mouth above the \"Frank Gowen No. 1 Colliery\" label on the state\u0027s 1880s mine survey (IUPASG_10475), moved about 55 m north to correct a shift in that sheet measured at the Neilson shaft. No breaker is drawn on the survey, though a breaker of its owners\u0027 burned in 1872. Accuracy about 75 m. Not field-verified.",
                              "confidence": "High for the location and opening. Its working life was short and little else has been found."
                          },
                          "geometry": {
@@ -10807,7 +11026,7 @@
                              "field": "Western Middle",
                              "county": "Northumberland County",
                              "nearest_town": "Shamokin",
-                             "operator": "Boughner, Shipp \u0026 Co. (as Frank Gowen No. 2, 1870); Reese \u0026 Bros. (1873); Roup \u0026 Shields (1876)",
+                             "operator": "Boughner, Shipp \u0026 Co. (as Frank Gowen No. 2, 1870); Isaac Reese \u0026 Brother (by 1871); Roup \u0026 Shields (1876)",
                              "years_active": "c. 1868 - c. 1877",
                              "year_opened": 1868,
                              "year_closed": 1877,
@@ -10816,7 +11035,7 @@
                              "closed_estimated": true,
                              "closed_estimate_note": "Estimated from its last listing in the state reports.",
                              "status": "Abandoned",
-                             "history": "A small colliery on William H. Marshall\u0027s land at the southern edge of Shamokin. In 1870 Boughner, Shipp \u0026 Company ran a drift here as their Frank Gowen No. 2. The 1873 state report lists it as the Marshall, under Reese \u0026 Brothers, five years in operation, with a 66-yard slope on the Diamond vein, 20 workers and about 400 tons a month. The original mine was worked out by 1876, when Roup \u0026 Shields opened a new drift and used the old breaker. The last listing found is from 1877.",
+                             "history": "A small colliery on William H. Marshall\u0027s land at the southern edge of Shamokin. In 1870 Boughner, Shipp \u0026 Company ran a drift here as their Frank Gowen No. 2. Isaac Reese and his brother had a small Marshall drift by 1871, when the inspector listed it separately from the Gowen. The 1873 state report lists it as the Marshall, under Reese \u0026 Brothers, five years in operation, with a 66-yard slope on the Diamond vein, 20 workers and about 400 tons a month. The original mine was worked out by 1876, when Roup \u0026 Shields opened a new drift and used the old breaker. The last listing found is from 1877.",
                              "photos": [
                                  {
                                      "url": "photos/marshall-colliery-survey-map.webp",
@@ -10848,7 +11067,15 @@
                                  {
                                      "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field mine sheets, surveyed 1882-1886; joined copy in the PA Mine Map Atlas (IUPASG_10475)",
                                      "url": "https://www.pasda.psu.edu/minemaps/Map_Repository/Other_Collections/IMAPS_Collection/PDF_Images/IUPASG_10475.pdf"
-                                 }
+                                 },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1871, p. 239 (Marshall Colliery)",
+                                              "url": "https://archive.org/details/reportsofinspect1871penn/page/n250"
+                                          },
+                                          {
+                                              "title": "Herbert C. Bell, ed., History of Northumberland County, Pennsylvania (1891), p. 383 (Isaac Reese \u0026 Brother)",
+                                              "url": "https://archive.org/details/historyofnorthum00bell"
+                                          }
                              ],
                              "location_note": "Pin is on the drift mouth beside the label \"Marshall or Frank Gowen No. 2 Colliery\" on the October 1886 state survey. No breaker is drawn. Accuracy about 50 m. Not field-verified.",
                              "confidence": "High for the location and the two names. The dates come from the state reports, some read as machine text."
@@ -10947,7 +11174,7 @@
                              "closed_estimated": true,
                              "closed_estimate_note": "Estimated from its last listing in the state reports.",
                              "status": "Abandoned",
-                             "history": "Morton, Davis \u0026 Company started this small colliery in 1870 on Northern Central Railway land west of Mount Carmel. A. Morton is credited with 12,897 tons in 1872. In 1873 Morton \u0026 Company had two drifts, the upper one partly through the old Coal Mountain workings, with 49 workers, about 2,200 tons a month and a 10-horsepower breaker. John Blair was killed there by falling coal on June 23, 1876, when loaded cars he was running jumped the track and knocked out timbers. The 1876 state report lists the colliery as suspended, and the last listing found is from 1877.",
+                             "history": "Morton, Davis \u0026 Company started this small colliery in 1870 on Northern Central Railway land west of Mount Carmel. The 1871 inspector\u0027s report found one drift and 23 people at work. A. Morton is credited with 12,897 tons in 1872. In 1873 Morton \u0026 Company had two drifts, the upper one partly through the old Coal Mountain workings, with 49 workers, about 2,200 tons a month and a 10-horsepower breaker. John Blair was killed there by falling coal on June 23, 1876, when loaded cars he was running jumped the track and knocked out timbers. The 1876 state report lists the colliery as suspended, and the last listing found is from 1877.",
                              "photos": [
                                  {
                                      "url": "photos/morton-colliery-survey-map.webp",
@@ -10975,7 +11202,11 @@
                                  {
                                      "title": "Second Geological Survey of Pennsylvania, Western Middle Anthracite Field, Mine Sheet V, July 1886 (Penn State University Libraries)",
                                      "url": "https://digital.libraries.psu.edu/digital/collection/pageol/id/42989"
-                                 }
+                                 },
+                                          {
+                                              "title": "Reports of the Inspectors of Mines of Pennsylvania, 1871, p. 241 (Morton Colliery)",
+                                              "url": "https://archive.org/details/reportsofinspect1871penn"
+                                          }
                              ],
                              "location_note": "Pin is on the lower of the two drifts labeled \"Murray and Mortan Drifts (Abandoned)\" on the July 1886 state survey. That these are the Morton colliery\u0027s drifts is inferred from the name, the number of drifts and the old workings next to them. Accuracy about 30 m. Not field-verified.",
                              "confidence": "Medium-high. The name and position fit well, but no source says outright that the labeled drifts were the Morton colliery."

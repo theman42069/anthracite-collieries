@@ -286,7 +286,7 @@
       tickEvery: tickEvery
     });
     document.getElementById('years-note').textContent =
-      'From 1899 on, the names come from the state accident registers, which cover every year to 1972. Before 1899 the inspectors\' reports and genealogy lists are complete for some years and districts but not others, so low early bars partly reflect missing records.';
+      'From 1899 on, the names come from the state accident registers, which run to 1972. From 1870 to 1898 they come mostly from the state mine inspectors\' yearly reports. Before that the state kept few records, so the earliest bars are low because names are missing.';
     document.getElementById('table-years').innerHTML = table(['Year', 'Names'],
       bars.filter(function (b) { return b.value; }).map(function (b) { return [esc(b.label), b.value]; }));
   }

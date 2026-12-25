@@ -1,6 +1,31 @@
 {
   "updates": [
     {
+      "date": "2026-12-25T08:32:48-05:00",
+      "title": "2,121 more names in the memorial",
+      "items": [
+        { "text": "2,121 more people killed at these collieries are now in the memorial, found by reading the state mine reports for 1870 to 1898 and the accident registers for 1899 to 1972.", "link": "memorial.html" },
+        { "text": "Eighteen collieries that had no names now have some, among them Excelsior and Corbin, Merriam, Colbert and Monitor.", "link": "index.html#merriam-colliery" },
+        { "text": "The thirteen men killed in the Gilberton explosion of January 21, 1935 are now listed.", "link": "index.html#gilberton-colliery" },
+        { "text": "Wrong dates or names were corrected for four people, and people listed twice were merged into one entry." },
+        { "text": "Names from before 1869 are still far from complete, because the state kept no lists then." }
+      ]
+    },
+    {
+      "date": "2026-12-25T07:28:08-05:00",
+      "title": "20 more pictures, ten names and many corrections",
+      "items": [
+        { "text": "Packer No. 2 has its first ground photos: the hoist house and the electric hoist, printed in 1924.", "link": "index.html#packer-no-2-colliery" },
+        { "text": "Ten men killed together at Cuyler on April 6, 1885 are now in the memorial.", "link": "index.html#cuyler-colliery" },
+        { "text": "Kehley Run has a 1922 photo, an 1889 drawing and an 1888 engraving of police firing on strikers.", "link": "index.html#kehley-run-colliery" },
+        { "text": "Bear Run, Hammond, Mahanoy City and Gilberton have drawings from an 1864 map.", "link": "index.html#gilberton-colliery" },
+        { "text": "The old engraving at Big Mine Run is now identified. It was printed in 1881.", "link": "index.html#big-mine-run-west-colliery" },
+        { "text": "Packer No. 2 correction: its breaker burned in 1882, not 1880.", "link": "index.html#packer-no-2-colliery" },
+        { "text": "Royal Oak: a storm blew the breaker down in 1893, and a larger one replaced it.", "link": "index.html#royal-oak-colliery" },
+        { "text": "Dates, names or details were also corrected or added at about 20 other collieries." }
+      ]
+    },
+    {
       "date": "2026-12-24T21:25:43-05:00",
       "title": "14 new pictures for nine collieries",
       "items": [
