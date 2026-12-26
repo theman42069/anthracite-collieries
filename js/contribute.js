@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var REPO = 'https://github.com/theman42069/anthracite-collieries/issues/new';
+  var REPO = 'https://github.com/anthracite-history/anthracite-collieries/issues/new';
   var form = document.getElementById('contribute');
   var pick = document.getElementById('c-colliery');
   var what = document.getElementById('c-what');

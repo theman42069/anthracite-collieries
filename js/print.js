@@ -66,7 +66,7 @@
       '<h2>Sources</h2><ol class="sources">' + (p.sources || []).map(function (s) {
         return '<li>' + esc(typeof s === 'string' ? s : (s.title || s.url || '')) + (s && s.url ? ' <span class="url">' + esc(s.url) + '</span>' : '') + '</li>';
       }).join('') + '</ol>' +
-      '<footer>Printed from theman42069.github.io/anthracite-collieries/#' + esc(p.id) + ' on ' + new Date().toLocaleDateString() + '.</footer>';
+      '<footer>Printed from anthracite-history.github.io/anthracite-collieries/#' + esc(p.id) + ' on ' + new Date().toLocaleDateString() + '.</footer>';
   }
 
   var id = U.hashId();

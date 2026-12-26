@@ -92,7 +92,7 @@ GitHub Pages site and on `http://localhost`, but not over the home-network addre
 
 **Sharing previews:** the `og:` tags at the top of `index.html`, `sources.html` and `about.html`
 give the link a title, description and `icons/social-card.jpg` image when it's posted. They contain
-the full site address (`https://theman42069.github.io/anthracite-collieries/`). If the address
+the full site address (`https://anthracite-history.github.io/anthracite-collieries/`). If the address
 ever changes, update it there too. Facebook caches previews, so after a change paste the link into
 <https://developers.facebook.com/tools/debug/> and click "Scrape Again".
 
