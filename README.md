@@ -33,7 +33,7 @@ js/stats.js              draws the By the Numbers charts (plain SVG, no chart li
 js/print.js              builds the printable colliery sheet (styles in css/print-sheet.css)
 js/contribute.js         the Send a Correction form
 data/collieries.geojson  ALL site data — the only file you edit to add sites
-icons/headframe.svg      site icon
+icons/breaker.svg        site logo and icon
 icons/social-card.jpg    preview image shown when the link is shared (Facebook, texts, etc.)
 icons/no-photo.svg       fallback image when a photo is missing or broken
 photos/                  your own photo files (referenced from the data as photos/name.webp)

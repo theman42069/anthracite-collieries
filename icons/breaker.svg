@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- A coal breaker: conveyor up the trestle, long sloping roof, scattered windows, brick wing -->
+  <rect width="64" height="64" rx="7" fill="#1f2226"/>
+  <path d="M0 56H64V58.5H0Z" fill="#d4a24c"/>
+  <path d="M2 53.5L20 32.5M7 55V48M12.5 55V41.5M18 55V35M23 55V34M7 55L12.5 45M12.5 55L18 41M18 55L23 41M12.5 48H23" fill="none" stroke="#d4a24c" stroke-width="2"/>
+  <path d="M17.5 35L45 8.5L48 10.5V20H52V24L54 25V56H25V36.5L18.5 37.5Z" fill="#d4a24c"/>
+  <path d="M38 41H57V56H38Z" fill="#9a7030"/>
+  <path d="M42.5 16h2.6v3h-2.6zM34.9 23h2.6v3h-2.6zM39.9 23h2.6v3h-2.6zM44.9 23h2.6v3h-2.6zM27.5 30h2.6v3h-2.6zM32.5 30h2.6v3h-2.6zM37.5 30h2.6v3h-2.6zM42.5 30h2.6v3h-2.6zM29.9 37h2.6v3h-2.6zM34.9 37h2.6v3h-2.6z" fill="#1f2226"/>
+  <path d="M41 45h2.4v3h-2.4zM46.3 45h2.4v3h-2.4zM51.6 45h2.4v3h-2.4z" fill="#1f2226"/>
+</svg>

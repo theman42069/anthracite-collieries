@@ -1,5 +1,5 @@
 /* Secrets. Spoilers below!
-   1. Miner's lamp   – tap the headframe logo 7 times: the map goes dark and your cap lamp lights it.
+   1. Miner's lamp   – tap the breaker logo 7 times: the map goes dark and your cap lamp lights it.
    2. The canary     – hidden on the dark map (and on the About page); leads to secret.html.
    3. Superintendent – a perfect quiz score (handled in quiz.js).
    4. St. Barbara    – December 4, patron saint of miners: remembrance banner and candles.
@@ -12,7 +12,7 @@
 
   var KEY = 'collieries:secrets';
   var SECRETS = {
-    lamp:           { name: "Miner's lamp",        hint: 'The headframe in the corner has seen a lot of shifts. Try knocking on it… a lot.' },
+    lamp:           { name: "Miner's lamp",        hint: 'The breaker in the corner has seen a lot of shifts. Try knocking on it… a lot.' },
     canary:         { name: 'The canary',           hint: 'Miners carried one underground. Look somewhere dark, or somewhere quiet.' },
     superintendent: { name: 'Mine superintendent',  hint: 'Only a perfect quiz score gets you the corner office.' },
     barbara:        { name: "St. Barbara's Day",    hint: 'Visit the first week of December, or look up the patron saint of miners in the search box.' },

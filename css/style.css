@@ -1918,6 +1918,8 @@ body.page .topbar { position: sticky; top: 0; }
   gap: 8px;
 }
 .mem-person {
+  min-width: 0;
+  overflow-wrap: anywhere;
   padding: 10px 12px;
   border: 1px solid var(--border);
   border-left: 3px solid var(--accent);

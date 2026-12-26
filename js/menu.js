@@ -109,7 +109,7 @@
   chooser.setAttribute('aria-labelledby', 'lc-title');
   chooser.innerHTML = '' +
     '<div class="lc-card">' +
-      '<img src="icons/headframe.svg" alt="" width="44" height="44">' +
+      '<img src="icons/breaker.svg" alt="" width="64" height="64">' +
       '<h2 id="lc-title">Welcome</h2>' +
       '<p>Are you on a phone or a computer? The map will be set up to fit.</p>' +
       '<div class="lc-options">' +
