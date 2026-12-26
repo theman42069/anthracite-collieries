@@ -1,6 +1,28 @@
 {
   "updates": [
     {
+      "date": "2026-12-26T13:11:02-05:00",
+      "title": "History corrections for nine collieries",
+      "items": [
+        {
+          "text": "The Sioux breaker near Mount Carmel burned on June 27, 1905 and was never rebuilt.",
+          "link": "index.html#sioux-colliery"
+        },
+        {
+          "text": "Gowen got a new breaker in 1933 after a fire, and Old Diamond closed in 1869, not about 1873.",
+          "link": "index.html#gowen-colliery"
+        },
+        {
+          "text": "More dates, owners and events for Big Run, Garfield, Laurel Ridge, Morris Ridge, Peerless and Staffordshire.",
+          "link": "index.html#big-run-colliery"
+        },
+        {
+          "text": "Samuel Coak, a miner killed by a roof fall at Morris Ridge in 1891, was added to the memorial.",
+          "link": "memorial.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26T12:25:14-05:00",
       "title": "Alaska Colliery in the newspapers",
       "items": [
