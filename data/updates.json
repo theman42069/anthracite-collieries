@@ -1,6 +1,19 @@
 {
   "updates": [
     {
+      "date": "2026-12-26T18:05:00-05:00",
+      "title": "Railroad map is online",
+      "items": [
+        {
+          "text": "A companion map of the railroads that carried the coal, still being added to.",
+          "link": "https://anthracite-history.github.io/anthracite-railroads/"
+        },
+        {
+          "text": "23 collieries now link to the rail lines that served them."
+        }
+      ]
+    },
+    {
       "date": "2026-12-26T17:32:14-05:00",
       "title": "Fixes across the site",
       "items": [
