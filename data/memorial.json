@@ -7257,16 +7257,6 @@
                        "Single; died two days later. The state table prints \"Moleoy\"; the inspector\u0027s text prints \"Malloy\""
                    ],
                    [
-                       "1882-01-31",
-                       "John Manning",
-                       "41",
-                       "miner",
-                       "mount-carmel-colliery",
-                       "",
-                       "L",
-                       "Married, 6 children. Listed at \"Mount Carmel Shaft\" (1882 inspectors\u0027 report, Shamokin (3rd) district)"
-                   ],
-                   [
                        "1882-02-02",
                        "John Manning",
                        "41",
@@ -7435,16 +7425,6 @@
                        "Fell down the traveling way",
                        "D",
                        "Married, 4 children"
-                   ],
-                   [
-                       "1882-04-17",
-                       "William Thomas Jefferson",
-                       "13",
-                       "door-tender",
-                       "mount-carmel-colliery",
-                       "",
-                       "L",
-                       "Listed at \"Mount Carmel\" (1882 inspectors\u0027 report, Shamokin (3rd) district)"
                    ],
                    [
                        "1882-04-18",
@@ -7691,10 +7671,10 @@
                        "John Sheridan",
                        "33",
                        "miner",
-                       "mount-carmel-colliery",
-                       "",
+                       "alaska-colliery",
+                       "Fall of top coal",
                        "L",
-                       "Married, 5 children. Listed at \"Mount Carmel Shaft\" (1882 inspectors\u0027 report, Shamokin (3rd) district)"
+                       "Married, 5 children. The state inspector called the Alaska colliery \"Mount Carmel Shaft\" in these years. The Semi-Weekly New Era of Aug. 5, 1882 places the death at Alaska and gives the age as 46"
                    ],
                    [
                        "1882-08-01",
@@ -8005,16 +7985,6 @@
                        "Fall of top coal",
                        "I",
                        "Wife, no children. The state inspector called the Alaska colliery \"Mt. Carmel Shaft\" in these years (the 1878 report places it \"near Alaska station, between Locust Gap and borough of Mount Carmel\")"
-                   ],
-                   [
-                       "1882-12-02",
-                       "David Foley",
-                       "24",
-                       "miner",
-                       "mount-carmel-colliery",
-                       "",
-                       "L",
-                       "Married. Listed at \"Mount Carmel Shaft\" (1882 inspectors\u0027 report, Shamokin (3rd) district)"
                    ],
                    [
                        "1882-12-06",
@@ -13514,7 +13484,7 @@
                        "alaska-colliery",
                        "Same fall of slate",
                        "N",
-                       ""
+                       "A Sunbury newspaper gives the name as Anthony Marchetti"
                    ],
                    [
                        "1889-09-20",
@@ -14414,7 +14384,7 @@
                        "alaska-colliery",
                        "Fall of top rock while repairing a breast",
                        "LOC",
-                       "Freeland Tribune, Nov. 6, 1890"
+                       "Freeland Tribune, Nov. 6, 1890. The Miners Journal gives the name as George Davis"
                    ],
                    [
                        "1890-11-06",
@@ -17507,6 +17477,16 @@
                        "Married; 1 child. Died in hospital the same day"
                    ],
                    [
+                       "1894-02-23",
+                       "Joseph Thomas",
+                       "67",
+                       "",
+                       "alaska-colliery",
+                       "Fall of top rock in a breast; died four hours later",
+                       "NP",
+                       "Of Mount Carmel; wife and 4 children. Daily News (Mount Carmel), Feb. 24, 1894"
+                   ],
+                   [
                        "1894-03",
                        "Horan",
                        "",
@@ -18594,7 +18574,7 @@
                        "alaska-colliery",
                        "Coal fell on him",
                        "N",
-                       ""
+                       "Died Jan. 11; the Daily News (Mount Carmel) gives the name as John Briss"
                    ],
                    [
                        "1895-01-07",
@@ -19164,7 +19144,7 @@
                        "alaska-colliery",
                        "Fall of slate",
                        "N",
-                       ""
+                       "The Daily News (Mount Carmel) gives the name as Enoch Schlank"
                    ],
                    [
                        "1895-07-27",
@@ -22694,7 +22674,7 @@
                        "alaska-colliery",
                        "Fall of top slate",
                        "I",
-                       ""
+                       "The Daily News (Mount Carmel) gives the name as Enoch Bawarsky"
                    ],
                    [
                        "1898-11-26",
@@ -23314,7 +23294,7 @@
                        "alaska-colliery",
                        "Caught between car \u0026 roof",
                        "R",
-                       "Single"
+                       "Single. Two 1899 newspapers give the first name as James; the Daily News (Mount Carmel) says he died June 15"
                    ],
                    [
                        "1899-06-19",
@@ -23934,7 +23914,7 @@
                        "alaska-colliery",
                        "Fall of coal",
                        "R",
-                       "Single"
+                       "Single. The Daily News (Mount Carmel) spells the name Jacabuski"
                    ],
                    [
                        "1899-12-29",
@@ -27624,7 +27604,7 @@
                        "alaska-colliery",
                        "Killed by cars",
                        "R",
-                       "Single"
+                       "Single. The Mount Carmel Item gives the name as John Badnock"
                    ],
                    [
                        "1904-01-14",
@@ -29164,7 +29144,7 @@
                        "alaska-colliery",
                        "Killed by cars",
                        "R",
-                       "Single"
+                       "Single. The Daily News (Mount Carmel) gives the name as Charles Faleski"
                    ],
                    [
                        "1905-04-27",
@@ -33914,7 +33894,7 @@
                        "alaska-colliery",
                        "Blast in a breast",
                        "N",
-                       "Married"
+                       "Married. The Mount Carmel Item gives the surname as Liakowitz (spelling unclear)"
                    ],
                    [
                        "1909-03-12",
@@ -34494,7 +34474,7 @@
                        "alaska-colliery",
                        "Caught by cars at his door",
                        "N",
-                       ""
+                       "The Mount Carmel Item gives the name as Ido Scicchitano"
                    ],
                    [
                        "1909-10-21",
@@ -34935,6 +34915,16 @@
                        "Rush of coal 60 ft from face",
                        "R",
                        "Single"
+                   ],
+                   [
+                       "1910-02-06",
+                       "William Wesznieski",
+                       "24",
+                       "",
+                       "alaska-colliery",
+                       "Hurt at the colliery about a month earlier; died at the Miners\u0027 Hospital",
+                       "NP",
+                       "Date is the day of death; cause of the injury not given. Mount Carmel Item, Feb. 8, 1910"
                    ],
                    [
                        "1910-02-08",
@@ -36964,7 +36954,7 @@
                        "alaska-colliery",
                        "Fall slate 300 feet from face gangway",
                        "R",
-                       "Single"
+                       "Single. The Mount Carmel Item gives the name as Frank Stebinsky, 38"
                    ],
                    [
                        "1912-01-24",
@@ -37354,7 +37344,7 @@
                        "alaska-colliery",
                        "Fall of slate at face",
                        "R",
-                       "Married"
+                       "Married. The Mount Carmel Item gives the name as Walter Buchalski"
                    ],
                    [
                        "1912-06-13",
@@ -37614,7 +37604,7 @@
                        "alaska-colliery",
                        "Killed by machinery",
                        "R",
-                       "Single"
+                       "Single. The Mount Carmel Item gives the name as George Clamaski, 16"
                    ],
                    [
                        "1912-08-20",
@@ -41474,7 +41464,7 @@
                        "alaska-colliery",
                        "Fall of top coal on the slope broke his neck",
                        "R",
-                       "Of Mount Carmel; also listed as \"Costy Cardaka\" (state list, July 14) and \"T. Garagaka\" (Mount Carmel Item, Feb. 14, 1916)"
+                       "Of Mount Carmel; also listed as \"Costy Cardaka\" (state list, July 14) and \"T. Garagaka\" (Mount Carmel Item, Feb. 14, 1916). The Item says he was killed on Saturday, Feb. 12"
                    ],
                    [
                        "1916-02-14",
@@ -42207,6 +42197,16 @@
                        "Married, 2 children; Register lists \"Corbin\""
                    ],
                    [
+                       "1916-09-09",
+                       "Joy Teisher",
+                       "40",
+                       "fire boss",
+                       "alaska-colliery",
+                       "Burned by an explosion of gas in No. 6 slope; died Oct. 11",
+                       "N",
+                       "Married, 7 children. Dates and spelling from the Mount Carmel Item, Sept. 9 and Oct. 12, 1916; the state list has \"Tiesher\", Oct. 1, died Oct. 12"
+                   ],
+                   [
                        "1916-09-13",
                        "Joseph Glassick",
                        "45",
@@ -42305,16 +42305,6 @@
                        "By cars on slope",
                        "R",
                        "Married"
-                   ],
-                   [
-                       "1916-10-01",
-                       "Joy Tiesher",
-                       "40",
-                       "fire boss",
-                       "alaska-colliery",
-                       "Burned by an explosion of gas; died Oct. 12",
-                       "N",
-                       "Married, 7 children"
                    ],
                    [
                        "1916-10-02",
@@ -52794,17 +52784,7 @@
                        "alaska-colliery",
                        "Fall rock shoveling coal face of pillar",
                        "R",
-                       "Single"
-                   ],
-                   [
-                       "1928-10-02",
-                       "James Crinitaz aka",
-                       "38",
-                       "miner",
-                       "alaska-colliery",
-                       "Fall rock shoveling coal face of pillar",
-                       "R",
-                       "Single"
+                       "Single. Also entered in the register as James Crinitaz"
                    ],
                    [
                        "1928-10-02",
@@ -58614,7 +58594,7 @@
                        "alaska-colliery",
                        "Fall of rock walking gangway",
                        "R",
-                       "Married"
+                       "Married. The Shamokin News-Dispatch gives the name as Nicholas Bogush"
                    ],
                    [
                        "1941-01-16",
@@ -58654,7 +58634,7 @@
                        "alaska-colliery",
                        "Fall rock receiving instrutions pillarminer",
                        "R",
-                       "Married"
+                       "Married. Of Kulpmont. The Mount Carmel Item agrees on Joseph; the Shamokin News-Dispatch gives Edward"
                    ],
                    [
                        "1941-02-03",
@@ -58744,7 +58724,7 @@
                        "alaska-colliery",
                        "Fall roof preparing to load coal breast",
                        "R",
-                       "Married"
+                       "Married. The Mount Carmel Item gives the name as Alphonso Campaldo, 47"
                    ],
                    [
                        "1941-08-06",
@@ -61684,7 +61664,7 @@
                        "alaska-colliery",
                        "Fall roof attempting free drag bucket",
                        "R",
-                       "Married"
+                       "Married. Worked for the Mudry Coal Company on former Alaska ground after the colliery closed (Daily Item)"
                    ],
                    [
                        "1954-10-25",

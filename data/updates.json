@@ -1,6 +1,42 @@
 {
   "updates": [
     {
+      "date": "2026-12-26T12:25:14-05:00",
+      "title": "Alaska Colliery in the newspapers",
+      "items": [
+        {
+          "text": "Two men added to the memorial from old newspapers: Joseph Thomas, 67, killed in 1894, and William Wesznieski, 24, who died in 1910.",
+          "link": "memorial.html"
+        },
+        {
+          "text": "The village of Alaska was ordered cleared for strip mining in 1963, not 1958. New details cover the 1887 restart, the 1926 breaker fire and the steel tipple that followed.",
+          "link": "index.html#alaska-colliery"
+        },
+        {
+          "text": "Four men listed twice on the memorial are now listed once, John Sheridan moved to Alaska, and newspaper spellings were added to other Alaska names.",
+          "link": "memorial.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25T23:44:34-05:00",
+      "title": "Mine maps for 16 collieries",
+      "items": [
+        {
+          "text": "Old collieries that had an aerial view but no mine map now have one, showing the breaker or colliery buildings close up.",
+          "link": "index.html#colorado-colliery"
+        },
+        {
+          "text": "Girard Mammoth has two: the 1880s colliery and the later Raven Run breaker on a 1948 map.",
+          "link": "index.html#girard-mammoth-colliery"
+        },
+        {
+          "text": "Primrose has a surface plan of the whole plant, with the breaker beside the railroad.",
+          "link": "index.html#primrose-colliery"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25T20:47:03-05:00",
       "title": "34 more collieries, from McCauley Mountain to Shamokin",
       "items": [
