@@ -6,21 +6,8 @@
   var U = window.CollieryUtil;
   var esc = U.escapeHtml;
   var sheet = document.getElementById('sheet');
-  var MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
 
   document.getElementById('print-btn').addEventListener('click', function () { window.print(); });
-
-  function niceDate(d) {
-    var m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(d || '');
-    if (!m) return d || '';
-    return m[3] ? MONTHS[+m[2] - 1] + ' ' + (+m[3]) + ', ' + m[1] : MONTHS[+m[2] - 1] + ' ' + m[1];
-  }
-
-  function firstPhoto(p) {
-    if (p.photo_url) return { url: p.photo_url, caption: p.photo_caption, credit: p.photo_credit };
-    var ph = (Array.isArray(p.photos) ? p.photos : [])[0];
-    return ph ? (typeof ph === 'string' ? { url: ph } : ph) : null;
-  }
 
   // A topographic map image centered on the site, about 3 km across, with a pin drawn over it.
   function mapImage(lat, lng) {
@@ -50,7 +37,7 @@
       ['Location', lat.toFixed(5) + ', ' + lng.toFixed(5)]
     ].filter(function (x) { return x[1]; });
 
-    var photo = firstPhoto(p);
+    var photo = U.firstPhoto(p);
     var notes = [p.opened_estimated && p.opened_estimate_note, p.closed_estimated && p.closed_estimate_note].filter(Boolean);
     var mine = people.filter(function (r) { return r[4] === p.id; }).sort(function (a, b) { return a[0].localeCompare(b[0]); });
 
@@ -73,7 +60,7 @@
         ? '<h2>In memoriam</h2><p class="intro">The ' + mine.length + (mine.length === 1 ? ' person' : ' people') +
           ' named so far in the records as killed at this colliery:</p>' +
           '<ol class="names">' + mine.map(function (r) {
-            return '<li><b>' + esc(r[1]) + '</b>' + (r[2] ? ', ' + esc(r[2]) : '') + ' · ' + esc(niceDate(r[0])) + (r[5] ? ' · ' + esc(r[5]) : '') + '</li>';
+            return '<li><b>' + esc(r[1]) + '</b>' + (r[2] ? ', ' + esc(r[2]) : '') + ' · ' + esc(U.niceDate(r[0])) + (r[5] ? ' · ' + esc(r[5]) : '') + '</li>';
           }).join('') + '</ol>'
         : '') +
       '<h2>Sources</h2><ol class="sources">' + (p.sources || []).map(function (s) {

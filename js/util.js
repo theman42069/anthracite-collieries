@@ -100,6 +100,22 @@
     return ok ? total : -1;
   }
 
+  var MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
+
+  // "1874-03-10" -> "March 10, 1874"; "1874-03" -> "March 1874"; anything else stays as written.
+  function niceDate(d) {
+    var m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(d || '');
+    if (!m) return d || '';
+    return m[3] ? MONTHS[+m[2] - 1] + ' ' + (+m[3]) + ', ' + m[1] : MONTHS[+m[2] - 1] + ' ' + m[1];
+  }
+
+  // A colliery's main photo as { url, caption, credit }, or null.
+  function firstPhoto(p) {
+    if (p.photo_url) return { url: p.photo_url, caption: p.photo_caption, credit: p.photo_credit };
+    var ph = (Array.isArray(p.photos) ? p.photos : [])[0];
+    return ph ? (typeof ph === 'string' ? { url: ph } : ph) : null;
+  }
+
   // Pin color for each coal field (lowercase, without "Field").
   var FIELD_COLORS = {
     'northern': '#f2b63c', 'eastern middle': '#4cc3d9', 'western middle': '#ef5b5b', 'southern': '#b28dff'
@@ -115,6 +131,7 @@
   window.CollieryUtil = {
     escapeHtml: escapeHtml, slugify: slugify, isHttpUrl: isHttpUrl, hashId: hashId,
     operatorsOf: operatorsOf, FIELD_COLORS: FIELD_COLORS,
-    plain: plain, typoDistance: typoDistance, typosAllowed: typosAllowed, nameMatch: nameMatch
+    plain: plain, typoDistance: typoDistance, typosAllowed: typosAllowed, nameMatch: nameMatch,
+    niceDate: niceDate, firstPhoto: firstPhoto
   };
 })();

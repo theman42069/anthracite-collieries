@@ -3,8 +3,6 @@
 (function () {
   'use strict';
 
-  var MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
-
   var list = document.getElementById('memorial-list');
   var search = document.getElementById('mem-search');
   var pick = document.getElementById('mem-colliery');
@@ -14,13 +12,7 @@
   var sources = {};
   var names = {};   // colliery id -> name
   var U = window.CollieryUtil;
-  var esc = U.escapeHtml;
-
-  function niceDate(d) {
-    var m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(d);
-    if (!m) return d;
-    return m[3] ? MONTHS[+m[2] - 1] + ' ' + (+m[3]) + ', ' + m[1] : MONTHS[+m[2] - 1] + ' ' + m[1];
-  }
+  var esc = U.escapeHtml, niceDate = U.niceDate;
 
   // Ages are recorded as text ("18", "about 40"); null when none is given.
   function ageOf(p) {
@@ -140,7 +132,12 @@
     el.hidden = false;
   });
 
-  search.addEventListener('input', render);
+  // Wait for a pause in typing: redrawing thousands of names per letter is slow on phones.
+  var typing = null;
+  search.addEventListener('input', function () {
+    clearTimeout(typing);
+    typing = setTimeout(render, 200);
+  });
   group.addEventListener('change', render);
   pick.addEventListener('change', function () {
     history.replaceState(null, '', pick.value ? '#' + pick.value : location.pathname);

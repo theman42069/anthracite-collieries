@@ -4,9 +4,9 @@
    Map background images are left to the browser: their providers don't allow storing them. */
 'use strict';
 
-var VERSION = 'v4';
+var VERSION = 'v5';
 var SHELL = 'collieries-shell-' + VERSION;
-var PHOTOS = 'collieries-photos';   // kept across versions; photo files don't change
+var PHOTOS = 'collieries-photos';   // kept across versions: a changed photo needs a new file name
 
 var FILES = [
   './', 'index.html', 'memorial.html', 'stats.html', 'quiz.html', 'sources.html', 'about.html',
@@ -16,10 +16,8 @@ var FILES = [
   'js/stats.js', 'js/quiz.js', 'js/sources.js', 'js/settings-page.js', 'js/contribute.js', 'js/print.js', 'js/updates.js',
   'data/collieries.geojson', 'data/memorial.json', 'data/glossary.json', 'data/quiz-extra.json', 'data/updates.json', 'data/railroads.geojson',
   'icons/headframe.svg', 'icons/no-photo.svg', 'icons/icon-192.png', 'icons/apple-touch-icon.png', 'manifest.webmanifest',
-  'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
-  'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',
-  'https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css',
-  'https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js'
+  'lib/leaflet/leaflet.css', 'lib/leaflet/leaflet.js', 'lib/leaflet/images/layers.png', 'lib/leaflet/images/layers-2x.png',
+  'lib/markercluster/MarkerCluster.css', 'lib/markercluster/leaflet.markercluster.js'
 ];
 
 self.addEventListener('install', function (e) {
@@ -48,7 +46,7 @@ function networkFirst(req) {
   });
 }
 
-// Stored first: photos, fonts and library files don't change once published.
+// Stored first: photos and fonts don't change once published.
 function cacheFirst(req, cacheName) {
   return caches.match(req).then(function (hit) {
     return hit || fetch(req).then(function (res) {
@@ -67,7 +65,7 @@ self.addEventListener('fetch', function (e) {
   var url = new URL(req.url);
   if (url.origin === location.origin) {
     e.respondWith(/\/photos\//.test(url.pathname) ? cacheFirst(req, PHOTOS) : networkFirst(req));
-  } else if (/^(unpkg\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)$/.test(url.hostname)) {
+  } else if (/^(fonts\.googleapis\.com|fonts\.gstatic\.com)$/.test(url.hostname)) {
     e.respondWith(cacheFirst(req, SHELL));
   }
   // Everything else (map tiles, aerial photos, newspaper scans) goes straight to the network.

@@ -56,7 +56,7 @@
   document.getElementById('c-copy').addEventListener('click', function () {
     if (!what.value.trim()) { what.focus(); status.textContent = 'Please fill in the main box first.'; return; }
     var m = message();
-    var text = m.title + '\n\n' + m.body.replace(/\*\*|_/g, '');
+    var text = m.title + '\n\n' + m.body.replace(/\*\*/g, '').replace(/^_(.*)_$/m, '$1');
     (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () {
       status.textContent = 'Copied. Paste it into a message to the map\'s keeper.';
     }, function () {

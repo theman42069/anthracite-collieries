@@ -37,6 +37,8 @@ icons/headframe.svg      site icon
 icons/social-card.jpg    preview image shown when the link is shared (Facebook, texts, etc.)
 icons/no-photo.svg       fallback image when a photo is missing or broken
 photos/                  your own photo files (referenced from the data as photos/name.webp)
+lib/                     the map software (Leaflet and its clustering add-on)
+tests/                   a small check of the name search; GitHub runs it on every push
 serve.ps1                optional local web server for Windows (no Python/Node/admin needed)
 serve-phone.bat          double-click to serve the site to your phone on the same Wi-Fi
 credits-report.bat       double-click to rebuild CREDITS-TODO.md, the photo-credits checklist
@@ -277,6 +279,10 @@ Tips:
 
 Only use photos you have the right to publish, and always fill in `photo_credit`.
 
+If you replace a photo, give the new file a **new name** (for example `name-2.webp`) and update the data.
+Visitors' browsers keep each photo they have seen, so a file changed under its old name never updates
+for them.
+
 - **Good free sources:**
   - Library of Congress HABS/HAER/HALS surveys. These cover many PA collieries and breakers and
     are generally public domain.
@@ -317,7 +323,7 @@ public link.
 1. On the new repo's page, click the link **"uploading an existing file"**. Or go to
    **Add file → Upload files**.
 2. Open this project folder in File Explorer and select everything inside it: `index.html`,
-   `sources.html`, `about.html`, `settings.html`, `quiz.html`, `memorial.html`, `stats.html`, `print.html`, `contribute.html`, `updates.html`, `manifest.webmanifest`, `sw.js`, `README.md`, and the `css`, `js`, `data`, `icons` and `photos` folders. Drag them all into the browser
+   `sources.html`, `about.html`, `settings.html`, `quiz.html`, `memorial.html`, `stats.html`, `print.html`, `contribute.html`, `updates.html`, `manifest.webmanifest`, `sw.js`, `README.md`, and the `css`, `js`, `lib`, `data`, `icons` and `photos` folders. Drag them all into the browser
    window.
    - Drag the folder's **contents**, not the folder itself. `index.html` must sit at the top level
      of the repo, or Pages will show a 404.
@@ -375,5 +381,5 @@ Attribution for whichever layer is active is shown automatically in the bottom-r
 Don't remove it.
 
 Libraries: [Leaflet 1.9.4](https://leafletjs.com) and
-[Leaflet.markercluster 1.5.3](https://github.com/Leaflet/Leaflet.markercluster), both loaded from
-the unpkg CDN.
+[Leaflet.markercluster 1.5.3](https://github.com/Leaflet/Leaflet.markercluster), both kept in
+the `lib/` folder so the map doesn't depend on another site.

@@ -1,6 +1,52 @@
 {
   "updates": [
     {
+      "date": "2026-12-26T17:32:14-05:00",
+      "title": "Fixes across the site",
+      "items": [
+        {
+          "text": "24 collieries that looked as if they never closed now show an estimated closing year, with the reason."
+        },
+        {
+          "text": "The full-screen photo viewer no longer closes when you click, drag or double-click a photo."
+        },
+        {
+          "text": "Two people who were listed twice in the memorial are now listed once.",
+          "link": "memorial.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26T17:13:33-05:00",
+      "title": "Six more collieries on the map",
+      "items": [
+        {
+          "text": "Katherine, west of Trevorton, had a new breaker in 1909 and mined 180,319 tons in 1918.",
+          "link": "index.html#katherine-colliery"
+        },
+        {
+          "text": "Robinson\u0027s West Lehigh, north of Mahanoy City, is a second colliery of that name.",
+          "link": "index.html#robinsons-west-lehigh-colliery"
+        },
+        {
+          "text": "Eagle, near Centralia, ran from about 1863 into the early 1870s.",
+          "link": "index.html#eagle-colliery"
+        },
+        {
+          "text": "A. S. Wolf, at Locust Gap, worked from 1863 to 1873.",
+          "link": "index.html#as-wolf-colliery"
+        },
+        {
+          "text": "North Line, at Bear Valley near Shamokin, burned in June 1965.",
+          "link": "index.html#north-line-breaker"
+        },
+        {
+          "text": "Lower Region, on the Trevorton Road, burned in February 1962.",
+          "link": "index.html#lower-region-breaker"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26T13:11:02-05:00",
       "title": "History corrections for nine collieries",
       "items": [

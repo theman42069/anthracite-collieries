@@ -9,7 +9,8 @@
 
   // Questions per round, from Menu → Settings → Quiz.
   var ROUND = window.CollierySettings ? window.CollierySettings.load().quizLength : 10;
-  var BEST_KEY = 'collieries:quizBest';
+  // One best score per quiz length; the plain key is the usual 10 questions.
+  var BEST_KEY = 'collieries:quizBest' + (ROUND === 10 ? '' : ROUND);
   var box = document.getElementById('quiz');
 
   // ---------- Helpers ----------
@@ -31,7 +32,8 @@
   function toYear(v) { var n = parseInt(v, 10); return isFinite(n) ? n : null; }
 
   function readBest() {
-    try { return parseInt(localStorage.getItem(BEST_KEY), 10) || 0; } catch (e) { return 0; }
+    // Older versions kept one score for every length, so ignore one that can't belong to this length.
+    try { var n = parseInt(localStorage.getItem(BEST_KEY), 10) || 0; return n > ROUND ? 0 : n; } catch (e) { return 0; }
   }
   function saveBest(n) {
     try { localStorage.setItem(BEST_KEY, String(n)); } catch (e) { /* storage blocked */ }
@@ -43,13 +45,6 @@
     var conf = String(site.p.confidence || '');
     if (site.p.closed_estimated || site.p.opened_estimated) return false;
     return !/\bc\.|\bby\b|early|unknown|\d\/\d/i.test(text) && !/^low|mixed|not certain|unverified/i.test(conf.trim());
-  }
-
-  function firstPhoto(p) {
-    if (p.photo_url) return p.photo_url;
-    var list = Array.isArray(p.photos) ? p.photos : [];
-    var first = list[0];
-    return first ? (typeof first === 'string' ? first : first.url) : '';
   }
 
   // ---------- Question builders ----------
@@ -381,7 +376,8 @@
       else if (j === i) btn.classList.add('wrong');
     });
 
-    var photo = q.site && !q.noPhoto ? firstPhoto(q.site.p) : '';
+    var first = q.site && !q.noPhoto ? window.CollieryUtil.firstPhoto(q.site.p) : null;
+    var photo = first ? first.url : '';
     var last = state.index === state.questions.length - 1;
     document.getElementById('quiz-after').innerHTML = '' +
       '<div class="quiz-feedback">' +
@@ -549,7 +545,7 @@
 
   // Keys 1–4 or A–D answer; Enter goes on.
   document.addEventListener('keydown', function (e) {
-    if (!state || e.target.tagName === 'INPUT') return;
+    if (!state || e.target.tagName === 'INPUT' || e.ctrlKey || e.altKey || e.metaKey) return;
     var k = e.key.toLowerCase();
     var idx = '1234'.indexOf(k) !== -1 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
     var opts = box.querySelectorAll('.quiz-option:not(:disabled)');

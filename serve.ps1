@@ -75,9 +75,11 @@ try {
         $path = [Uri]::UnescapeDataString(($parts[1] -split '[?#]')[0]).TrimStart('/')
         if ($path -eq '' -or $path.EndsWith('/')) { $path += 'index.html' }
         $file = [IO.Path]::GetFullPath((Join-Path $root $path))
-        # Only the website: no dot-folders (.git, .claude) or private research folders.
-        $private = $path -split '[\\/]' | Where-Object { $_ -like '.*' -or $_ -in 'notes', 'mine-maps', 'photos-on-hold', 'anthracite-collieries-upload' }
-        if (-not $private -and $file.StartsWith($root + '\') -and (Test-Path -LiteralPath $file -PathType Leaf)) {
+        # Only the website itself: these folders, plus the pages at the top level. Everything else is
+        # refused. Checked on the final path, so "notes./x" or "css/../notes/x" can't get around it.
+        $rel = if ($file.StartsWith($root + '\')) { $file.Substring($root.Length + 1) } else { '' }
+        $public = $rel -match '^(css|js|lib|data|icons|photos)\\' -or $rel -match '^[^\\]+\.(html|js|webmanifest)$'
+        if ($public -and (Test-Path -LiteralPath $file -PathType Leaf)) {
           $body = [IO.File]::ReadAllBytes($file)
           $ext = [IO.Path]::GetExtension($file).ToLower()
           if ($types[$ext]) { $type = $types[$ext] } else { $type = 'application/octet-stream' }

@@ -34,11 +34,16 @@ foreach ($f in $geo.features) {
 
 $mem = Get-Content data\memorial.json -Raw -Encoding UTF8 | ConvertFrom-Json
 $n = 0
+$seen = @{}
 foreach ($row in $mem.people) {
   $n++
   $r = @($row)
   if ($r.Count -ne 8) { $problems.Add("Memorial row $n has $($r.Count) fields, not 8"); continue }
   if ($r[0] -notmatch '^\d{4}(-\d{2}(-\d{2})?)?$') { $problems.Add("Memorial row ${n}: bad date '$($r[0])'") }
+  # Year- or month-only dates are skipped: two people of one name in the same year are possible.
+  $key = "$($r[0])|$($r[1])|$($r[4])".ToLower()
+  if ("$($r[0])".Length -eq 10 -and $seen[$key]) { $problems.Add("Memorial row ${n}: $($r[1]), $($r[0]), is listed twice at $($r[4])") }
+  $seen[$key] = 1
   if (-not $r[1]) { $problems.Add("Memorial row ${n}: no name") }
   if (-not $ids[$r[4]]) { $problems.Add("Memorial row ${n}: unknown colliery '$($r[4])'") }
   if ($r[6] -and -not $mem.sources.($r[6])) { $problems.Add("Memorial row ${n}: unknown source '$($r[6])'") }

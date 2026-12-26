@@ -1177,12 +1177,18 @@
   document.getElementById('lb-prev').addEventListener('click', function () { lightboxStep(-1); });
   document.getElementById('lb-next').addEventListener('click', function () { lightboxStep(1); });
 
-  // Clicking the dark background (not the photo) closes it.
+  // Clicking the dark background (not the photo) closes it. The stage captures the pointer, so every
+  // click arrives with the stage as its target: compare the position with the photo instead.
+  var gestureMoved = false;
+  var lastPointerType = '';
   lbStage.addEventListener('click', function (e) {
-    if (e.target === lbStage && zoom.scale === 1) closeLightbox();
+    var r = lbImg.getBoundingClientRect();
+    var onPhoto = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+    if (!onPhoto && !gestureMoved && zoom.scale === 1) closeLightbox();
   });
 
-  lbImg.addEventListener('dblclick', function (e) {
+  lbStage.addEventListener('dblclick', function (e) {
+    if (lastPointerType === 'touch') return;   // double-tap is handled in endPointer
     zoomAt(zoom.scale > 1.01 ? 1 : 2.5, e.clientX, e.clientY, true);
   });
 
@@ -1199,10 +1205,11 @@
   function pointerList() { return Object.keys(pointers).map(function (k) { return pointers[k]; }); }
 
   lbStage.addEventListener('pointerdown', function (e) {
-    if (e.target.closest('.lb-btn')) return;
+    lastPointerType = e.pointerType;
     lbStage.setPointerCapture(e.pointerId);
     pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
     var pts = pointerList();
+    gestureMoved = pts.length > 1;
     if (pts.length === 2) {
       gesture = {
         type: 'pinch',
@@ -1222,7 +1229,7 @@
       var dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
       zoomAt(gesture.startScale * dist / gesture.startDist, (pts[0].x + pts[1].x) / 2, (pts[0].y + pts[1].y) / 2, false);
     } else if (gesture.type === 'drag') {
-      if (Math.abs(e.clientX - gesture.startX) > 6 || Math.abs(e.clientY - gesture.startY) > 6) gesture.moved = true;
+      if (Math.abs(e.clientX - gesture.startX) > 6 || Math.abs(e.clientY - gesture.startY) > 6) gesture.moved = gestureMoved = true;
       if (zoom.scale > 1.01) {
         zoom.x += e.clientX - gesture.lastX;
         zoom.y += e.clientY - gesture.lastY;
@@ -1292,29 +1299,39 @@
   var memorialCounts = null;
   var memorialPeople = null;
   var memorialLoading = false;
+  var memorialFailed = false;
   var panelId = null;
 
   function loadMemorialCounts() {
     if (memorialLoading) return;
     memorialLoading = true;
+    memorialFailed = false;
     fetch('data/memorial.json', { cache: 'no-cache' })
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        memorialCounts = {};
+        var counts = {};
         memorialPeople = (d.people || []).map(function (r) {
-          memorialCounts[r[4]] = (memorialCounts[r[4]] || 0) + 1;
+          counts[r[4]] = (counts[r[4]] || 0) + 1;
           return { date: r[0], name: r[1], colliery: r[4], key: plain(r[1]) };
         });
-      })
-      .catch(function () { memorialCounts = {}; memorialPeople = []; /* the panel just won't show the link */ })
-      .then(function () {
+        memorialCounts = counts;
         if (panelId) showMemorialLink();
         if (document.activeElement === searchInput && searchInput.value.trim()) runSearch();
+      })
+      .catch(function () {
+        // Let the next search or panel try again, and say so rather than "no match".
+        memorialLoading = false;
+        memorialFailed = true;
+        if (!resultsList.hidden) renderResults();
       });
   }
 
   function showMemorialLink() {
-    if (!memorialCounts) { loadMemorialCounts(); return; }
+    if (!memorialCounts) {
+      document.getElementById('panel-memorial-wrap').hidden = true;
+      loadMemorialCounts();
+      return;
+    }
     var n = memorialCounts[panelId] || 0;
     document.getElementById('panel-memorial-wrap').hidden = !n;
     var a = document.getElementById('panel-memorial');
@@ -1333,8 +1350,8 @@
       railLoading = true;
       fetch('data/rail-links.json', { cache: 'no-cache' })
         .then(function (r) { return r.json(); })
-        .catch(function () { return { collieries: {} }; })
-        .then(function (d) { railLinks = d; if (panelId) showRailLinks(); });
+        .then(function (d) { railLinks = d; if (panelId) showRailLinks(); })
+        .catch(function () { railLoading = false; /* the next panel tries again */ });
       return;
     }
     var lines = (railLinks.collieries || {})[panelId] || [];
@@ -1406,7 +1423,10 @@
     termPop.style.top = (r.bottom + 6 + termPop.offsetHeight > window.innerHeight ? r.top - termPop.offsetHeight - 6 : r.bottom + 6) + 'px';
   });
   document.addEventListener('click', closeTerm);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeTerm(); });
+  // Escape closes just the explanation, not the panel behind it.
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && termPop) { closeTerm(); e.stopImmediatePropagation(); }
+  });
   panel.addEventListener('scroll', closeTerm, { passive: true });
 
   // ---------- Old aerial photos (PennPilot) ----------
@@ -1835,7 +1855,7 @@
     var q = plain(raw).replace(/\bcolliery\b/g, '').trim();
     if (!q) { hideResults(); return; }
     // About one mistake per four letters; very short searches must match exactly.
-    var allowed = q.length < 4 ? 0 : Math.max(1, Math.floor(q.length / 4));
+    var allowed = window.CollieryUtil.typosAllowed(q);
 
     results = items.map(function (it) {
       var names = [it.props.name].concat(listOf(it.props.other_names));
@@ -1882,7 +1902,11 @@
           return (i === firstPerson ? '<li class="group" role="presentation">In memoriam</li>' : '') + resultHtml(r, i);
         }).join('')
       : '<li class="empty" role="option" aria-disabled="true">' +
-        (!memorialPeople && plain(searchQuery).length >= 3 ? 'Looking up names…' : 'No sites or names match.') + '</li>';
+        (memorialFailed ? 'No sites match.'
+          : !memorialPeople && plain(searchQuery).length >= 3 ? 'Looking up names…' : 'No sites or names match.') + '</li>';
+    if (memorialFailed) {
+      resultsList.innerHTML += '<li class="empty" role="option" aria-disabled="true">The names could not load. Check your connection and search again.</li>';
+    }
     resultsList.hidden = false;
     searchInput.setAttribute('aria-expanded', 'true');
     if (activeIndex >= 0) searchInput.setAttribute('aria-activedescendant', 'result-' + activeIndex);

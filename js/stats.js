@@ -17,6 +17,8 @@
     { key: 'explosion', test: /explo|blast|\bgas\b|fire ?damp|after-?damp|powder|dynamite|\bshot\b|squib|burn|smoke|premature/ },
     { key: 'other', test: /fell (down|into|from)|fall (down|into)|fell off|drown/ },
     { key: 'cars', test: /\bcars?\b|\btrip\b|locomotive|motor|mule|lokie|larry|\brope|cable|cage|bumper|sprag|wagon|run over|coupl|runaway|brak/ },
+    // Clear machine words, before the roof rule claims "crushed"; real falls near machines stay falls.
+    { key: 'machine', test: /^(?!.*\bfalls? (of )?(roof|rock|coal|slate|clod|top)).*(machinery|\bbelts?\b|cog ?wheel|gears?\b|pulley|elevator|conveyor|fly ?wheel|\bjigs?\b|teeth of rolls|scraper line|trolley wire|electrocut)/ },
     { key: 'roof', test: /fall|fell|cav|squeez|struck by|rush|smother|slate|top coal|piece of|lump|clod|\brib\b|crushed|buried|coal|rock/ },
     { key: 'machine', test: /machin|breaker|\brolls?\b|belt|conveyor|gear|pulley|crusher|jig|scraper|electr|wire|shovel|dragline|truck|boiler|scald|steam|engine|shaft|chute|elevat|hoist/ }
   ];
